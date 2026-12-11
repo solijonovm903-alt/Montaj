@@ -234,7 +234,7 @@ export default {
       const p = pin(); c.root.add(p);
       const brand = c.el('<span class="b1">STROY GRAND</span><span class="b2">KRASKA · OBOY · LYUSTRA</span>', 'brandbar', 'top:200px');
       const ps = ['KRASKA', 'OBOY', 'LYUSTRA'].map(x => c.el(x, 'lab pill', 'font-size:56px'));
-      const loc = c.el('📍 SHAHRIXON · ANDIJON', 'lab pill dark', 'font-size:64px');
+      const loc = c.el('📍 SHAHRIXON', 'lab pill dark', 'font-size:64px');
       return { update(t, d, T) {
         const o = .3 + t * .1;
         c.look([Math.sin(o) * 3.6, 2.2, Math.cos(o) * 3.6], [0, .35, 0]);

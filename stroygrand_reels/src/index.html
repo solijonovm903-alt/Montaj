@@ -30,7 +30,7 @@ canvas{position:absolute;left:0;top:0}
 <script type="module">
 import * as E from './engine.js';
 const v = new URLSearchParams(location.search).get('v') || 'a';
-const mod = await import(v==='a' ? './video_a.js' : './video_b.js');
+const mod = await import('./video_' + v + '.js');
 await document.fonts.load('700 50px Osw'); await document.fonts.load('500 50px Osw');
 E.init(mod.default);
 window.DURATION = mod.default.duration;

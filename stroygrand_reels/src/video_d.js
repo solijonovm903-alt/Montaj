@@ -5,21 +5,21 @@ import { paintCan, chandelier, flushLamp, numCube, pin } from './video_c.js';
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 const S = (m, x) => m.scale.setScalar(Math.max(.001, x));
 
-function stripes(vertical, a = '#efe6d2', b = '#c9b48a', rx = 4, ry = 3) {
+export function stripes(vertical, a = '#efe6d2', b = '#c9b48a', rx = 4, ry = 3) {
   const t = canvasTex(256, 256, (g, w, h) => {
     g.fillStyle = a; g.fillRect(0, 0, w, h); g.fillStyle = b;
     for (let i = 0; i < 4; i++) vertical ? g.fillRect(i * 64 + 22, 0, 18, h) : g.fillRect(0, i * 64 + 22, w, 18);
   });
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); return t;
 }
-function stripeRoll() {
+export function stripeRoll() {
   const g = new THREE.Group();
   const m = new THREE.Mesh(new THREE.CylinderGeometry(.075, .075, .55, 32), new THREE.MeshStandardMaterial({ map: stripes(true, '#efe6d2', '#c9b48a', 2, 1), roughness: .8 }));
   m.castShadow = true; m.position.y = .275; g.add(m); return g;
 }
 const DARK = 0x4a4038, LIGHT = 0xf2ede2;
 // small room: floor, back, left, optional ceiling
-function room(W = 1.6, D = 1.4, H = 1.2) {
+export function room(W = 1.6, D = 1.4, H = 1.2) {
   const g = new THREE.Group();
   const floor = box(W, .04, D, 0xa47a52, { roughness: .7 }); floor.position.y = .02; g.add(floor);
   const back = box(W, H, .04, DARK, { roughness: .95 }); back.position.set(0, H / 2 + .04, -D / 2); g.add(back);
@@ -42,7 +42,7 @@ function room(W = 1.6, D = 1.4, H = 1.2) {
   Object.assign(g.userData, { paint, horiz, vert, big, small, light, H, back, left });
   return g;
 }
-function setRoom(r, { p = 0, v = 0, l = 0 }) {
+export function setRoom(r, { p = 0, v = 0, l = 0 }) {
   const u = r.userData;
   u.paint.visible = p > 0; u.paint.scale.x = Math.max(.001, p);
   u.vert.visible = v > 0; u.vert.scale.x = Math.max(.001, v);

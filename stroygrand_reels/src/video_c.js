@@ -5,7 +5,7 @@ const V = (x, y, z) => new THREE.Vector3(x, y, z);
 const S = (m, x) => m.scale.setScalar(Math.max(.001, x));
 const GOLD = { color: 0xd4a853, metalness: .9, roughness: .25 };
 
-function paintCan(col = 0x2f8f83) {
+export function paintCan(col = 0x2f8f83) {
   const tex = canvasTex(1024, 256, (g, w, h) => {
     g.fillStyle = '#f4f6fa'; g.fillRect(0, 0, w, h);
     g.fillStyle = '#1f2f5c'; g.fillRect(0, 30, w, 34); g.fillRect(0, h - 64, w, 34);
@@ -22,14 +22,14 @@ function paintCan(col = 0x2f8f83) {
   handle.position.y = .21; g.add(handle);
   g.position.y = .21; const w = new THREE.Group(); w.add(g); return w;
 }
-function wpTexture(base = '#efe3c8', dot = '#c9a46a', rx = 3, ry = 2) {
+export function wpTexture(base = '#efe3c8', dot = '#c9a46a', rx = 3, ry = 2) {
   const t = canvasTex(256, 256, (g, w, h) => {
     g.fillStyle = base; g.fillRect(0, 0, w, h); g.fillStyle = dot;
     for (let y = 0; y < 8; y++) for (let x = 0; x < 6; x++) { g.save(); g.translate(20 + x * 44 + (y % 2) * 22, 16 + y * 32); g.rotate(.8); g.fillRect(-6, -6, 12, 12); g.restore(); }
   });
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); return t;
 }
-function roll(batchText = 'PARTIYA 0425') {
+export function roll(batchText = 'PARTIYA 0425') {
   const g = new THREE.Group();
   const m = new THREE.Mesh(new THREE.CylinderGeometry(.075, .075, .55, 32), new THREE.MeshStandardMaterial({ map: wpTexture('#efe3c8', '#c9a46a', 1, 2), roughness: .8 }));
   m.castShadow = true; m.position.y = .275; g.add(m);
@@ -38,7 +38,7 @@ function roll(batchText = 'PARTIYA 0425') {
   band.position.y = .3; g.add(band);
   return g;
 }
-function chandelier(cord = .5) {
+export function chandelier(cord = .5) {
   const g = new THREE.Group();
   const c = cyl(.008, .008, cord, 0x222222); c.position.y = cord / 2; g.add(c);
   const hub = new THREE.Mesh(new THREE.SphereGeometry(.06, 24, 24), new THREE.MeshStandardMaterial(GOLD)); g.add(hub);
@@ -51,19 +51,19 @@ function chandelier(cord = .5) {
   }
   g.userData.bulbs = bulbs; return g;
 }
-function flushLamp() {
+export function flushLamp() {
   const g = new THREE.Group();
   const d = new THREE.Mesh(new THREE.CylinderGeometry(.32, .28, .07, 48), new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: .4, emissive: 0xfff1d6, emissiveIntensity: 0 }));
   g.add(d);
   const r = new THREE.Mesh(new THREE.TorusGeometry(.3, .015, 8, 48), new THREE.MeshStandardMaterial(GOLD)); r.rotation.x = Math.PI / 2; r.position.y = -.02; g.add(r);
   g.userData.disc = d; return g;
 }
-function numCube(n) {
+export function numCube(n) {
   const tex = canvasTex(256, 256, (g, w, h) => { g.fillStyle = '#F28C28'; g.fillRect(0, 0, w, h); g.fillStyle = '#fff'; g.font = 'bold 190px Osw'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(n), w / 2, h / 2 + 10); });
   const m = new THREE.Mesh(new THREE.BoxGeometry(.5, .5, .5), new THREE.MeshStandardMaterial({ map: tex, roughness: .5 }));
   m.castShadow = true; return m;
 }
-function pin() {
+export function pin() {
   const g = new THREE.Group();
   const s = new THREE.Mesh(new THREE.SphereGeometry(.18, 32, 32), new THREE.MeshStandardMaterial({ color: 0xF28C28, roughness: .35 })); s.position.y = .55; s.castShadow = true; g.add(s);
   const c = new THREE.Mesh(new THREE.ConeGeometry(.16, .4, 32), new THREE.MeshStandardMaterial({ color: 0xF28C28, roughness: .35 })); c.rotation.x = Math.PI; c.position.y = .3; g.add(c);

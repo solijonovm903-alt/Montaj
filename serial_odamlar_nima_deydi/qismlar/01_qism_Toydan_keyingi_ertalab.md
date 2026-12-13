@@ -72,7 +72,7 @@ Gulnora opa qalin daftarni varaqlayapti. Muqovasida "TO'Y SOVG'ALARI" deb yozilg
 **S:** QARZ: **120 000 000** so'm
 **O:** Past "DUM".
 
-> **BEKZOD** (V.O.): Mening oyligim 4,5 million. Agar bir so'm ham sarflamasam, 22 yil.
+> **BEKZOD** (V.O.): Mening oyligim 4,5 million. Oilani boqib, oyiga 1 milliondan to'lay olsam... 10 yil. Bu ham foizsiz hisob.
 
 **K10.** Bekzod "oyiga 10%" degan joyni barmog'i bilan bosadi. Hisoblagichning chetida kichik qizil raqam paydo bo'ladi va har soniyada oshib boradi: "+5 000 000 / oy".
 

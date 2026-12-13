@@ -1,0 +1,58 @@
+# Serialda ishlatiladigan oyat va hadislar
+
+> **Muhim.** Quyidagi o'zbekcha matnlar ma'no tarjimasi. Har bir qism chiqishidan oldin tarjima va manbani
+> imom yoki malakali ulamo tekshirishi shart. Ekranga chiqadigan arabcha matn tasdiqlangan mushafdan
+> (yoki rasmiy Qur'on ilovasidan) aynan ko'chiriladi, bu fayldan emas.
+> Bu ro'yxatga faqat Qur'on oyatlari va mashhur to'plamlardagi rivoyatlar kiritilgan.
+> Rivoyat raqamlari ataylab yozilmadi: ularni tekshiruvchi ulamo o'zi qo'yadi.
+
+## Qur'on oyatlari
+
+| # | Mavzu | Manba | Arabcha (qisqa) | Ma'no tarjimasi | Qism |
+|---|---|---|---|---|---|
+| Q1 | Qarzni yozish | Baqara, 282 | إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ | Ey iymon keltirganlar, muayyan muddatga qarz oldi-berdi qilsangiz, uni yozib qo'yinglar. | 1 |
+| Q2 | Ribo (foiz) | Baqara, 275 | وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا | Alloh savdoni halol, riboni (sudxo'rlikni) harom qildi. | 2 |
+| Q3 | Faqat asl pul | Baqara, 279 | فَلَكُمْ رُءُوسُ أَمْوَالِكُمْ لَا تَظْلِمُونَ وَلَا تُظْلَمُونَ | ...asl mollaringiz o'zingizniki: na zulm qilasiz, na zulm ko'rasiz. | 13 |
+| Q4 | Qarzdorga muhlat | Baqara, 280 | وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا خَيْرٌ لَّكُمْ | Agar (qarzdor) qiyinchilikda bo'lsa, unga yengillik bo'lguncha muhlat berish (lozim). Sadaqa qilib yuborishingiz esa siz uchun yaxshiroqdir. | 2, 16 |
+| Q5 | Toqatdan ortiq yuk yo'q | Baqara, 286 | لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا | Alloh hech bir jonni toqatidan tashqari narsaga taklif qilmaydi. | 6 |
+| Q6 | Isrof qilmang | A'rof, 31 | وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ | Yenglar, ichinglar va isrof qilmanglar. Albatta, U isrof qiluvchilarni sevmaydi. | 11 |
+| Q7 | Behuda sochish | Isro, 26–27 | وَلَا تُبَذِّرْ تَبْذِيرًا ۝ إِنَّ الْمُبَذِّرِينَ كَانُوا إِخْوَانَ الشَّيَاطِينِ | Behuda sochib-sovurmagin. Albatta, behuda sochuvchilar shaytonlarning birodarlaridir. | 4 |
+| Q8 | O'rtacha sarf | Furqon, 67 | وَالَّذِينَ إِذَا أَنفَقُوا لَمْ يُسْرِفُوا وَلَمْ يَقْتُرُوا وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًا | Ular infoq qilganlarida isrof ham, xasislik ham qilmaslar, balki buning o'rtasida mo''tadil bo'lurlar. | 18 |
+| Q9 | Har kim imkoniga yarasha | Talaq, 7 | لِيُنفِقْ ذُو سَعَةٍ مِّن سَعَتِهِ | Boy kishi o'z boyligidan infoq qilsin, rizqi tor qilingan kishi Alloh unga bergan narsadan infoq qilsin. | 15 |
+| Q10 | Chiqish yo'li | Talaq, 2–3 | وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ | Kim Allohdan qo'rqsa, U unga (har bir tanglikdan) chiqish yo'lini qilib beradi va uni o'ylamagan tomonidan rizqlantiradi. | 19 |
+| Q11 | Qiyinchilik bilan yengillik | Sharh, 5–6 | فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا | Albatta, qiyinchilik bilan birga yengillik bor. Albatta, qiyinchilik bilan birga yengillik bor. | 17 |
+| Q12 | O'zgarish o'zingizdan | Ra'd, 11 | إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ | Albatta, Alloh biror qavmning holini ular o'zlaridagi narsani o'zgartirmagunlaricha o'zgartirmaydi. | 20 |
+| Q13 | Ota-onaga hurmat | Isro, 23 | فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا | Ularga "uf" dema, ularni jerkima va ularga yaxshi so'z ayt. | 8 |
+| Q14 | G'iybat | Hujurot, 12 | وَلَا يَغْتَب بَّعْضُكُم بَعْضًا | Ba'zingiz ba'zingizni g'iybat qilmasin. | 5 |
+
+## Hadislar
+
+| # | Mavzu | Manba | Ma'no tarjimasi | Qism |
+|---|---|---|---|---|
+| H1 | Qarzdan panoh so'rash duosi | Buxoriy | "Allohumma inni a'uzu bika minal hammi val hazan, val 'ajzi val kasal, val buxli val jubn, va zola'id-dayni va g'olabatir-rijal." Ma'nosi: Allohim, g'am-tashvishdan, ojizlik va dangasalikdan, baxillik va qo'rqoqlikdan, qarzning og'irligidan va odamlarning g'olib kelishidan Sendan panoh so'rayman. | 1 |
+| H2 | Allohning roziligi va odamlarning roziligi | Termiziy | Kim odamlarning noroziligiga qaramay Allohning roziligini izlasa, Alloh uni odamlardan kifoya qiladi. Kim Allohning noroziligiga qaramay odamlarning roziligini izlasa, Alloh uni odamlarga topshirib qo'yadi. | 10 (asosiy fikr) |
+| H3 | Nikohning eng yaxshisi | Abu Dovud | Nikohning eng yaxshisi eng osonidir. | 3 |
+| H4 | Valima, hatto bir qo'y bilan | Buxoriy, Muslim | Payg'ambarimiz ﷺ Abdurrahmon ibn Avfga (r.a.): "Bir qo'y bilan bo'lsa ham valima qil," dedilar. | 9 |
+| H5 | Ko'z-ko'z qilish (riyo) | Buxoriy, Muslim | Kim (amalini odamlarga) eshittirish uchun qilsa, Alloh uni (qiyomatda) eshittiradi. Kim ko'z-ko'z qilish uchun qilsa, Alloh uni ko'z-ko'z qiladi. | 4 |
+| H6 | O'zingizdan pastroqqa qarang | Muslim | O'zingizdan pastroq holatdagilarga qarang, o'zingizdan yuqoriroqqa qaramang. Bu sizlarga Allohning ne'matini kamsitmaslikka loyiqroqdir. | 5 |
+| H7 | Haqiqiy boylik | Buxoriy, Muslim | Boylik mol-dunyoning ko'pligi emas, balki boylik qalbning (nafsning) boyligidir. | 12 |
+| H8 | Qo'l mehnati | Buxoriy | Hech kim o'z qo'l mehnatidan yeganidan yaxshiroq taom yemagan. | 6 |
+| H9 | Qarzni qaytarish niyati | Buxoriy | Kim odamlarning molini qaytarish niyatida olsa, Alloh uning nomidan ado qiladi. Kim uni yo'q qilish niyatida olsa, Alloh uni yo'q qiladi. | 14 |
+| H10 | Qarzning og'irligi | Muslim | Shahidning qarzdan boshqa hamma gunohi kechiriladi. | 14 |
+| H11 | Boyning cho'zishi | Buxoriy, Muslim | (Qarzni to'lashga) qodir kishining uni cho'zishi zulmdir. | 17 |
+| H12 | Sadaqa | Muslim | Sadaqa moldan hech narsani kamaytirmaydi. | 11 |
+| H13 | G'azabni tiyish | Buxoriy, Muslim | Kuchli odam kurashda yenguvchi emas, kuchli odam g'azablanganda o'zini tuta oladigan kishidir. | 8 |
+| H14 | Birovning tashvishini yengillatish | Muslim | Kim mo'minning dunyo tashvishlaridan birini ketkazsa, Alloh undan qiyomat kunining tashvishlaridan birini ketkazadi. Kim qiyinchilikdagi kishiga yengillik qilsa, Alloh unga dunyo va oxiratda yengillik qiladi. | 16 |
+| H15 | Hadya | Buxoriy ("Al-Adab al-mufrad") | Bir-biringizga hadya qilinglar, o'zaro mehr-muhabbatli bo'lasizlar. | 12 |
+
+## Ekranda ko'rsatish shabloni
+
+```
+[arabcha matn — faqat oyatlarda, tasdiqlangan mushafdan]
+
+"Ma'no tarjimasi..."
+
+— Baqara surasi, 282-oyat (ma'no tarjimasi)
+```
+
+Hadislarda: `— Imom Buxoriy rivoyati`

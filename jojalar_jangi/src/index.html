@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Mont;src:url(montserrat-latin-900-normal.woff2);font-weight:900}
+html,body{margin:0;padding:0;background:#000;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Mont,sans-serif;font-weight:900}
+canvas{position:absolute;left:0;top:0}
+#ui{position:absolute;inset:0;pointer-events:none}
+.cap{position:absolute;left:40px;right:40px;top:1440px;text-align:center;font-size:76px;line-height:1.1;color:#fff;text-transform:uppercase;
+ -webkit-text-stroke:14px #111;paint-order:stroke fill;text-shadow:0 8px 0 rgba(0,0,0,.35)}
+.cap span{display:inline-block;margin:0 14px}
+.cap .k{color:#FFD23A}
+.title{position:absolute;left:0;right:0;text-align:center;color:#fff;text-transform:uppercase;-webkit-text-stroke:16px #111;paint-order:stroke fill;text-shadow:0 10px 0 rgba(0,0,0,.35)}
+.title .y{color:#FFD23A}
+.timer{position:absolute;left:0;right:0;text-align:center;font-size:118px;letter-spacing:6px;color:#ff3b3b;-webkit-text-stroke:14px #2a0000;paint-order:stroke fill;text-shadow:0 0 40px rgba(255,40,40,.55)}
+.hud{position:absolute;top:180px;left:60px;right:60px;height:90px}
+.pill{position:absolute;top:0;height:76px;border-radius:40px;display:flex;align-items:center;font-size:36px;padding:0 30px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.pill.t{left:0;background:#2b2b33;color:#ff4747;border:4px solid #ff4747;letter-spacing:2px}
+.pill.c{right:0;background:#fff;color:#1d1d1d;border:4px solid #FFC21A}
+.rows{position:absolute;left:60px;top:290px;width:640px}
+.row{height:78px;margin-bottom:16px;border-radius:40px;background:rgba(25,25,32,.88);color:#fff;display:flex;align-items:center;font-size:36px;padding:0 30px;transform-origin:left center;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.row .ic{width:56px;font-size:42px}
+.row .lb{flex:1}
+.row .v{color:#FFD23A}
+.row.on{background:#FFD23A;color:#1d1d1d}.row.on .v{color:#c4000f}
+.plus{position:absolute;font-size:64px;color:#FFD23A;-webkit-text-stroke:10px #111;paint-order:stroke fill;white-space:nowrap;transform:translate(-50%,-50%)}
+.bub{position:absolute;transform:translate(-50%,-100%);background:#fff;color:#1d1d1d;border-radius:34px;padding:18px 34px;font-size:46px;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.35);border:5px solid #111}
+.bub:after{content:'';position:absolute;left:50%;bottom:-26px;margin-left:-18px;border:18px solid transparent;border-top:22px solid #111;border-bottom:0}
+.card{position:absolute;left:110px;right:110px;top:330px;background:#fff;border-radius:36px;padding:30px 36px;box-shadow:0 20px 50px rgba(0,0,0,.4);border:5px solid #111}
+.card .u{font-size:30px;color:#777;display:flex;align-items:center;gap:14px}
+.card .av{width:54px;height:54px;border-radius:50%;background:#FFD23A;display:inline-flex;align-items:center;justify-content:center;font-size:32px}
+.card .tx{font-size:50px;color:#111;margin:16px 0 18px}
+.card .ft{display:flex;justify-content:space-between;align-items:center;font-size:36px}
+.card .hl{color:#e0245e}
+.card .bd{background:#FFD23A;border-radius:24px;padding:8px 22px;font-size:28px;color:#111}
+#flash{position:absolute;inset:0;background:#fff;opacity:0}
+</style>
+</head><body><div id="stage"><div id="ui"></div><div id="flash"></div></div>
+<script src="words.js"></script>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import { init } from './main.js';
+await document.fonts.load('900 50px Mont');
+init();
+window.ready = true;
+</script>
+</body></html>

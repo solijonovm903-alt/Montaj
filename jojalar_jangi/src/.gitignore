@@ -1,0 +1,5 @@
+node_modules/
+frames/
+test_*.jpg
+sfx.wav
+mix.wav

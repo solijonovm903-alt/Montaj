@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { mergeGeometries, mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 
-export const W = 1080, H = 1920, DURATION = 34.8;
+export const W = 1080, H = 1920, DURATION = 34.7;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const seg = (t, a, b) => clamp((t - a) / (b - a));
 const lerp = (a, b, x) => a + (b - a) * x;
@@ -323,6 +323,7 @@ function foxZ(t) {
 }
 
 function updateStory(t) {
+  if (t >= 31.5) { updateStory((t - 31.5) * .7); return; }
   // Sariq
   hero.position.set(0, 0, 0); hero.rotation.y = Math.PI;
   const sad = t > 2.6 && t < 6.2 ? 1 : 0;
@@ -392,8 +393,8 @@ function updateUI(t) {
   const pops = [[22.3, "+1 DO'ST"], [24.6, "+1 DO'ST"], [27.3, "+10 DO'ST"]];
   const cur = pops.find(p => t >= p[0] && t < p[0] + 1.3);
   if (cur) { UI.plus.textContent = cur[1]; const a = seg(t, cur[0], cur[0] + .2) * (1 - seg(t, cur[0] + 1.0, cur[0] + 1.3)); show(UI.plus, a); UI.plus.style.left = '540px'; UI.plus.style.top = (900 - seg(t, cur[0], cur[0] + 1.3) * 90) + 'px'; } else show(UI.plus, 0);
-  show(UI.endTitle, t >= 29 ? seg(t, 29, 29.3) : 0, .5);
-  show(UI.part, t >= 31.48 ? seg(t, 31.48, 31.75) : 0, .5);
+  show(UI.endTitle, t >= 29 && t < 31.5 ? seg(t, 29, 29.3) : 0, .5);
+  show(UI.part, t >= 30.2 && t < 31.5 ? seg(t, 30.2, 30.45) : 0, .5);
 }
 
 const SHOTS = [
@@ -407,7 +408,9 @@ const SHOTS = [
   [16.36, 18.16, (t, l) => { const x = easeOut(seg(l, 0, 1.8)); look(L([0, .5, -2.1], [0, .45, -1.6], x), [0, .8, 0]); sunAt(0, 0); }],
   [18.16, 21.84, (t, l) => { const x = seg(l, 0, 3.7); look(L([-9.5, 1.8, -1.5], [-8.3, 1.6, -1.6], x), [0, 1.1, -1.6]); sunAt(0, -1); }],
   [21.84, 29.0, (t, l) => { const x = seg(l, 0, 7.2); look(L([2.6, 2.6, 2.9], [3.1, 3.0, 3.6], x), [0, .7, -1.4]); sunAt(0, -1); }],
-  [29.0, 99, (t, l) => { const x = seg(l, 0, 5.8); look(L([0, 1.6, 3.0], [0, 1.9, 3.8], x), [0, 1.0, -3]); sunAt(0, -1); }],
+  [29.0, 31.5, (t, l) => { const x = seg(l, 0, 2.5); look(L([0, 1.6, 3.0], [0, 1.8, 3.5], x), [0, 1.0, -3]); sunAt(0, -1); }],
+  // flashback: ends exactly on the first frame's camera, so the video loops
+  [31.5, 99, (t, l) => { const x = easeIO(seg(l, 0, 3.2)); look(L([0.7, 1.05, -3.6], [0.3, .8, -2.2], x), [0, .7, 0]); sunAt(0, 0); }],
 ];
 
 function renderFrame(t) {
@@ -416,6 +419,7 @@ function renderFrame(t) {
   s[2](t, t - s[0]);
   updateUI(t);
   let f = 0; for (const s of SHOTS) { const d = t - s[0]; if (s[0] > 0 && d >= 0 && d < .08) f = Math.max(f, (1 - d / .08) * .3); }
+  f = Math.max(f, 1 - seg(t, 0, .25), seg(t, DURATION - .3, DURATION - 1 / 30));
   flashEl.style.opacity = f;
   renderCaption(t);
   renderer.render(scene, camera);

@@ -1,0 +1,20 @@
+{
+ "name": "Madina",
+ "size": 0.92,
+ "skin": "#efc09c",
+ "hair": {
+  "style": "long",
+  "color": "#2a1a12"
+ },
+ "top": {
+  "type": "dress",
+  "color": "#fbfbff",
+  "trim": "#e0c070"
+ },
+ "shoes": "#e0e0e8",
+ "extras": {
+  "scarf": "#ffffff",
+  "veil": true,
+  "blush": true
+ }
+}

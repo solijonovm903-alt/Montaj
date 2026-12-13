@@ -1,0 +1,17 @@
+{
+ "name": "Namozxon",
+ "size": 1.0,
+ "skin": "#e2ad84",
+ "hair": {
+  "style": "short",
+  "color": "#1f1612"
+ },
+ "top": {
+  "type": "shirt",
+  "color": "#e8e8e0"
+ },
+ "pants": "#3a3a4a",
+ "extras": {
+  "doppi": "#16161a"
+ }
+}

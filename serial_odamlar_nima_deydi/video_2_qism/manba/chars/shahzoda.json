@@ -1,0 +1,19 @@
+{
+ "name": "Shahzoda",
+ "size": 0.88,
+ "skin": "#efc09c",
+ "hair": {
+  "style": "braids",
+  "color": "#2a1a12",
+  "ribbon": "#ff6aa0"
+ },
+ "top": {
+  "type": "dress",
+  "color": "#8a6fd1",
+  "trim": "#ffd2e8"
+ },
+ "shoes": "#4a3a6a",
+ "extras": {
+  "blush": true
+ }
+}

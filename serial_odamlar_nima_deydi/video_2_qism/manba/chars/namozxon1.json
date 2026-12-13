@@ -1,0 +1,19 @@
+{
+ "name": "Namozxon",
+ "size": 1.0,
+ "skin": "#d9a074",
+ "hair": {
+  "style": "short",
+  "color": "#3a3028"
+ },
+ "top": {
+  "type": "chopon",
+  "color": "#6a4a2a",
+  "stripe": "#8a6a3a"
+ },
+ "pants": "#3a3a3a",
+ "extras": {
+  "doppi": "#16161a",
+  "beard": "#8a8a8a"
+ }
+}

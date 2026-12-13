@@ -1,0 +1,16 @@
+{
+ "name": "Qo'shni",
+ "size": 1.0,
+ "skin": "#efc09c",
+ "hair": {
+  "style": "bun",
+  "color": "#3a2a1a"
+ },
+ "top": {
+  "type": "dress",
+  "color": "#4a6ab0"
+ },
+ "extras": {
+  "scarf": "#f0f0f0"
+ }
+}

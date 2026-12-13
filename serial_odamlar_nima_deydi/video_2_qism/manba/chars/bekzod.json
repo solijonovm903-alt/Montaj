@@ -1,0 +1,17 @@
+{
+ "name": "Bekzod",
+ "size": 1.0,
+ "skin": "#e2ad84",
+ "hair": {
+  "style": "short",
+  "color": "#1f1612"
+ },
+ "top": {
+  "type": "vest",
+  "color": "#f4f4f0",
+  "shirt": "#f4f4f0",
+  "vest": "#24252c"
+ },
+ "pants": "#2c2f3a",
+ "shoes": "#2a2626"
+}

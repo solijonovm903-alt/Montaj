@@ -1,0 +1,19 @@
+{
+ "name": "Rustam aka",
+ "size": 1.05,
+ "skin": "#d9a074",
+ "hair": {
+  "style": "short",
+  "color": "#4a4038"
+ },
+ "top": {
+  "type": "suit",
+  "color": "#7c8189"
+ },
+ "pants": "#5e636b",
+ "shoes": "#1e1a1a",
+ "extras": {
+  "mustache": "#2a201b",
+  "doppi": "#16161a"
+ }
+}

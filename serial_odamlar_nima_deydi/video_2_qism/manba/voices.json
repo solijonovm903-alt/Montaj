@@ -1,0 +1,50 @@
+{
+ "rustam": {
+  "voice_id": "bDJQcOh7Vzvk2j8eRgfy",
+  "name": "Farrukh"
+ },
+ "bekzod": {
+  "voice_id": "Mr8H1TFJYJ6b9qiOCDfH",
+  "name": "Rustamjon"
+ },
+ "gulnora": {
+  "voice_id": "be8NaFhayAGetAu9Itv2",
+  "name": "Laylo"
+ },
+ "shahzoda": {
+  "voice_id": "ZhrIHPNLdQmOQi3cbKBI",
+  "name": "Esra"
+ },
+ "buvi": {
+  "voice_id": "5Sv4oz4UmgctrUXTqWne",
+  "name": "Ayla"
+ },
+ "madina": {
+  "voice_id": "dQR1p9Ft6NUixxE7xn1l",
+  "name": "Dilzoda"
+ },
+ "madina_kelin": {
+  "voice_id": "dQR1p9Ft6NUixxE7xn1l",
+  "name": "Dilzoda"
+ },
+ "domla": {
+  "voice_id": "cfWx14ZbaEUT4BjIA5tH",
+  "name": "Mirjalol"
+ },
+ "ziyod": {
+  "voice_id": "b63rH61Ny1LpEnqZDAql",
+  "name": "Abadjon"
+ },
+ "hasan": {
+  "voice_id": "9TwIsobDB8LwfbmaVTlt",
+  "name": "Farruh Ibragimov"
+ },
+ "sovchi1": {
+  "voice_id": "9qwBNIvACdPAhDJU7Ig6",
+  "name": "Gizem"
+ },
+ "narrator": {
+  "voice_id": "Mr8H1TFJYJ6b9qiOCDfH",
+  "name": "Rustamjon"
+ }
+}

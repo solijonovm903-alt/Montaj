@@ -1,0 +1,3636 @@
+{
+ "version": "1.1",
+ "title": "Odamlar nima deydi - 1-qism",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "fade": 0,
+ "talk_gestures": true,
+ "subtitles": true,
+ "subtitle_y": 1600,
+ "characters": {
+  "bekzod": "chars/bekzod.json",
+  "madina": "chars/madina.json",
+  "madina_kelin": "chars/madina_kelin.json",
+  "rustam": "chars/rustam.json",
+  "gulnora": "chars/gulnora.json",
+  "shahzoda": "chars/shahzoda.json",
+  "buvi": "chars/buvi.json",
+  "domla": "chars/domla.json",
+  "ziyod": "chars/ziyod.json",
+  "qoshni4": "chars/qoshni4.json",
+  "qoshni1": "chars/qoshni1.json",
+  "qoshni2": "chars/qoshni2.json",
+  "qoshni3": "chars/qoshni3.json",
+  "namozxon1": "chars/namozxon1.json",
+  "namozxon2": "chars/namozxon2.json"
+ },
+ "lines": [
+  {
+   "id": "hook0",
+   "speaker": "off",
+   "text": "",
+   "start": 0.0,
+   "end": 0.3,
+   "nosub": true
+  },
+  {
+   "id": "l1",
+   "speaker": "rustam",
+   "text": "Bu mahallada hech kim bunaqa to'y qilmagan!",
+   "tags": "[proud, shouting happily over loud wedding music]",
+   "start": 0.3,
+   "end": 2.918
+  },
+  {
+   "id": "cut",
+   "speaker": "off",
+   "text": "",
+   "start": 2.918,
+   "end": 3.218,
+   "nosub": true
+  },
+  {
+   "id": "blk",
+   "speaker": "off",
+   "text": "",
+   "start": 3.218,
+   "end": 3.568,
+   "nosub": true
+  },
+  {
+   "id": "l2",
+   "speaker": "narrator",
+   "text": "To'yimiz 4 soat davom etdi. Uning qarzini necha yil to'laymiz?",
+   "tags": "[quiet, heavy, thoughtful narration]",
+   "start": 3.568,
+   "end": 8.024
+  },
+  {
+   "id": "cnt",
+   "speaker": "off",
+   "text": "",
+   "start": 8.024,
+   "end": 9.924,
+   "nosub": true
+  },
+  {
+   "id": "yard",
+   "speaker": "off",
+   "text": "",
+   "start": 9.924,
+   "end": 12.524,
+   "nosub": true
+  },
+  {
+   "id": "kitch",
+   "speaker": "off",
+   "text": "",
+   "start": 12.524,
+   "end": 13.824,
+   "nosub": true
+  },
+  {
+   "id": "l3",
+   "speaker": "rustam",
+   "text": "Kelinjon, erta turibsiz-ku! Barakalla. Men... do'kon hisob-kitobi.",
+   "tags": "[startled, then forcing a cheerful tone]",
+   "start": 13.824,
+   "end": 18.311
+  },
+  {
+   "id": "bow",
+   "speaker": "off",
+   "text": "",
+   "start": 18.311,
+   "end": 19.111,
+   "nosub": true
+  },
+  {
+   "id": "din",
+   "speaker": "off",
+   "text": "",
+   "start": 19.111,
+   "end": 19.911,
+   "nosub": true
+  },
+  {
+   "id": "l4",
+   "speaker": "gulnora",
+   "text": "Muqaddas 2 million qo'yibdi. Daftarga yozib qo'ydim! Ularning kenjasining to'yida 3 million qaytaramiz.",
+   "tags": "[busy, chatty]",
+   "start": 19.911,
+   "end": 24.999
+  },
+  {
+   "id": "l5",
+   "speaker": "gulnora",
+   "text": "Kam qo'ysak, odamlar nima deydi?",
+   "tags": "[worried, half whisper]",
+   "start": 25.199,
+   "end": 27.317
+  },
+  {
+   "id": "l6",
+   "speaker": "shahzoda",
+   "text": "To'yimizning videosi 40 ming ko'rildi!",
+   "tags": "[excited, looking at phone]",
+   "start": 27.667,
+   "end": 29.865
+  },
+  {
+   "id": "l7",
+   "speaker": "buvi",
+   "text": "Bizning to'yimizni 40 kishi ko'rgan edi. Lekin 50 yil birga yashadik.",
+   "tags": "[calm, dry humor, slow]",
+   "start": 30.165,
+   "end": 35.537
+  },
+  {
+   "id": "l8",
+   "speaker": "rustam",
+   "text": "Ona, qo'ying, endi zamon boshqa.",
+   "tags": "[laughs lightly, dismissive]",
+   "start": 35.787,
+   "end": 39.235
+  },
+  {
+   "id": "sms",
+   "speaker": "off",
+   "text": "",
+   "start": 39.235,
+   "end": 40.435,
+   "nosub": true
+  },
+  {
+   "id": "l9",
+   "speaker": "bekzod",
+   "text": "Dada... men kredit olmaganman-ku?",
+   "tags": "[confused]",
+   "start": 40.435,
+   "end": 43.022
+  },
+  {
+   "id": "look",
+   "speaker": "off",
+   "text": "",
+   "start": 43.022,
+   "end": 43.822,
+   "nosub": true
+  },
+  {
+   "id": "l10",
+   "speaker": "rustam",
+   "text": "Mebel uchun. Sening pasportingga rasmiylashtirgan edik. Xavotir olma, o'zim to'layman.",
+   "tags": "[hurried, embarrassed]",
+   "start": 43.822,
+   "end": 48.022
+  },
+  {
+   "id": "l11",
+   "speaker": "gulnora",
+   "text": "Bekzodjon, choyingiz sovib qoldi. Madina, yana non olib keling.",
+   "tags": "[quickly changing the subject]",
+   "start": 48.272,
+   "end": 51.999
+  },
+  {
+   "id": "ayv",
+   "speaker": "off",
+   "text": "",
+   "start": 51.999,
+   "end": 53.199,
+   "nosub": true
+  },
+  {
+   "id": "l12",
+   "speaker": "rustam",
+   "text": "Sen hisobchisan. Bir qarab ber. Faqat onangga aytma. Hech kimga aytma.",
+   "tags": "[quiet, ashamed, low voice]",
+   "start": 53.199,
+   "end": 58.029
+  },
+  {
+   "id": "note",
+   "speaker": "off",
+   "text": "",
+   "start": 58.029,
+   "end": 61.029,
+   "nosub": true
+  },
+  {
+   "id": "reveal",
+   "speaker": "off",
+   "text": "",
+   "start": 61.029,
+   "end": 62.129,
+   "nosub": true
+  },
+  {
+   "id": "l13",
+   "speaker": "narrator",
+   "text": "Mening oyligim 4,5 million. Oilani boqib, oyiga 1 milliondan to'lay olsam... 10 yil. Bu ham foizsiz hisob.",
+   "tags": "[heavy, slow narration]",
+   "start": 62.129,
+   "end": 70.471
+  },
+  {
+   "id": "pct",
+   "speaker": "off",
+   "text": "",
+   "start": 70.471,
+   "end": 71.971,
+   "nosub": true
+  },
+  {
+   "id": "bed",
+   "speaker": "off",
+   "text": "",
+   "start": 71.971,
+   "end": 73.071,
+   "nosub": true
+  },
+  {
+   "id": "l14",
+   "speaker": "bekzod",
+   "text": "Dadam \"hech kimga aytma\" dedi.",
+   "tags": "[tired, quiet]",
+   "start": 73.071,
+   "end": 74.995
+  },
+  {
+   "id": "l15",
+   "speaker": "madina",
+   "text": "Ertalab o'zim ko'rdim. Soat beshda o'tirgan ekanlar. Yashirgan sari og'irlashadi.",
+   "tags": "[soft, caring]",
+   "start": 75.345,
+   "end": 80.432
+  },
+  {
+   "id": "l16",
+   "speaker": "bekzod",
+   "text": "Nima qilay? 120 million.",
+   "tags": "[desperate]",
+   "start": 80.732,
+   "end": 83.001
+  },
+  {
+   "id": "l17",
+   "speaker": "madina",
+   "text": "Avval hammasini bitta varaqqa yozamiz. Qog'oz qarzni kamaytirmaydi, lekin qo'rquvni kamaytiradi.",
+   "tags": "[gentle but firm]",
+   "start": 83.301,
+   "end": 89.281
+  },
+  {
+   "id": "l18",
+   "speaker": "madina",
+   "text": "Qo'rqqan odam to'g'ri qaror qilolmaydi.",
+   "tags": "[gentle]",
+   "start": 89.431,
+   "end": 92.077
+  },
+  {
+   "id": "table",
+   "speaker": "off",
+   "text": "",
+   "start": 92.077,
+   "end": 95.777,
+   "nosub": true
+  },
+  {
+   "id": "l19",
+   "speaker": "bekzod",
+   "text": "Ikkitasi foizli. Qaysi biridan boshlaymiz? Umuman, bu foiz... to'g'rimi o'zi?",
+   "tags": "[worried]",
+   "start": 95.777,
+   "end": 101.171
+  },
+  {
+   "id": "l20",
+   "speaker": "madina",
+   "text": "Bunisini men bilmayman. Lekin kim bilishini bilaman.",
+   "tags": "[thoughtful, then hopeful]",
+   "start": 101.471,
+   "end": 104.861
+  },
+  {
+   "id": "mosq",
+   "speaker": "off",
+   "text": "",
+   "start": 104.861,
+   "end": 106.661,
+   "nosub": true
+  },
+  {
+   "id": "inside",
+   "speaker": "off",
+   "text": "",
+   "start": 106.661,
+   "end": 108.461,
+   "nosub": true
+  },
+  {
+   "id": "l21",
+   "speaker": "domla",
+   "text": "Kuyov bola, to'ydan keyin bunaqa xafa o'tirmaydilar-ku. Tinchlikmi?",
+   "tags": "[warm, gentle, friendly]",
+   "start": 108.461,
+   "end": 112.17
+  },
+  {
+   "id": "l22",
+   "speaker": "bekzod",
+   "text": "Domla, bu gap ikkimiz orasida qolsin. To'y qarzi. 120 million.",
+   "tags": "[quiet, ashamed]",
+   "start": 112.47,
+   "end": 117.205
+  },
+  {
+   "id": "l23",
+   "speaker": "domla",
+   "text": "Qolsin. Qarz bo'lsa, yechimi ham bor. Qanaqa qarz? Foizlisi ham bormi?",
+   "tags": "[calm, reassuring]",
+   "start": 117.505,
+   "end": 122.259
+  },
+  {
+   "id": "paper",
+   "speaker": "off",
+   "text": "",
+   "start": 122.259,
+   "end": 123.759,
+   "nosub": true
+  },
+  {
+   "id": "l24",
+   "speaker": "domla",
+   "text": "Bekzodjon, sizdan yashirmayman. Foiz bu ribo. Alloh uni harom qilgan, u katta gunohlardan.",
+   "tags": "[serious, gentle]",
+   "start": 123.759,
+   "end": 129.697
+  },
+  {
+   "id": "l25",
+   "speaker": "domla",
+   "text": "Dadangiz sudxo'rga hozirgacha qancha to'ladi?",
+   "tags": "[softer]",
+   "start": 130.097,
+   "end": 132.988
+  },
+  {
+   "id": "l26",
+   "speaker": "bekzod",
+   "text": "Ikki oyda 10 million.",
+   "tags": "[quiet]",
+   "start": 133.238,
+   "end": 134.801
+  },
+  {
+   "id": "l27",
+   "speaker": "domla",
+   "text": "Qarz qancha kamaydi?",
+   "tags": "[calm question]",
+   "start": 135.101,
+   "end": 136.611
+  },
+  {
+   "id": "l28",
+   "speaker": "bekzod",
+   "text": "...Umuman kamaymadi.",
+   "tags": "[slowly, realizing]",
+   "start": 136.911,
+   "end": 139.145
+  },
+  {
+   "id": "l29",
+   "speaker": "domla",
+   "text": "Ana. Qur'onda aynan shu aytilgan.",
+   "tags": "[gentle]",
+   "start": 139.545,
+   "end": 142.036
+  },
+  {
+   "id": "nur1in",
+   "speaker": "off",
+   "text": "",
+   "start": 142.036,
+   "end": 142.936,
+   "nosub": true
+  },
+  {
+   "id": "l30",
+   "speaker": "domla",
+   "text": "Alloh riboni yo'q qiladi, sadaqalarni esa ziyoda qiladi.",
+   "tags": "[reverent, slow, calm]",
+   "start": 142.936,
+   "end": 147.082,
+   "nosub": true
+  },
+  {
+   "id": "nur1out",
+   "speaker": "off",
+   "text": "",
+   "start": 147.082,
+   "end": 148.982,
+   "nosub": true
+  },
+  {
+   "id": "l31",
+   "speaker": "domla",
+   "text": "Lekin tavba eshigi doim ochiq. Uchta narsani qiling.",
+   "tags": "[warm, encouraging]",
+   "start": 149.282,
+   "end": 152.584
+  },
+  {
+   "id": "l32",
+   "speaker": "domla",
+   "text": "Birinchisi: Allohga tavba qilinglar.",
+   "tags": "[calm, clear]",
+   "start": 152.884,
+   "end": 155.264
+  },
+  {
+   "id": "l33",
+   "speaker": "domla",
+   "text": "Ikkinchisi: bugundan boshlab bitta ham yangi foizli qarz olmanglar. Hatto to'y uchun ham.",
+   "tags": "[calm, clear, firm]",
+   "start": 155.564,
+   "end": 160.936
+  },
+  {
+   "id": "l34",
+   "speaker": "domla",
+   "text": "Uchinchisi: foizlilarini hammasidan oldin, imkon qadar tez yopinglar.",
+   "tags": "[calm, clear]",
+   "start": 161.236,
+   "end": 165.728
+  },
+  {
+   "id": "l35",
+   "speaker": "bekzod",
+   "text": "Dadamga qanday aytaman? U bilsa...",
+   "tags": "[worried]",
+   "start": 166.128,
+   "end": 168.634
+  },
+  {
+   "id": "l36",
+   "speaker": "domla",
+   "text": "Ayblamang. U sizni deb shu yukni ko'tardi. Hurmat bilan, yonida turib ayting.",
+   "tags": "[kind, firm]",
+   "start": 168.934,
+   "end": 173.363
+  },
+  {
+   "id": "l37",
+   "speaker": "domla",
+   "text": "Mana bu duoni har kuni o'qing. Payg'ambarimiz alayhissalom ham qarzning og'irligidan panoh so'raganlar.",
+   "tags": "[warm]",
+   "start": 173.663,
+   "end": 179.228
+  },
+  {
+   "id": "nur2in",
+   "speaker": "off",
+   "text": "",
+   "start": 179.228,
+   "end": 180.128,
+   "nosub": true
+  },
+  {
+   "id": "l38",
+   "speaker": "domla",
+   "text": "Allohim, g'am-tashvishdan, ojizlik va dangasalikdan, baxillik va qo'rqoqlikdan, qarzning og'irligidan va odamlarning g'olib kelishidan Sendan panoh so'rayman.",
+   "tags": "[reverent, slow, calm]",
+   "start": 180.128,
+   "end": 190.611,
+   "nosub": true
+  },
+  {
+   "id": "nur2out",
+   "speaker": "off",
+   "text": "",
+   "start": 190.611,
+   "end": 192.411,
+   "nosub": true
+  },
+  {
+   "id": "l39",
+   "speaker": "domla",
+   "text": "Aytgancha, Qur'ondagi eng uzun oyat qarz haqida. U qarzni yozib qo'yishni buyuradi.",
+   "tags": "[smiling, warm]",
+   "start": 192.911,
+   "end": 198.338
+  },
+  {
+   "id": "l40",
+   "speaker": "domla",
+   "text": "Kelinchakingiz to'g'ri qilibdi.",
+   "tags": "[smiling]",
+   "start": 198.538,
+   "end": 200.945
+  },
+  {
+   "id": "tip",
+   "speaker": "off",
+   "text": "",
+   "start": 200.945,
+   "end": 205.145,
+   "nosub": true
+  },
+  {
+   "id": "eve",
+   "speaker": "off",
+   "text": "",
+   "start": 205.145,
+   "end": 206.845,
+   "nosub": true
+  },
+  {
+   "id": "l41",
+   "speaker": "bekzod",
+   "text": "Dada, hisobladim. Domla bilan ham gaplashdim. Avval Ziyod akaning qarzidan va kreditdan chiqamiz.",
+   "tags": "[respectful, calm, careful]",
+   "start": 206.845,
+   "end": 213.293
+  },
+  {
+   "id": "l42",
+   "speaker": "bekzod",
+   "text": "Va boshqa hech qachon foizga qarz olmaymiz. Oyimga ham aytishimiz kerak.",
+   "tags": "[respectful, firm]",
+   "start": 213.593,
+   "end": 217.57
+  },
+  {
+   "id": "l43",
+   "speaker": "rustam",
+   "text": "Onang bilsa, ertaga butun mahalla biladi. Odamlar nima deydi?!",
+   "tags": "[sharp, scared, raising voice]",
+   "start": 217.87,
+   "end": 221.493
+  },
+  {
+   "id": "gag",
+   "speaker": "off",
+   "text": "",
+   "start": 221.493,
+   "end": 222.493,
+   "nosub": true
+  },
+  {
+   "id": "l44",
+   "speaker": "bekzod",
+   "text": "Dada... bu to'y meniki edi. Qarz ham meniki. Birga to'laymiz.",
+   "tags": "[soft, emotional]",
+   "start": 222.793,
+   "end": 227.474
+  },
+  {
+   "id": "stare",
+   "speaker": "off",
+   "text": "",
+   "start": 227.474,
+   "end": 228.974,
+   "nosub": true
+  },
+  {
+   "id": "knock",
+   "speaker": "off",
+   "text": "",
+   "start": 228.974,
+   "end": 230.474,
+   "nosub": true
+  },
+  {
+   "id": "gate",
+   "speaker": "off",
+   "text": "",
+   "start": 230.474,
+   "end": 230.874,
+   "nosub": true
+  },
+  {
+   "id": "l45",
+   "speaker": "ziyod",
+   "text": "Rustam aka, to'y muborak bo'lsin! Zo'r to'y bo'ldi, butun shahar gapiryapti.",
+   "tags": "[smooth, smiling, falsely friendly]",
+   "start": 230.874,
+   "end": 235.4
+  },
+  {
+   "id": "l46",
+   "speaker": "ziyod",
+   "text": "Bu oyning foizi. 5 million. Ertagacha.",
+   "tags": "[calm, cold]",
+   "start": 235.8,
+   "end": 239.269
+  },
+  {
+   "id": "turn",
+   "speaker": "off",
+   "text": "",
+   "start": 239.269,
+   "end": 239.669,
+   "nosub": true
+  },
+  {
+   "id": "l47",
+   "speaker": "ziyod",
+   "text": "Aytgancha, qizingiz ham bo'yi yetib qolibdi. Uning to'yiga ham kerak bo'lsa, bemalol. Foizi o'sha-o'sha.",
+   "tags": "[sly, slow]",
+   "start": 239.869,
+   "end": 246.603
+  },
+  {
+   "id": "away",
+   "speaker": "off",
+   "text": "",
+   "start": 246.603,
+   "end": 248.203,
+   "nosub": true
+  },
+  {
+   "id": "corr",
+   "speaker": "off",
+   "text": "",
+   "start": 248.203,
+   "end": 250.803,
+   "nosub": true
+  },
+  {
+   "id": "final",
+   "speaker": "off",
+   "text": "",
+   "start": 250.803,
+   "end": 253.003,
+   "nosub": true
+  },
+  {
+   "id": "end",
+   "speaker": "off",
+   "text": "",
+   "start": 253.003,
+   "end": 256.603,
+   "nosub": true
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "end": 0.3,
+   "bg": "toyxona",
+   "actors": [
+    {
+     "char": "bekzod",
+     "x": 380,
+     "y": 1250,
+     "scale": 0.5,
+     "facing": 1,
+     "expr": "happy"
+    },
+    {
+     "char": "madina_kelin",
+     "x": 500,
+     "y": 1250,
+     "scale": 0.5,
+     "facing": -1,
+     "expr": "shy"
+    }
+   ],
+   "props": [
+    {
+     "type": "cake",
+     "x": 820,
+     "y": 1280
+    }
+   ],
+   "ov": [
+    {
+     "type": "flash",
+     "t0": 0,
+     "t1": 0.25,
+     "a": 0.8
+    }
+   ],
+   "camera": [
+    [
+     0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     0.3,
+     {
+      "zoom": 1.06,
+      "x": 540,
+      "y": 960
+     }
+    ]
+   ]
+  },
+  {
+   "start": 0.3,
+   "end": 3.218,
+   "bg": "toyxona",
+   "actors": [
+    {
+     "char": "bekzod",
+     "x": 380,
+     "y": 1250,
+     "scale": 0.5,
+     "facing": 1,
+     "expr": "happy"
+    },
+    {
+     "char": "madina_kelin",
+     "x": 500,
+     "y": 1250,
+     "scale": 0.5,
+     "facing": -1,
+     "expr": "shy"
+    },
+    {
+     "char": "rustam",
+     "x": 560,
+     "y": 1640,
+     "scale": 1.1,
+     "facing": 1,
+     "expr": "proud",
+     "arms": "mic",
+     "hold": "mic",
+     "gesture": [
+      [
+       0.2,
+       "nod"
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "cake",
+     "x": 820,
+     "y": 1280
+    }
+   ],
+   "ov": [],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     2.918,
+     {
+      "zoom": 1.12,
+      "x": 560,
+      "y": 1050
+     }
+    ]
+   ]
+  },
+  {
+   "start": 3.218,
+   "end": 8.024,
+   "bg": "black",
+   "actors": [],
+   "props": [],
+   "ov": [
+    {
+     "type": "calc",
+     "t0": 3.3683539999999996,
+     "t1": 8.023729,
+     "taps": [
+      0.402,
+      0.822,
+      1.242,
+      1.662,
+      2.082,
+      2.502,
+      2.922,
+      3.342,
+      3.762,
+      4.182
+     ]
+    }
+   ]
+  },
+  {
+   "start": 8.024,
+   "end": 9.924,
+   "bg": "black",
+   "actors": [],
+   "props": [],
+   "ov": [
+    {
+     "type": "counter",
+     "t0": 8.023729,
+     "t1": 9.923729,
+     "value": "? ? ?",
+     "roll": 1.3,
+     "big": true,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "start": 9.924,
+   "end": 12.524,
+   "bg": "hovli",
+   "actors": [
+    {
+     "char": "madina",
+     "x": 700,
+     "y": 1560,
+     "facing": -1,
+     "expr": "neutral",
+     "arms": "broom",
+     "hold": "broom",
+     "move": [
+      [
+       0.0,
+       [
+        1250,
+        1560
+       ]
+      ],
+      [
+       1.3,
+       [
+        700,
+        1560
+       ]
+      ]
+     ],
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       1.7,
+       0
+      ],
+      [
+       2.1,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#0a1040",
+     "a": 0.28
+    },
+    {
+     "type": "title",
+     "t0": 10.023729,
+     "t1": 13.123728999999999
+    },
+    {
+     "type": "caption",
+     "t0": 10.223729,
+     "t1": 12.523729,
+     "text": "To'ydan keyingi tong · 5:00",
+     "y": 1500
+    },
+    {
+     "type": "fade",
+     "t0": 9.924,
+     "t1": 10.274,
+     "dir": "in"
+    }
+   ],
+   "bg_options": {
+    "mode": "dawn",
+    "silhouette": true
+   },
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     2.6,
+     {
+      "zoom": 1.05,
+      "x": 540,
+      "y": 980
+     }
+    ]
+   ]
+  },
+  {
+   "start": 12.524,
+   "end": 13.774,
+   "bg": "kitchen2",
+   "actors": [
+    {
+     "char": "rustam",
+     "x": 330,
+     "y": 1500,
+     "pose": "sit",
+     "facing": 1,
+     "expr": [
+      [
+       0.0,
+       "tired"
+      ],
+      [
+       0.8,
+       "surprised"
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "forehead"
+      ],
+      [
+       0.8,
+       "table"
+      ]
+     ],
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.8,
+       0.5
+      ]
+     ]
+    },
+    {
+     "char": "madina",
+     "x": 870,
+     "y": 1530,
+     "scale": 0.95,
+     "facing": -1,
+     "expr": "neutral",
+     "arms": "broom",
+     "hold": "broom",
+     "move": [
+      [
+       0.0,
+       [
+        1250,
+        1530
+       ]
+      ],
+      [
+       0.9,
+       [
+        870,
+        1530
+       ]
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "kitchen_table",
+     "x": 380,
+     "y": 1600,
+     "w": 600,
+     "items": [
+      "daftar_open",
+      "calc",
+      "tea"
+     ]
+    }
+   ],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#050a25",
+     "a": 0.45,
+     "spot": [
+      330,
+      700,
+      900
+     ]
+    }
+   ],
+   "bg_options": {
+    "mode": "dawn"
+   },
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.05,
+      "x": 514.2857142857142,
+      "y": 1005.7142857142858
+     }
+    ],
+    [
+     1.3,
+     {
+      "zoom": 1.1,
+      "x": 520,
+      "y": 1047.2727272727275
+     }
+    ]
+   ]
+  },
+  {
+   "start": 13.774,
+   "end": 19.111,
+   "bg": "kitchen2",
+   "actors": [
+    {
+     "char": "rustam",
+     "x": 330,
+     "y": 1500,
+     "pose": "sit",
+     "facing": 1,
+     "expr": [
+      [
+       0.05,
+       "happy"
+      ],
+      [
+       2.45,
+       "warm"
+      ]
+     ],
+     "hold": [
+      [
+       0.05,
+       "daftar"
+      ],
+      [
+       0.75,
+       null
+      ]
+     ],
+     "arms": [
+      [
+       0.05,
+       "give"
+      ],
+      [
+       0.75,
+       "rest"
+      ]
+     ],
+     "turn": 0.5
+    },
+    {
+     "char": "madina",
+     "x": 870,
+     "y": 1530,
+     "scale": 0.95,
+     "facing": -1,
+     "expr": [
+      [
+       0.05,
+       "shy"
+      ]
+     ],
+     "arms": "broom",
+     "hold": "broom",
+     "gesture": [
+      [
+       4.438,
+       "nod"
+      ]
+     ],
+     "move": [
+      [
+       0.05,
+       [
+        870,
+        1530
+       ]
+      ],
+      [
+       5.138,
+       [
+        870,
+        1530
+       ]
+      ],
+      [
+       5.338,
+       [
+        1250,
+        1530
+       ]
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "kitchen_table",
+     "x": 380,
+     "y": 1600,
+     "w": 600,
+     "items": [
+      "calc",
+      "tea"
+     ]
+    }
+   ],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#050a25",
+     "a": 0.45,
+     "spot": [
+      330,
+      700,
+      900
+     ]
+    }
+   ],
+   "bg_options": {
+    "mode": "dawn"
+   },
+   "camera": [
+    [
+     0.05,
+     {
+      "zoom": 1.1,
+      "x": 520,
+      "y": 1047.2727272727275
+     }
+    ],
+    [
+     5.337,
+     {
+      "zoom": 1.14,
+      "x": 520,
+      "y": 1077.8947368421052
+     }
+    ]
+   ]
+  },
+  {
+   "start": 19.111,
+   "end": 52.249,
+   "bg": "dining",
+   "actors": [
+    {
+     "char": "buvi",
+     "x": 110,
+     "y": 1500,
+     "scale": 0.62,
+     "facing": 1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "warm"
+      ],
+      [
+       11.054,
+       "neutral"
+      ],
+      [
+       16.025,
+       "warm"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       null
+      ],
+      [
+       10.654,
+       "tea"
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "rest"
+      ],
+      [
+       10.654,
+       "phone"
+      ]
+     ]
+    },
+    {
+     "char": "rustam",
+     "x": 290,
+     "y": 1500,
+     "scale": 0.62,
+     "facing": 1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "neutral"
+      ],
+      [
+       16.675,
+       "laughing"
+      ],
+      [
+       20.124,
+       "happy"
+      ],
+      [
+       21.324,
+       "surprised"
+      ],
+      [
+       23.911,
+       "scared"
+      ],
+      [
+       24.711,
+       "ashamed"
+      ]
+     ],
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       23.911,
+       0
+      ],
+      [
+       24.111,
+       0.5
+      ]
+     ]
+    },
+    {
+     "char": "gulnora",
+     "x": 455,
+     "y": 1500,
+     "scale": 0.62,
+     "facing": 1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "happy"
+      ],
+      [
+       6.087,
+       "worried"
+      ],
+      [
+       8.506,
+       "neutral"
+      ],
+      [
+       23.911,
+       "scared"
+      ],
+      [
+       29.16,
+       "happy"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       "daftar"
+      ],
+      [
+       8.506,
+       null
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "read"
+      ],
+      [
+       8.506,
+       "rest"
+      ]
+     ],
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       23.911,
+       0
+      ],
+      [
+       24.111,
+       -0.8
+      ],
+      [
+       24.711,
+       -0.8
+      ],
+      [
+       24.911,
+       0
+      ]
+     ]
+    },
+    {
+     "char": "shahzoda",
+     "x": 630,
+     "y": 1500,
+     "scale": 0.62,
+     "facing": -1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "neutral"
+      ],
+      [
+       8.556,
+       "happy"
+      ],
+      [
+       11.054,
+       "surprised"
+      ],
+      [
+       16.425,
+       "neutral"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       null
+      ],
+      [
+       8.156,
+       "phone"
+      ],
+      [
+       11.354,
+       null
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "rest"
+      ],
+      [
+       8.156,
+       "phone"
+      ],
+      [
+       11.354,
+       "rest"
+      ]
+     ]
+    },
+    {
+     "char": "madina",
+     "x": 800,
+     "y": 1500,
+     "scale": 0.62,
+     "facing": -1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "neutral"
+      ],
+      [
+       21.324,
+       "worried"
+      ]
+     ]
+    },
+    {
+     "char": "bekzod",
+     "x": 965,
+     "y": 1500,
+     "scale": 0.62,
+     "facing": -1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "neutral"
+      ],
+      [
+       20.524,
+       "surprised"
+      ],
+      [
+       23.911,
+       "worried"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       null
+      ],
+      [
+       20.124,
+       "phone"
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "rest"
+      ],
+      [
+       20.124,
+       "phone"
+      ],
+      [
+       23.911,
+       "rest"
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "xontaxta",
+     "x": 540,
+     "y": 1660,
+     "w": 1040
+    }
+   ],
+   "ov": [
+    {
+     "type": "sms",
+     "t0": 39.385146000000006,
+     "t1": 43.22206300000001
+    },
+    {
+     "type": "fade",
+     "t0": 19.111,
+     "t1": 19.411,
+     "dir": "in"
+    }
+   ],
+   "camera": [
+    [
+     -0.0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     0.65,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     0.9,
+     {
+      "zoom": 1.7,
+      "x": 455,
+      "y": 1330
+     }
+    ],
+    [
+     8.306,
+     {
+      "zoom": 1.7,
+      "x": 455,
+      "y": 1330
+     }
+    ],
+    [
+     8.556,
+     {
+      "zoom": 1.7,
+      "x": 630,
+      "y": 1330
+     }
+    ],
+    [
+     10.804,
+     {
+      "zoom": 1.7,
+      "x": 630,
+      "y": 1330
+     }
+    ],
+    [
+     11.054,
+     {
+      "zoom": 1.7,
+      "x": 317.6470588235294,
+      "y": 1330
+     }
+    ],
+    [
+     16.426,
+     {
+      "zoom": 1.7,
+      "x": 317.6470588235294,
+      "y": 1330
+     }
+    ],
+    [
+     16.676,
+     {
+      "zoom": 1.7,
+      "x": 317.6470588235294,
+      "y": 1330
+     }
+    ],
+    [
+     20.224,
+     {
+      "zoom": 1.7,
+      "x": 317.6470588235294,
+      "y": 1330
+     }
+    ],
+    [
+     20.224,
+     {
+      "zoom": 1.7,
+      "x": 762.3529411764706,
+      "y": 1330
+     }
+    ],
+    [
+     23.961,
+     {
+      "zoom": 1.7,
+      "x": 762.3529411764706,
+      "y": 1330
+     }
+    ],
+    [
+     24.161,
+     {
+      "zoom": 1.45,
+      "x": 372.5,
+      "y": 1257.9310344827586
+     }
+    ],
+    [
+     28.961,
+     {
+      "zoom": 1.45,
+      "x": 372.5,
+      "y": 1257.9310344827586
+     }
+    ],
+    [
+     29.211,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     33.138,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ]
+   ]
+  },
+  {
+   "start": 52.249,
+   "end": 58.379,
+   "bg": "ayvon",
+   "actors": [
+    {
+     "char": "rustam",
+     "x": 360,
+     "y": 1560,
+     "facing": 1,
+     "expr": [
+      [
+       0.0,
+       "worried"
+      ],
+      [
+       0.95,
+       "ashamed"
+      ]
+     ],
+     "gesture": [
+      [
+       0.05,
+       "shake"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       null
+      ],
+      [
+       0.55,
+       "daftar"
+      ],
+      [
+       0.85,
+       null
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "rest"
+      ],
+      [
+       0.5,
+       "give"
+      ],
+      [
+       1.15,
+       "rest"
+      ]
+     ]
+    },
+    {
+     "char": "bekzod",
+     "x": 730,
+     "y": 1560,
+     "facing": -1,
+     "expr": [
+      [
+       0.0,
+       "neutral"
+      ],
+      [
+       0.95,
+       "worried"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       null
+      ],
+      [
+       0.85,
+       "daftar"
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "rest"
+      ],
+      [
+       0.85,
+       "read"
+      ]
+     ]
+    }
+   ],
+   "props": [],
+   "ov": [],
+   "camera": [
+    [
+     -0.0,
+     {
+      "zoom": 1.15,
+      "x": 540,
+      "y": 1085.2173913043478
+     }
+    ],
+    [
+     6.13,
+     {
+      "zoom": 1.25,
+      "x": 540,
+      "y": 1152.0
+     }
+    ]
+   ]
+  },
+  {
+   "start": 58.379,
+   "end": 71.971,
+   "bg": "ayvon",
+   "actors": [
+    {
+     "char": "bekzod",
+     "x": 600,
+     "y": 1560,
+     "facing": -1,
+     "expr": "worried",
+     "hold": "daftar",
+     "arms": "read"
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "notebook",
+     "t0": 58.379126000000014,
+     "t1": 71.97070900000001,
+     "y": 520,
+     "step": 0.55,
+     "hl": 12.091583
+    },
+    {
+     "type": "counter",
+     "t0": 61.02912600000001,
+     "t1": 71.97070900000001,
+     "value": "120 000 000",
+     "roll": 0.8,
+     "y": 60,
+     "extra": "+5 000 000 / oy",
+     "extra_t": 9.591583000000007
+    }
+   ],
+   "camera": [
+    [
+     -0.0,
+     {
+      "zoom": 1.6,
+      "x": 600,
+      "y": 1150
+     }
+    ],
+    [
+     13.592,
+     {
+      "zoom": 1.75,
+      "x": 600,
+      "y": 1150
+     }
+    ]
+   ]
+  },
+  {
+   "start": 71.971,
+   "end": 75.245,
+   "bg": "bedroom",
+   "actors": [
+    {
+     "char": "bekzod",
+     "x": 380,
+     "y": 1540,
+     "facing": 1,
+     "floor": true,
+     "expr": "tired",
+     "hold": "daftar",
+     "arms": "lap"
+    },
+    {
+     "char": "madina",
+     "x": 900,
+     "y": 1540,
+     "scale": 0.95,
+     "facing": -1,
+     "expr": "worried",
+     "move": [
+      [
+       0.0,
+       [
+        1250,
+        1540
+       ]
+      ],
+      [
+       1.3,
+       [
+        1250,
+        1540
+       ]
+      ],
+      [
+       3.274,
+       [
+        880,
+        1540
+       ]
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gifts",
+     "x": 820,
+     "y": 1330
+    }
+   ],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#05051a",
+     "a": 0.25,
+     "spot": [
+      300,
+      700,
+      1000
+     ]
+    },
+    {
+     "type": "fade",
+     "t0": 71.971,
+     "t1": 72.321,
+     "dir": "in"
+    }
+   ],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     3.024,
+     {
+      "zoom": 1.08,
+      "x": 520,
+      "y": 1031.1111111111113
+     }
+    ]
+   ]
+  },
+  {
+   "start": 75.245,
+   "end": 101.471,
+   "bg": "bedroom",
+   "actors": [
+    {
+     "char": "bekzod",
+     "x": 380,
+     "y": 1540,
+     "facing": 1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "tired"
+      ],
+      [
+       5.487,
+       "worried"
+      ],
+      [
+       14.186,
+       "thinking"
+      ],
+      [
+       20.532,
+       "worried"
+      ]
+     ],
+     "hold": "daftar",
+     "arms": "lap"
+    },
+    {
+     "char": "madina",
+     "x": 650,
+     "y": 1540,
+     "scale": 0.95,
+     "facing": -1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "warm"
+      ],
+      [
+       5.487,
+       "neutral"
+      ],
+      [
+       8.056,
+       "warm"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       null
+      ],
+      [
+       8.056,
+       "paper"
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "rest"
+      ],
+      [
+       8.056,
+       "read"
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gifts",
+     "x": 900,
+     "y": 1330
+    }
+   ],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#05051a",
+     "a": 0.25,
+     "spot": [
+      300,
+      700,
+      1000
+     ]
+    },
+    {
+     "type": "table",
+     "t0": 92.07683299999998,
+     "t1": 101.47112499999999,
+     "y": 330,
+     "step": 0.55,
+     "circle": 2.6000000000000085
+    }
+   ],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.25,
+      "x": 520,
+      "y": 1152.0
+     }
+    ],
+    [
+     16.832,
+     {
+      "zoom": 1.3,
+      "x": 520,
+      "y": 1181.5384615384614
+     }
+    ]
+   ]
+  },
+  {
+   "start": 101.471,
+   "end": 105.361,
+   "bg": "bedroom",
+   "actors": [
+    {
+     "char": "bekzod",
+     "x": 380,
+     "y": 1540,
+     "facing": 1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "worried"
+      ],
+      [
+       2.99,
+       "surprised"
+      ]
+     ],
+     "hold": "daftar",
+     "arms": "lap",
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       2.79,
+       0
+      ],
+      [
+       3.19,
+       0.5
+      ]
+     ]
+    },
+    {
+     "char": "madina",
+     "x": 650,
+     "y": 1540,
+     "scale": 0.95,
+     "facing": -1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "thinking"
+      ],
+      [
+       1.2,
+       "warm"
+      ]
+     ],
+     "hold": "paper",
+     "arms": "read",
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.9,
+       0
+      ],
+      [
+       1.3,
+       -0.9
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "gifts",
+     "x": 900,
+     "y": 1330
+    }
+   ],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#05051a",
+     "a": 0.25,
+     "spot": [
+      300,
+      700,
+      1000
+     ]
+    }
+   ],
+   "camera": [
+    [
+     -0.0,
+     {
+      "zoom": 1.25,
+      "x": 520,
+      "y": 1152.0
+     }
+    ],
+    [
+     1.0,
+     {
+      "zoom": 1.25,
+      "x": 520,
+      "y": 1152.0
+     }
+    ],
+    [
+     3.89,
+     {
+      "zoom": 1.35,
+      "x": 680.0,
+      "y": 1050
+     }
+    ]
+   ]
+  },
+  {
+   "start": 104.861,
+   "end": 106.661,
+   "bg": "masjid_tash",
+   "actors": [
+    {
+     "char": "namozxon1",
+     "x": 520,
+     "y": 1520,
+     "scale": 0.7,
+     "facing": -1,
+     "move": [
+      [
+       0.0,
+       [
+        540,
+        1500
+       ]
+      ],
+      [
+       1.8,
+       [
+        150,
+        1560
+       ]
+      ]
+     ]
+    },
+    {
+     "char": "namozxon2",
+     "x": 560,
+     "y": 1520,
+     "scale": 0.7,
+     "facing": 1,
+     "move": [
+      [
+       0.3,
+       [
+        560,
+        1500
+       ]
+      ],
+      [
+       1.8,
+       [
+        880,
+        1560
+       ]
+      ]
+     ]
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "caption",
+     "t0": 105.06079199999999,
+     "t1": 106.66079199999999,
+     "text": "Tong. Bomdoddan keyin",
+     "y": 220
+    },
+    {
+     "type": "fade",
+     "t0": 104.861,
+     "t1": 105.261,
+     "dir": "in"
+    }
+   ],
+   "bg_options": {
+    "mode": "dawn"
+   },
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     1.8,
+     {
+      "zoom": 1.05,
+      "x": 540,
+      "y": 960
+     }
+    ]
+   ]
+  },
+  {
+   "start": 106.661,
+   "end": 108.461,
+   "bg": "masjid",
+   "actors": [
+    {
+     "char": "bekzod",
+     "x": 760,
+     "y": 1560,
+     "facing": -1,
+     "floor": true,
+     "expr": "sad",
+     "hold": "paper",
+     "arms": "lap"
+    },
+    {
+     "char": "namozxon1",
+     "x": 300,
+     "y": 1560,
+     "facing": -1,
+     "move": [
+      [
+       0.0,
+       [
+        420,
+        1560
+       ]
+      ],
+      [
+       1.8,
+       [
+        -250,
+        1560
+       ]
+      ]
+     ]
+    },
+    {
+     "char": "domla",
+     "x": 430,
+     "y": 1560,
+     "facing": 1,
+     "expr": "warm",
+     "move": [
+      [
+       0.0,
+       [
+        -200,
+        1560
+       ]
+      ],
+      [
+       0.5,
+       [
+        -200,
+        1560
+       ]
+      ],
+      [
+       1.7,
+       [
+        420,
+        1560
+       ]
+      ]
+     ]
+    }
+   ],
+   "props": [],
+   "ov": [],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     1.8,
+     {
+      "zoom": 1.05,
+      "x": 560,
+      "y": 1005.7142857142858
+     }
+    ]
+   ]
+  },
+  {
+   "start": 108.461,
+   "end": 142.186,
+   "bg": "masjid",
+   "actors": [
+    {
+     "char": "domla",
+     "x": 390,
+     "y": 1540,
+     "facing": 1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "warm"
+      ],
+      [
+       9.045,
+       "neutral"
+      ],
+      [
+       14.698,
+       "serious"
+      ],
+      [
+       21.636,
+       "neutral"
+      ],
+      [
+       31.084,
+       "warm"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       null
+      ],
+      [
+       14.398,
+       "paper"
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "rest"
+      ],
+      [
+       14.298,
+       "read"
+      ]
+     ]
+    },
+    {
+     "char": "bekzod",
+     "x": 700,
+     "y": 1540,
+     "facing": -1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "sad"
+      ],
+      [
+       4.01,
+       "ashamed"
+      ],
+      [
+       15.298,
+       "worried"
+      ],
+      [
+       28.45,
+       "surprised"
+      ],
+      [
+       30.684,
+       "thinking"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       "paper"
+      ],
+      [
+       14.398,
+       null
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "lap"
+      ],
+      [
+       13.898,
+       "give"
+      ],
+      [
+       14.498,
+       "lap"
+      ]
+     ],
+     "gesture": [
+      [
+       28.55,
+       "shake"
+      ]
+     ]
+    }
+   ],
+   "props": [],
+   "ov": [],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.2,
+      "x": 540,
+      "y": 1120.0
+     }
+    ],
+    [
+     15.298,
+     {
+      "zoom": 1.25,
+      "x": 540,
+      "y": 1152.0
+     }
+    ],
+    [
+     15.698,
+     {
+      "zoom": 1.4,
+      "x": 470,
+      "y": 1234.2857142857142
+     }
+    ],
+    [
+     24.527,
+     {
+      "zoom": 1.4,
+      "x": 470,
+      "y": 1234.2857142857142
+     }
+    ],
+    [
+     24.777,
+     {
+      "zoom": 1.25,
+      "x": 540,
+      "y": 1152.0
+     }
+    ],
+    [
+     33.575,
+     {
+      "zoom": 1.3,
+      "x": 540,
+      "y": 1181.5384615384614
+     }
+    ]
+   ]
+  },
+  {
+   "start": 142.186,
+   "end": 148.982,
+   "bg": "masjid",
+   "actors": [
+    {
+     "char": "domla",
+     "x": 390,
+     "y": 1540,
+     "facing": 1,
+     "floor": true,
+     "expr": "warm",
+     "hold": "paper",
+     "arms": "read"
+    },
+    {
+     "char": "bekzod",
+     "x": 700,
+     "y": 1540,
+     "facing": -1,
+     "floor": true,
+     "expr": "thinking",
+     "arms": "lap"
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "nur",
+     "t0": 142.03648,
+     "t1": 148.981647,
+     "label": "QUR'ONI KARIM",
+     "y": 760,
+     "lines": [
+      [
+       "“Alloh riboni (barakasini) yo'q qiladi, sadaqalarni esa ziyoda qiladi.”",
+       62,
+       "#ffe6a0",
+       false
+      ],
+      [
+       "Baqara surasi, 276-oyat (ma'no tarjimasi)",
+       38,
+       "#c9d2f0",
+       true
+      ]
+     ]
+    }
+   ],
+   "camera": [
+    [
+     -142.186,
+     {
+      "zoom": 1.3,
+      "x": 540,
+      "y": 1181.5384615384614
+     }
+    ]
+   ]
+  },
+  {
+   "start": 148.982,
+   "end": 179.228,
+   "bg": "masjid",
+   "actors": [
+    {
+     "char": "domla",
+     "x": 390,
+     "y": 1540,
+     "facing": 1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "warm"
+      ],
+      [
+       3.903,
+       "neutral"
+      ],
+      [
+       19.953,
+       "warm"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       "paper"
+      ],
+      [
+       0.8,
+       null
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "give"
+      ],
+      [
+       0.9,
+       "rest"
+      ]
+     ],
+     "gesture": [
+      [
+       20.153,
+       "nod"
+      ]
+     ]
+    },
+    {
+     "char": "bekzod",
+     "x": 700,
+     "y": 1540,
+     "facing": -1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "thinking"
+      ],
+      [
+       17.146,
+       "worried"
+      ],
+      [
+       24.382,
+       "neutral"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       null
+      ],
+      [
+       0.8,
+       "paper"
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "lap"
+      ],
+      [
+       0.7,
+       "lap"
+      ]
+     ],
+     "gesture": [
+      [
+       16.146,
+       "nod"
+      ]
+     ]
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "chips",
+     "t0": 152.88446000000002,
+     "t1": 166.12789800000007,
+     "y": 200,
+     "items": [
+      [
+       0,
+       "Allohga tavba"
+      ],
+      [
+       2.6798960000000136,
+       "Yangi foizli qarz olmaslik"
+      ],
+      [
+       8.351875000000035,
+       "Foizlisini birinchi yopish"
+      ]
+     ]
+    }
+   ],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.25,
+      "x": 540,
+      "y": 1152.0
+     }
+    ],
+    [
+     17.146,
+     {
+      "zoom": 1.3,
+      "x": 560,
+      "y": 1181.5384615384614
+     }
+    ],
+    [
+     19.952,
+     {
+      "zoom": 1.35,
+      "x": 470,
+      "y": 1208.888888888889
+     }
+    ],
+    [
+     30.246,
+     {
+      "zoom": 1.35,
+      "x": 470,
+      "y": 1208.888888888889
+     }
+    ]
+   ]
+  },
+  {
+   "start": 179.228,
+   "end": 192.411,
+   "bg": "masjid",
+   "actors": [
+    {
+     "char": "domla",
+     "x": 390,
+     "y": 1540,
+     "facing": 1,
+     "floor": true,
+     "expr": "warm"
+    },
+    {
+     "char": "bekzod",
+     "x": 700,
+     "y": 1540,
+     "facing": -1,
+     "floor": true,
+     "expr": "neutral",
+     "hold": "paper",
+     "arms": "lap"
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "nur",
+     "t0": 179.2283980000001,
+     "t1": 192.41069000000013,
+     "label": "DUO",
+     "y": 680,
+     "lines": [
+      [
+       "Allohumma inni a'uzu bika minal hammi val hazan, val 'ajzi val kasal, val buxli val jubn, va zola'id-dayni va g'olabatir-rijal.",
+       38,
+       "#c9d2f0",
+       true
+      ],
+      [
+       "Allohim, g'am-tashvishdan, ojizlik va dangasalikdan, baxillik va qo'rqoqlikdan, qarzning og'irligidan va odamlarning g'olib kelishidan Sendan panoh so'rayman.",
+       50,
+       "#ffe6a0",
+       false
+      ],
+      [
+       "Imom Buxoriy rivoyati",
+       36,
+       "#c9d2f0",
+       true
+      ]
+     ]
+    }
+   ],
+   "camera": [
+    [
+     -179.228,
+     {
+      "zoom": 1.35,
+      "x": 470,
+      "y": 1208.888888888889
+     }
+    ]
+   ]
+  },
+  {
+   "start": 192.411,
+   "end": 201.345,
+   "bg": "masjid",
+   "actors": [
+    {
+     "char": "domla",
+     "x": 300,
+     "y": 1580,
+     "facing": 1,
+     "expr": [
+      [
+       0.0,
+       "warm"
+      ],
+      [
+       6.127,
+       "happy"
+      ]
+     ],
+     "move": [
+      [
+       0.0,
+       [
+        160,
+        1580
+       ]
+      ],
+      [
+       0.5,
+       [
+        300,
+        1580
+       ]
+      ]
+     ],
+     "gesture": [
+      [
+       6.427,
+       "nod"
+      ]
+     ]
+    },
+    {
+     "char": "bekzod",
+     "x": 780,
+     "y": 1560,
+     "facing": -1,
+     "floor": true,
+     "expr": [
+      [
+       0.0,
+       "neutral"
+      ],
+      [
+       6.127,
+       "happy"
+      ]
+     ],
+     "hold": "paper",
+     "arms": "lap"
+    }
+   ],
+   "props": [],
+   "ov": [],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.05,
+      "x": 540,
+      "y": 1005.7142857142858
+     }
+    ],
+    [
+     8.534,
+     {
+      "zoom": 1.12,
+      "x": 500,
+      "y": 1062.857142857143
+     }
+    ]
+   ]
+  },
+  {
+   "start": 200.945,
+   "end": 205.145,
+   "bg": "masjid_tash",
+   "actors": [
+    {
+     "char": "bekzod",
+     "x": 700,
+     "y": 1700,
+     "scale": 0.75,
+     "facing": 1,
+     "expr": "warm",
+     "hold": "paper",
+     "arms": "read",
+     "move": [
+      [
+       0.0,
+       [
+        540,
+        1640
+       ]
+      ],
+      [
+       4.2,
+       [
+        760,
+        1700
+       ]
+      ]
+     ]
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "tip",
+     "t0": 201.14487700000012,
+     "t1": 205.14487700000012,
+     "y": 170,
+     "items": [
+      "Hammasini bitta varaqqa yozing",
+      "Yangi foizli qarz olmang, borini birinchi yoping",
+      "Yashirmang: oila bilan gaplashing"
+     ]
+    }
+   ],
+   "bg_options": {
+    "mode": "day"
+   },
+   "camera": [
+    [
+     -200.945,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ]
+   ]
+  },
+  {
+   "start": 205.145,
+   "end": 221.543,
+   "bg": "kitchen2",
+   "actors": [
+    {
+     "char": "rustam",
+     "x": 250,
+     "y": 1500,
+     "pose": "sit",
+     "facing": 1,
+     "expr": [
+      [
+       0.0,
+       "tired"
+      ],
+      [
+       1.7,
+       "neutral"
+      ],
+      [
+       9.448,
+       "surprised"
+      ],
+      [
+       12.725,
+       "angry"
+      ]
+     ],
+     "hold": "tea",
+     "arms": "phone",
+     "gesture": [
+      [
+       12.825,
+       "shake"
+      ]
+     ]
+    },
+    {
+     "char": "bekzod",
+     "x": 830,
+     "y": 1500,
+     "facing": -1,
+     "expr": [
+      [
+       0.0,
+       "serious"
+      ],
+      [
+       8.448,
+       "warm"
+      ],
+      [
+       12.725,
+       "worried"
+      ]
+     ],
+     "move": [
+      [
+       0.0,
+       [
+        1250,
+        1500
+       ]
+      ],
+      [
+       0.8,
+       [
+        830,
+        1500
+       ]
+      ]
+     ],
+     "pose": [
+      [
+       0.0,
+       "stand"
+      ],
+      [
+       0.85,
+       "sit"
+      ]
+     ],
+     "hold": "paper",
+     "arms": [
+      [
+       0.0,
+       "read"
+      ],
+      [
+       1.7,
+       "give"
+      ],
+      [
+       8.148,
+       "read"
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "kitchen_table",
+     "x": 540,
+     "y": 1620,
+     "w": 760,
+     "items": [
+      "teapot",
+      "tea",
+      "tea"
+     ]
+    }
+   ],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#100a25",
+     "a": 0.3,
+     "spot": [
+      300,
+      600,
+      1000
+     ]
+    },
+    {
+     "type": "fade",
+     "t0": 205.145,
+     "t1": 205.495,
+     "dir": "in"
+    }
+   ],
+   "bg_options": {
+    "mode": "eve"
+   },
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.1,
+      "x": 540,
+      "y": 1047.2727272727275
+     }
+    ],
+    [
+     12.725,
+     {
+      "zoom": 1.15,
+      "x": 540,
+      "y": 1085.2173913043478
+     }
+    ],
+    [
+     12.975,
+     {
+      "zoom": 1.5,
+      "x": 360.0,
+      "y": 1150
+     }
+    ],
+    [
+     16.348,
+     {
+      "zoom": 1.55,
+      "x": 348.38709677419354,
+      "y": 1150
+     }
+    ]
+   ]
+  },
+  {
+   "start": 221.543,
+   "end": 222.493,
+   "bg": "qoshnilar",
+   "actors": [
+    {
+     "char": "qoshni1",
+     "x": 210,
+     "y": 1219,
+     "facing": 1,
+     "expr": "surprised",
+     "turn": 0.3
+    },
+    {
+     "char": "qoshni2",
+     "x": 540,
+     "y": 1219,
+     "facing": -1,
+     "expr": "surprised",
+     "turn": 0.3
+    },
+    {
+     "char": "qoshni3",
+     "x": 870,
+     "y": 1219,
+     "facing": -1,
+     "expr": "surprised",
+     "turn": -0.3
+    },
+    {
+     "char": "namozxon1",
+     "x": 210,
+     "y": 1899,
+     "facing": 1,
+     "expr": "surprised",
+     "turn": 0.3
+    },
+    {
+     "char": "qoshni4",
+     "x": 540,
+     "y": 1899,
+     "facing": -1,
+     "expr": "surprised",
+     "turn": 0.3
+    },
+    {
+     "char": "namozxon2",
+     "x": 870,
+     "y": 1899,
+     "facing": -1,
+     "expr": "surprised",
+     "turn": -0.3
+    }
+   ],
+   "props": [
+    {
+     "type": "facade",
+     "x": 540,
+     "y": 9999
+    }
+   ],
+   "ov": [
+    {
+     "type": "flash",
+     "t0": 221.54277300000015,
+     "t1": 221.74277300000014,
+     "a": 0.5
+    }
+   ],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     0.95,
+     {
+      "zoom": 1.08,
+      "x": 540,
+      "y": 960
+     }
+    ]
+   ]
+  },
+  {
+   "start": 222.493,
+   "end": 230.474,
+   "bg": "kitchen2",
+   "actors": [
+    {
+     "char": "rustam",
+     "x": 250,
+     "y": 1500,
+     "pose": "sit",
+     "facing": 1,
+     "expr": [
+      [
+       0.0,
+       "angry"
+      ],
+      [
+       0.9,
+       "sad"
+      ],
+      [
+       6.482,
+       "scared"
+      ]
+     ],
+     "hold": "tea",
+     "arms": "phone",
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       6.782,
+       0
+      ],
+      [
+       7.082,
+       -0.7
+      ]
+     ]
+    },
+    {
+     "char": "bekzod",
+     "x": 830,
+     "y": 1500,
+     "facing": -1,
+     "pose": "sit",
+     "expr": [
+      [
+       0.0,
+       "sad"
+      ],
+      [
+       6.482,
+       "surprised"
+      ]
+     ],
+     "hold": "paper",
+     "arms": "read",
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       6.782,
+       0
+      ],
+      [
+       7.082,
+       -0.7
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "type": "kitchen_table",
+     "x": 540,
+     "y": 1620,
+     "w": 760,
+     "items": [
+      "teapot",
+      "tea",
+      "tea"
+     ]
+    }
+   ],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#100a25",
+     "a": 0.3,
+     "spot": [
+      300,
+      600,
+      1000
+     ]
+    }
+   ],
+   "bg_options": {
+    "mode": "eve"
+   },
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.5,
+      "x": 720.0,
+      "y": 1150
+     }
+    ],
+    [
+     4.981,
+     {
+      "zoom": 1.5,
+      "x": 720.0,
+      "y": 1150
+     }
+    ],
+    [
+     5.181,
+     {
+      "zoom": 1.6,
+      "x": 337.5,
+      "y": 1150
+     }
+    ],
+    [
+     6.481,
+     {
+      "zoom": 1.7,
+      "x": 317.6470588235294,
+      "y": 1150
+     }
+    ],
+    [
+     6.781,
+     {
+      "zoom": 1.1,
+      "x": 540,
+      "y": 1047.2727272727275
+     }
+    ],
+    [
+     7.981,
+     {
+      "zoom": 1.1,
+      "x": 540,
+      "y": 1047.2727272727275
+     }
+    ]
+   ]
+  },
+  {
+   "start": 230.474,
+   "end": 239.669,
+   "bg": "darvoza",
+   "actors": [
+    {
+     "char": "ziyod",
+     "x": 620,
+     "y": 1500,
+     "facing": -1,
+     "expr": [
+      [
+       0.0,
+       "smirk"
+      ],
+      [
+       5.325,
+       "serious"
+      ],
+      [
+       8.795,
+       "smirk"
+      ]
+     ],
+     "gesture": [
+      [
+       0.6,
+       "nod"
+      ]
+     ]
+    },
+    {
+     "char": "rustam",
+     "x": 250,
+     "y": 1660,
+     "scale": 1.1,
+     "facing": 1,
+     "expr": "scared"
+    },
+    {
+     "char": "bekzod",
+     "x": 130,
+     "y": 1600,
+     "scale": 1.0,
+     "facing": 1,
+     "expr": "worried"
+    }
+   ],
+   "props": [],
+   "ov": [],
+   "camera": [
+    [
+     -0.0,
+     {
+      "zoom": 1.1,
+      "x": 490.9090909090909,
+      "y": 1047.2727272727275
+     }
+    ],
+    [
+     8.795,
+     {
+      "zoom": 1.2,
+      "x": 480,
+      "y": 1120.0
+     }
+    ]
+   ]
+  },
+  {
+   "start": 239.669,
+   "end": 246.903,
+   "bg": "hovli",
+   "actors": [
+    {
+     "char": "ziyod",
+     "x": 260,
+     "y": 1580,
+     "facing": 1,
+     "expr": [
+      [
+       0.0,
+       "neutral"
+      ],
+      [
+       0.2,
+       "smirk"
+      ]
+     ],
+     "turn": [
+      [
+       0.0,
+       0
+      ],
+      [
+       0.2,
+       0.6
+      ]
+     ]
+    },
+    {
+     "char": "shahzoda",
+     "x": 830,
+     "y": 1520,
+     "scale": 0.92,
+     "facing": 1,
+     "expr": "neutral",
+     "arms": "hang",
+     "hold": "laundry"
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "tint",
+     "color": "#100a25",
+     "a": 0.25
+    }
+   ],
+   "bg_options": {
+    "mode": "eve",
+    "lit": true,
+    "clothesline": true
+   },
+   "camera": [
+    [
+     -0.0,
+     {
+      "zoom": 1.05,
+      "x": 540,
+      "y": 1005.7142857142858
+     }
+    ],
+    [
+     6.934,
+     {
+      "zoom": 1.12,
+      "x": 482.1428571428571,
+      "y": 1050
+     }
+    ]
+   ]
+  },
+  {
+   "start": 246.903,
+   "end": 248.203,
+   "bg": "darvoza",
+   "actors": [
+    {
+     "char": "rustam",
+     "x": 380,
+     "y": 1560,
+     "facing": 1,
+     "expr": [
+      [
+       0.0,
+       "scared"
+      ],
+      [
+       0.6,
+       "ashamed"
+      ]
+     ],
+     "turn": [
+      [
+       0.0,
+       0.2
+      ],
+      [
+       0.6,
+       0.2
+      ],
+      [
+       1.0,
+       -0.9
+      ]
+     ]
+    },
+    {
+     "char": "bekzod",
+     "x": 720,
+     "y": 1560,
+     "facing": -1,
+     "expr": "worried"
+    }
+   ],
+   "props": [],
+   "ov": [],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.35,
+      "x": 540,
+      "y": 1200
+     }
+    ],
+    [
+     1.3,
+     {
+      "zoom": 1.45,
+      "x": 460,
+      "y": 1200
+     }
+    ]
+   ]
+  },
+  {
+   "start": 248.203,
+   "end": 250.803,
+   "bg": "corridor",
+   "actors": [
+    {
+     "char": "gulnora",
+     "x": 470,
+     "y": 1560,
+     "facing": 1,
+     "expr": [
+      [
+       0.0,
+       "scared"
+      ],
+      [
+       1.2,
+       "crying"
+      ]
+     ],
+     "hold": [
+      [
+       0.0,
+       "daftar"
+      ],
+      [
+       1.15,
+       null
+      ]
+     ],
+     "arms": [
+      [
+       0.0,
+       "chest"
+      ],
+      [
+       1.15,
+       "rest"
+      ]
+     ],
+     "turn": 0.5
+    }
+   ],
+   "props": [],
+   "ov": [
+    {
+     "type": "fallbook",
+     "t0": 249.35250300000018,
+     "t1": 250.80250300000017,
+     "x": 540,
+     "y0": 1080,
+     "y1": 1520
+    },
+    {
+     "type": "fade",
+     "t0": 248.203,
+     "t1": 248.503,
+     "dir": "in"
+    }
+   ],
+   "camera": [
+    [
+     0.0,
+     {
+      "zoom": 1.0,
+      "x": 540.0,
+      "y": 960.0
+     }
+    ],
+    [
+     2.6,
+     {
+      "zoom": 1.12,
+      "x": 520,
+      "y": 1050
+     }
+    ]
+   ]
+  },
+  {
+   "start": 250.803,
+   "end": 253.003,
+   "bg": "black",
+   "actors": [],
+   "props": [],
+   "ov": [
+    {
+     "type": "counter",
+     "t0": 250.80250300000017,
+     "t1": 253.00250300000016,
+     "value": "120 000 000",
+     "roll": 0.0,
+     "big": true,
+     "y": 700,
+     "extra": "+5 000 000 · ertagacha",
+     "extra_t": 0.4,
+     "hold_end": true
+    }
+   ]
+  },
+  {
+   "start": 253.003,
+   "end": 256.603,
+   "bg": "black",
+   "actors": [],
+   "props": [],
+   "ov": [
+    {
+     "type": "end",
+     "t0": 253.00250300000016,
+     "t1": 256.6025030000002
+    }
+   ]
+  }
+ ]
+}

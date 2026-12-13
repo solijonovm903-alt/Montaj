@@ -1,0 +1,19 @@
+{
+ "name": "Ziyod aka",
+ "size": 1.02,
+ "skin": "#d2a07c",
+ "hair": {
+  "style": "short",
+  "color": "#121010"
+ },
+ "top": {
+  "type": "coat",
+  "color": "#1c1c22"
+ },
+ "pants": "#1a1a1e",
+ "shoes": "#0e0e10",
+ "extras": {
+  "mustache": "#121010",
+  "gold_tooth": true
+ }
+}

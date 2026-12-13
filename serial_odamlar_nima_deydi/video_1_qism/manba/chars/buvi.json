@@ -1,0 +1,19 @@
+{
+ "name": "Saodat buvi",
+ "size": 0.88,
+ "skin": "#d7a07a",
+ "hair": {
+  "style": "bun",
+  "color": "#d8d8d8"
+ },
+ "top": {
+  "type": "dress",
+  "color": "#5a4a7a",
+  "trim": "#d8b44a"
+ },
+ "shoes": "#2a2626",
+ "extras": {
+  "scarf": "#f5f5f0",
+  "glasses": "#6b5a4a"
+ }
+}

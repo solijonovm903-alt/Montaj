@@ -1,0 +1,17 @@
+{
+ "name": "Muqaddas opa",
+ "size": 1.0,
+ "skin": "#e6b08c",
+ "hair": {
+  "style": "bun",
+  "color": "#2a1a12"
+ },
+ "top": {
+  "type": "dress",
+  "color": "#e07a2a"
+ },
+ "extras": {
+  "scarf": "#e0a020",
+  "scarf_dots": "#a03a1a"
+ }
+}

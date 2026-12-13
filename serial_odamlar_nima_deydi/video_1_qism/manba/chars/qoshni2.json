@@ -1,0 +1,17 @@
+{
+ "name": "Qo'shni",
+ "size": 1.0,
+ "skin": "#d9a074",
+ "hair": {
+  "style": "short",
+  "color": "#5a5048"
+ },
+ "top": {
+  "type": "shirt",
+  "color": "#4a8a5a"
+ },
+ "extras": {
+  "glasses": "#2a2a2a",
+  "mustache": "#5a5048"
+ }
+}

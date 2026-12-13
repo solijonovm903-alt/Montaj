@@ -1,0 +1,20 @@
+{
+ "name": "Abdulloh domla",
+ "size": 1.0,
+ "skin": "#dcae85",
+ "hair": {
+  "style": "short",
+  "color": "#2b211b"
+ },
+ "top": {
+  "type": "chopon",
+  "color": "#2f5d7c",
+  "stripe": "#4f8aa8"
+ },
+ "pants": "#2c2f3a",
+ "shoes": "#2a2626",
+ "extras": {
+  "salla": "#fbfbf8",
+  "beard": "#2b211b"
+ }
+}

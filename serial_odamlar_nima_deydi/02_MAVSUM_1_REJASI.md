@@ -17,12 +17,13 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - **Cliffhanger:** Ziyod aka keladi: "Bu oyning foizi, 5 million. Ertagacha. Qizingizning to'yiga ham kerak bo'lsa, bemalol." Ota ko'zini olib qochadi. Yo'lakda Gulnora opa hammasini eshitib turibdi.
 
 ### 2-qism. "Sudxo'r" · QARZ: 120 mln → 80 mln · 💰 e'lon/savdo platformasi (ochiq)
-- **Hook:** Tunda Rustam aka foizni to'lash uchun boshqa birovdan qarz so'rab qo'ng'iroq qilyapti. Bekzod telefonni ohista uning qo'lidan oladi.
-- 💔 Qarzni qarz bilan yopish: botqoqqa yanada chuqur botish.
-- ✅ 1) Foizli qarz birinchi yopiladi. 2) Sotsa bo'ladigan narsalar ro'yxati tuziladi: to'y korteji uchun olingan ikkinchi mashina. 3) Qarindoshlardan muhlat so'raladi.
-- Ota: "Mashinani sotsam, odamlar nima deydi?!" (birinchi marta derazalardagi yuzlar kadri).
-- ✨ Q2 (ribo harom) va Q4 (qarzdorga muhlat). Amakisi qarzning bir qismini kechiradi.
-- **Cliffhanger:** Mashina sotilgan kuni darvoza oldida chiroyli kiyingan ayollar paydo bo'ladi: "Assalomu alaykum, biz sovchilikka keldik."
+- **Hook:** Tun, 2:47. Rustam aka foizni to'lash uchun boshqa birovdan foizga qarz so'rab qo'ng'iroq qilyapti. Bekzod qo'lini otasining qo'li ustiga qo'yadi, ota telefonni o'zi tushiradi. Derazadan buvi: "Bu vaqtda odamdan emas, Allohdan so'raladi."
+- 💔 Qarzni qarz bilan yopish: botqoqqa yanada chuqur botish. Gulnora opa hammasini eshitgan: "Yashirganingiz qiynadi. Endi birga to'laymiz."
+- ✅ 1) Qarzni qarz bilan yopmaslik. 2) Ortiqcha narsa (kortej uchun bo'yatilgan eski mashina, 30 mln) sotilib, puli foizli qarzga beriladi. 3) Qarindoshga ochiq gapirib muhlat so'rash. Madina birinchi marta oila oldida gapiradi (Gulnora opa so'raydi).
+- Ota: "Sotamanmi?! To'ydan bir kun o'tib?! Odamlar nima deydi?!" (birinchi marta derazalardagi yuzlar kadri).
+- ✨ H16 (tunning oxirgi uchdan biri), Q2 (savdo halol, ribo harom), Q4 (qarzdorga muhlat). Ar-Razzoq ismi (Q16, og'zaki). Hasan tog'a 10 millionni kechadi.
+- Ziyod aka 30 millionni asl qarzga yozadi, lekin: "Foiz o'z yo'liga. Daftarimda turibdi" (12–13-qismlarga ko'prik).
+- **Cliffhanger:** Mashina sotilgan kunning ertasiga darvoza oldida chiroyli kiyingan ayollar paydo bo'ladi: "Assalomu alaykum, biz sovchilikka keldik."
 
 ### 3-qism. "Sovchilar" · QARZ: 80 mln · TO'YGACHA: 110 kun · ⛔
 - **Hook:** Sovchilar ketishi bilan ota, hali choy sovumasdan: "Shahzodaning to'yini akasinikidan katta qilamiz!" Qarz hisoblagichi qizarib, tebrana boshlaydi.

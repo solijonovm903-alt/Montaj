@@ -11,7 +11,7 @@
 | # | Mavzu | Manba | Arabcha (qisqa) | Ma'no tarjimasi | Qism |
 |---|---|---|---|---|---|
 | Q1 | Qarzni yozish (Qur'ondagi eng uzun oyat) | Baqara, 282 | إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ | Ey iymon keltirganlar, muayyan muddatga qarz oldi-berdi qilsangiz, uni yozib qo'yinglar. | 1 |
-| Q2 | Ribo (foiz) | Baqara, 275 | وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا | Alloh savdoni halol, riboni (sudxo'rlikni) harom qildi. | 2 |
+| Q2 | Ribo (foiz) | Baqara, 275 | وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا | Alloh savdoni halol, riboni (sudxo'rlikni) harom qildi. | 2 (og'zaki + kichik yozuv) |
 | Q3 | Faqat asl pul | Baqara, 279 | فَلَكُمْ رُءُوسُ أَمْوَالِكُمْ لَا تَظْلِمُونَ وَلَا تُظْلَمُونَ | ...asl mollaringiz o'zingizniki: na zulm qilasiz, na zulm ko'rasiz. | 13 |
 | Q4 | Qarzdorga muhlat | Baqara, 280 | وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا خَيْرٌ لَّكُمْ | Agar (qarzdor) qiyinchilikda bo'lsa, unga yengillik bo'lguncha muhlat berish (lozim). Sadaqa qilib yuborishingiz esa siz uchun yaxshiroqdir. | 2, 16 |
 | Q5 | Toqatdan ortiq yuk yo'q | Baqara, 286 | لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا | Alloh hech bir jonni toqatidan tashqari narsaga taklif qilmaydi. | 6 |
@@ -24,6 +24,7 @@
 | Q12 | O'zgarish o'zingizdan | Ra'd, 11 | إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ | Albatta, Alloh biror qavmning holini ular o'zlaridagi narsani o'zgartirmagunlaricha o'zgartirmaydi. | 20 |
 | Q13 | Ota-onaga hurmat | Isro, 23 | فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا | Ularga "uf" dema, ularni jerkima va ularga yaxshi so'z ayt. | 8 |
 | Q15 | Ribo barakasizdir | Baqara, 276 | يَمْحَقُ اللَّهُ الرِّبَا وَيُرْبِي الصَّدَقَاتِ | Alloh riboni (barakasini) yo'q qiladi, sadaqalarni esa ziyoda qiladi. | 1 |
+| Q16 | Rizq beruvchi Alloh (Ar-Razzoq) | Zoriyot, 58 | إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ | Albatta, Allohning O'zi rizq beruvchi, quvvat sohibi, mustahkamdir. | 2 (og'zaki) |
 | Q14 | G'iybat | Hujurot, 12 | وَلَا يَغْتَب بَّعْضُكُم بَعْضًا | Ba'zingiz ba'zingizni g'iybat qilmasin. | 5 |
 
 ## Hadislar
@@ -44,6 +45,7 @@
 | H12 | Sadaqa | Muslim | Sadaqa moldan hech narsani kamaytirmaydi. | 11 |
 | H13 | G'azabni tiyish | Buxoriy, Muslim | Kuchli odam kurashda yenguvchi emas, kuchli odam g'azablanganda o'zini tuta oladigan kishidir. | 8 |
 | H14 | Birovning tashvishini yengillatish | Muslim | Kim mo'minning dunyo tashvishlaridan birini ketkazsa, Alloh undan qiyomat kunining tashvishlaridan birini ketkazadi. Kim qiyinchilikdagi kishiga yengillik qilsa, Alloh unga dunyo va oxiratda yengillik qiladi. | 16 |
+| H16 | Tunning oxirgi uchdan biri | Buxoriy, Muslim | Rabbimiz tabaroka va ta'olo har kecha, tunning oxirgi uchdan biri qolganda, dunyo osmoniga tushadi va aytadi: Kim Menga duo qilsa, ijobat qilay. Kim Mendan so'rasa, unga beray. Kim Mendan mag'firat so'rasa, uni mag'firat qilay. | 2 |
 | H15 | Hadya | Buxoriy ("Al-Adab al-mufrad") | Bir-biringizga hadya qilinglar, o'zaro mehr-muhabbatli bo'lasizlar. | 12 |
 
 ## Ekranda ko'rsatish shabloni

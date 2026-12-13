@@ -11,10 +11,10 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 
 ### 1-qism. "To'ydan keyingi ertalab" · QARZ: 120 000 000 · ⛔
 - **Hook:** 600 kishilik to'y, salyut, karnay-surnay. Keyin qora ekran va ertalabki jimlikda kalkulyatorning "taq-taq"i. Bekzod (ovoz): "To'yimiz 4 soat davom etdi. Qarzini necha yil to'laymiz?"
-- 💔 Bekzod otasi yashirgan qarz daftarini topadi: 120 million so'm, shundan 50 millioni sudxo'rdan, oyiga 10% foiz bilan. Uning oyligi esa 4,5 million.
-- ✅ Madina: "Yashirgan sari og'irlashadi." Barcha qarzlar 4 ustunli jadvalga yoziladi: kimdan, qancha, qachongacha, foizmi.
-- ✨ H1 (qarzdan panoh so'rash duosi) va Q1 (qarzni yozing). Abdulloh domla bomdoddan keyin aytadi.
-- **Cliffhanger:** Eshik taqillaydi. Ziyod aka jilmayib turibdi: "Birinchi oyning foizi, 5 million. Ertagacha."
+- 💔 Bekzodga SMS keladi: uning nomiga kredit olingan ekan. Ota daftarni o'zi uzatadi: "Sen hisobchisan, bir qara. Faqat onangga aytma." Qarz 120 million so'm, shundan 50 millioni sudxo'rdan, oyiga 10% foiz bilan.
+- ✅ Madina qarzni 4 ustunli jadvalga yozadi. Foizli ikkita qarz ko'rinadi va u Bekzodni domlaga yuboradi.
+- ✨ Domla foiz haqida eshitib ogohlantiradi: ribo harom, tavba eshigi ochiq. Uch qadam beradi: tavba, yangi foizli qarz olmaslik, foizlisini birinchi yopish. Q15 (Baqara, 276) va H1 (qarzdan panoh so'rash duosi).
+- **Cliffhanger:** Ziyod aka keladi: "Bu oyning foizi, 5 million. Ertagacha. Qizingizning to'yiga ham kerak bo'lsa, bemalol." Ota ko'zini olib qochadi. Yo'lakda Gulnora opa hammasini eshitib turibdi.
 
 ### 2-qism. "Sudxo'r" · QARZ: 120 mln → 80 mln · 💰 e'lon/savdo platformasi (ochiq)
 - **Hook:** Tunda Rustam aka foizni to'lash uchun boshqa birovdan qarz so'rab qo'ng'iroq qilyapti. Bekzod telefonni ohista uning qo'lidan oladi.

@@ -10,7 +10,7 @@
 
 | # | Mavzu | Manba | Arabcha (qisqa) | Ma'no tarjimasi | Qism |
 |---|---|---|---|---|---|
-| Q1 | Qarzni yozish | Baqara, 282 | إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ | Ey iymon keltirganlar, muayyan muddatga qarz oldi-berdi qilsangiz, uni yozib qo'yinglar. | 1 |
+| Q1 | Qarzni yozish (Qur'ondagi eng uzun oyat) | Baqara, 282 | إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ | Ey iymon keltirganlar, muayyan muddatga qarz oldi-berdi qilsangiz, uni yozib qo'yinglar. | 1 |
 | Q2 | Ribo (foiz) | Baqara, 275 | وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا | Alloh savdoni halol, riboni (sudxo'rlikni) harom qildi. | 2 |
 | Q3 | Faqat asl pul | Baqara, 279 | فَلَكُمْ رُءُوسُ أَمْوَالِكُمْ لَا تَظْلِمُونَ وَلَا تُظْلَمُونَ | ...asl mollaringiz o'zingizniki: na zulm qilasiz, na zulm ko'rasiz. | 13 |
 | Q4 | Qarzdorga muhlat | Baqara, 280 | وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا خَيْرٌ لَّكُمْ | Agar (qarzdor) qiyinchilikda bo'lsa, unga yengillik bo'lguncha muhlat berish (lozim). Sadaqa qilib yuborishingiz esa siz uchun yaxshiroqdir. | 2, 16 |
@@ -23,6 +23,7 @@
 | Q11 | Qiyinchilik bilan yengillik | Sharh, 5–6 | فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا | Albatta, qiyinchilik bilan birga yengillik bor. Albatta, qiyinchilik bilan birga yengillik bor. | 17 |
 | Q12 | O'zgarish o'zingizdan | Ra'd, 11 | إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ | Albatta, Alloh biror qavmning holini ular o'zlaridagi narsani o'zgartirmagunlaricha o'zgartirmaydi. | 20 |
 | Q13 | Ota-onaga hurmat | Isro, 23 | فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا | Ularga "uf" dema, ularni jerkima va ularga yaxshi so'z ayt. | 8 |
+| Q15 | Ribo barakasizdir | Baqara, 276 | يَمْحَقُ اللَّهُ الرِّبَا وَيُرْبِي الصَّدَقَاتِ | Alloh riboni (barakasini) yo'q qiladi, sadaqalarni esa ziyoda qiladi. | 1 |
 | Q14 | G'iybat | Hujurot, 12 | وَلَا يَغْتَب بَّعْضُكُم بَعْضًا | Ba'zingiz ba'zingizni g'iybat qilmasin. | 5 |
 
 ## Hadislar
@@ -56,3 +57,9 @@
 ```
 
 Hadislarda: `— Imom Buxoriy rivoyati`
+
+## Ataylab keyinga qoldirilgan rivoyat
+
+- **Muslim rivoyati:** Payg'ambarimiz ﷺ riboni yeguvchini, yediruvchini, uni yozuvchini va ikki guvohini la'natladilar.
+  Bu juda og'ir rivoyat. Qarzdan qiynalayotgan tomoshabinga 1-qismdayoq aytish o'rinsiz, shuning uchun
+  uni sudxo'rning o'ziga qarshi sahnada (13-qism) ishlatish rejalashtirilgan.

@@ -36,10 +36,11 @@ canvas{position:absolute;left:0;top:0}
 #flash{position:absolute;inset:0;background:#fff;opacity:0}
 </style>
 </head><body><div id="stage"><div id="ui"></div><div id="flash"></div></div>
-<script src="words.js"></script>
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
 <script type="module">
-import { init } from './main.js';
+const m = new URLSearchParams(location.search).get('m') || 'main';
+await new Promise(r => { const sc = document.createElement('script'); sc.src = m === 'main' ? 'words.js' : 'words_' + m + '.js'; sc.onload = r; document.head.appendChild(sc); });
+const { init } = await import('./' + m + '.js');
 await document.fonts.load('900 50px Mont');
 init();
 window.ready = true;

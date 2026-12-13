@@ -22,4 +22,4 @@ Sizda ham shunday bo'lganmi? Izohda yozing.
 
 ## Chiqarishdan oldin
 - Diniy matnlarni imom tekshirsin: H16 (tunning oxirgi uchdan biri hadisi), Baqara 275 va 280-oyatlar, Ar-Razzoq ismi.
-- Reklama oynasi (1:58–2:15 atrofi) hozircha brendsiz: oddiy "e'lon berish" ilovasi. Homiy topilsa, faqat shu sahnani almashtirish mumkin. Foizli kredit, nasiya va mikroqarz reklamasi qo'yilmaydi.
+- Reklama oynasi (2:07–2:24 atrofi) hozircha brendsiz: oddiy "e'lon berish" ilovasi. Homiy topilsa, faqat shu sahnani almashtirish mumkin. Foizli kredit, nasiya va mikroqarz reklamasi qo'yilmaydi.

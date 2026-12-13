@@ -417,6 +417,24 @@ function renderFrame(t) {
   return true;
 }
 
+
+function renderCover() {
+  updateScene(26.5);
+  setArmy(0, -16, false);
+  heroes.forEach(f => f.visible = false); army.forEach(c => c.visible = false); egg.visible = false; patch.visible = false;
+  hero.position.set(-.15, 0, 0); hero.rotation.y = .3; animChick(hero, 0, { idle: 0 });
+  look([.35, .75, 2.9], [0, 2.1, -8]); sunAt(0, -4);
+  sun.position.set(-6, 14, 14);
+  [...ui.children].forEach(e => e.style.display = 'none');
+  const t = el('<div style="font-size:190px;line-height:.95" class="y">100 000</div><div style="font-size:150px;line-height:1">TULKI</div>', 'title', 'top:90px');
+  const vs = el('VS', 'title', 'top:450px;font-size:110px;color:#ff3b3b;-webkit-text-stroke:16px #111');
+  const one = el("1 JO'JA", 'title', 'top:560px;font-size:140px');
+  const b = el("SEN YORDAM BERASANMI?", 'title', 'top:1640px;font-size:68px;-webkit-text-stroke:12px #111');
+  const pill = el('1-QISM', 'title', 'top:1520px;left:390px;right:390px;font-size:60px;background:#ff3b3b;border-radius:40px;padding:8px 0;-webkit-text-stroke:0;text-shadow:0 6px 0 rgba(0,0,0,.35);border:6px solid #111');
+  flashEl.style.opacity = 0;
+  renderer.render(scene, camera);
+}
+
 export function init() {
   const stage = document.getElementById('stage');
   renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
@@ -429,5 +447,5 @@ export function init() {
   camera = new THREE.PerspectiveCamera(50, W / H, .05, 2000);
   ui = document.getElementById('ui'); flashEl = document.getElementById('flash');
   buildWorld(); buildUI(); buildCaptions();
-  window.renderFrame = renderFrame; window.DURATION = DURATION;
+  window.renderFrame = renderFrame; window.renderCover = renderCover; window.DURATION = DURATION;
 }

@@ -7,6 +7,7 @@
 - **Yechim:** "to'y smetasi". Har bir xarajat ikki ustunga yoziladi: KERAK va ODAMLAR UCHUN. Ajratish uchun bitta savol beriladi: "Buni hech kim ko'rmasa ham qilarmidingiz?"
 - **Nur:**
   - H3: "Nikohning eng yaxshisi eng osonidir" (Abu Dovud). Buni Saodat buvi aytadi, u juma kuni domladan eshitgan.
+  - H17: bokira qizdan izn so'raladi, uning izni jim turishi (Buxoriy, Muslim). Ota "Rozimiz!" deb shoshadi, buvi "Qizdan so'radingmi?" deydi.
   - Q17: Rum surasi, 21-oyat. Er-xotin orasidagi muhabbat va rahmatni Alloh beradi, to'yxona bermaydi.
 - **2-qismdan davomi:** mashina sotilgan kunning ertasi. Sovchilar "Shahzodaxon uchun" kelishgan. Rustam aka to'y lentasini qo'lida siqib turgan edi. Ziyod aka "foiz o'z yo'liga" deb ketgan. Qarz 80 million.
 
@@ -18,7 +19,7 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 
 **K1.** Darvoza. Uch sovchi ayol chiqib ketyapti. Eng oldingisi, Jahongirning xolasi, ostonada o'girilib gapiradi.
 
-> **SOVCHI AYOL:** Javobni shoshmay berasizlar. Biz yana kelamiz. Faqat bizning tomon to'yni bahorga, Hayitdan keyin qilsak deyapti.
+> **SOVCHI AYOL:** Javobni keyin berasizlar. To'yni Hayitdan keyin qilsak deymiz.
 
 Darvoza yopiladi.
 
@@ -47,13 +48,33 @@ Uning ostida 2-qismdagi to'y hisoblagichi: "SHAHZODANING TO'YIGACHA: ? kun". Kal
 
 > **GULNORA OPA:** Rustam aka, hali javob ham bermadik-ku!
 
-> **RUSTAM AKA:** Beramiz! Yigit usta ekan, oilasi tuzuk...
+> **RUSTAM AKA:** Beramiz! Rozimiz! Yigit usta ekan, oilasi tuzuk...
 
-> **SAODAT BUVI:** Rustam. Qizdan so'radingmi?
+> **SAODAT BUVI** (xotirjam, qat'iy): Rustam. Qizdan so'radingmi?
 
-Hamma Shahzodaga o'giriladi. Shahzoda qizarib ketadi, telefonining orqasiga yashirinib, sekin bosh irg'aydi.
+Rustam aka qotib qoladi. "Rozimiz" degan og'zi ochiq qoladi. U sekin qiziga o'giriladi va ovozi birdan yumshaydi.
 
-> **RUSTAM AKA:** Ana! Bekzodning to'yi 600 kishi edi. Qizimniki 800 bo'ladi! Bo'lmasa, kuyov tomoni nima deydi? Odamlar nima deydi?!
+> **RUSTAM AKA:** Qizim... sen nima deysan?
+
+Hamma Shahzodaga qaraydi. Shahzoda qizarib ketadi, telefonining orqasiga yashirinib, indamay sekin bosh irg'aydi.
+
+> **SAODAT BUVI** (jilmayib): Uyalib jim turgani ham javob, bolam.
+
+**K4a.** **NUR KARTOCHKASI** (hadis). Musiqa yo'q, kulgili kadr yo'q.
+
+**S:**
+> "Bokira qiz izni so'ralmaguncha nikohlab berilmaydi."
+> Sahobalar: "Ey Allohning Rasuli, uning izni qanday?" dedilar.
+> U zot: "Jim turishi," dedilar.
+> — Imom Buxoriy va Imom Muslim rivoyati
+
+**K4b.** Mehmonxona.
+
+> **SAODAT BUVI:** Islom qizga shu haqni bergan. Uning roziligisiz to'y bo'lmaydi.
+
+*(Bu qismning eng muhim lahzasi: ota birinchi marta o'zi qaror qilmay, qizidan so'raydi. Islom qizga ovoz bergan.)*
+
+> **RUSTAM AKA** (yana jo'shib): Ana! Bekzodning to'yi 600 kishi edi. Qizimniki 800 bo'ladi! Bo'lmasa, kuyov tomoni nima deydi? Odamlar nima deydi?!
 
 **K5.** **Doimiy kulgili kadr.** Mahalladagi derazalar, har biriga "ding". Muqaddas opa endi durbin bilan qarab turibdi. Gazetali chol gazetasini teskari ushlab olgan. Mushuk ham durbinda.
 
@@ -208,7 +229,7 @@ Rustam aka ham beixtiyor jilmayadi.
 **K22.** Yuqoridagi hisoblagich: SHAHZODANING TO'YIGACHA: **110 kun**. Raqamlar o'chib, yana **? kun** bo'ladi.
 **O:** "Taq... taq..." va jimlik.
 
-> **BEKZOD** (V.O.): Dadamni endi ko'ndirgan edik. Endi singlimni kim ko'ndiradi?
+> **BEKZOD** (V.O.): Dadamdan bitta odamni zo'rg'a kamaytirdik. Endi singlimni kim ko'ndiradi?
 
 ---
 
@@ -230,10 +251,10 @@ Rustam aka ham beixtiyor jilmayadi.
   - Ortiqcha sepni "odamlar uchun" deb tan olishi 4-qismga ko'prik. Madinaning shkafga qarashi o'sha 14 ta ko'rpani oldindan sezdiradi.
   - Rustam akaning "799" i haqiqiy o'zgarish emas, eng kichik birinchi qadam. 7-qismda u baribir yashirin qarz oladi. Uning to'liq o'zgarishi mavsum oxirida bo'ladi.
   - Buvining "Alloh nima deydi" gapi 10-qismdagi H2 ga og'zaki tayyorgarlik. Kartochka bu yerda chiqmaydi.
-- **Qizning roziligi:** buvining "Qizdan so'radingmi?" savoli va Shahzodaning bosh irg'ashi ataylab qo'yilgan. Islomda nikohga qizning roziligi so'raladi. Ekranda bu va'z qilinmaydi, faqat sahnada ko'rsatiladi.
+- **Qizning roziligi:** qismning yuragi. Ota qarorni o'zi chiqarmoqchi bo'ladi, buvi to'xtatadi, ota qizidan o'zi so'raydi. Cliffhangerda Madina ham "Sen nima deysan?" deb so'raydi: oila qizning ovozini endi eshitadi, garchi uning javobi kutilmagan bo'lsa ham.
 - **Arabcha matn** videoga qo'yilmaydi, faqat ma'no tarjimasi va manba chiqadi.
 - **Nur kartochkalarida musiqa yo'q.** Kulgili kadr (799) faqat ikkinchi kartochkadan keyin, alohida kadrda keladi.
 - **Muqova:** dasturxondan polga dumalab tushgan uch sahifali sep ro'yxati. Katta matn: "QARZ TO'LANMAY TURIB... 2-TO'Y?"
 - **Sarlavha:** "Qarz 80 million. Dadam esa: "Qizimning to'yi 800 kishi bo'ladi!" | Odamlar nima deydi, 3-qism"
 - **Izoh (caption):** "To'y xarajatining qanchasi o'zingiz uchun, qanchasi odamlar uchun? 3-qism. To'y smetasi tuzishning oddiy usuli videoning ichida 👇"
-- **Diniy matn:** chiqishdan oldin imom tekshiradi (H3, Q17).
+- **Diniy matn:** chiqishdan oldin imom tekshiradi (H17, H3, Q17).

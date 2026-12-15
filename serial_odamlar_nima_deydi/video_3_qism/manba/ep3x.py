@@ -124,20 +124,20 @@ def ov_seplist(ctx, u, d, o):
 def ov_smeta(ctx, u, d, o):
     """two-column wedding estimate on the wall: KERAK | ODAMLAR UCHUN; cards fly to a column."""
     a = _alpha(u, d, 0.3)
-    x0, y0, w, h = 40, o.get('y', 150), 1000, 760
+    x0, y0, w, h = 50, o.get('y', 110), 980, 640
     cxL, cxR = x0 + w * 0.25, x0 + w * 0.75
     ctx.push_group()
     rrect(ctx, x0, y0, w, h, 16)
     fs(ctx, '#fbf9f0', 5, '#9a9a9a')
     k0 = clamp(u / 0.5)
-    _hand(ctx, "TO'Y SMETASI", W / 2, y0 + 70, 52, '#1e2a5a', align='center')
-    line(ctx, [(W / 2, y0 + 105), (W / 2, y0 + 105 + (h - 130) * k0)], '#1e2a5a', 4)
-    line(ctx, [(x0 + 30, y0 + 175), (x0 + 30 + (w - 60) * k0, y0 + 175)], '#1e2a5a', 4)
+    _hand(ctx, "TO'Y SMETASI", W / 2, y0 + 58, 46, '#1e2a5a', align='center')
+    line(ctx, [(W / 2, y0 + 85), (W / 2, y0 + 85 + (h - 100) * k0)], '#1e2a5a', 4)
+    line(ctx, [(x0 + 30, y0 + 145), (x0 + 30 + (w - 60) * k0, y0 + 145)], '#1e2a5a', 4)
     if u > o.get('heads', 0.4):
-        text(ctx, "KERAK", cxL, y0 + 155, 42, '#1a7a3a')
-        text(ctx, "ODAMLAR UCHUN", cxR, y0 + 155, 42, '#c0201a')
-    rowy = lambda i: y0 + 240 + i * 92
-    pend_y = y0 + h - 120
+        text(ctx, "KERAK", cxL, y0 + 128, 38, '#1a7a3a')
+        text(ctx, "ODAMLAR UCHUN", cxR, y0 + 128, 38, '#c0201a')
+    rowy = lambda i: y0 + 200 + i * 74
+    pend_y = y0 + h - 115
     for it in o.get('items', []):
         t_show, label, moves, slotL, slotR = it
         if u < t_show:
@@ -160,10 +160,10 @@ def ov_smeta(ctx, u, d, o):
         ctx.translate(x, y - 12)
         ctx.scale(0.6 + 0.4 * pop, 0.6 + 0.4 * pop)
         pending = ax < 0.98
-        rrect(ctx, -225, -38, 450, 76, 12)
+        rrect(ctx, -222, -31, 444, 62, 12)
         fs(ctx, '#fff4c0' if pending else '#ffffff', 3,
            '#c9a030' if pending else ('#1a7a3a' if side < 0 else '#c0201a'))
-        _hand(ctx, label, 0, 14, 32, '#1e2a5a', align='center')
+        _hand(ctx, label, 0, 11, 30, '#1e2a5a', align='center')
         ctx.restore()
     q = o.get('question')
     tt = o.get('totals')
@@ -178,7 +178,7 @@ def ov_smeta(ctx, u, d, o):
     if rt is not None and u >= rt:
         k = ease_out(clamp((u - rt) / 0.3))
         ctx.save()
-        ctx.translate(cxR + 160, y0 + h - 170)
+        ctx.translate(cxR + 170, y0 + h - 150)
         ctx.rotate(-0.25)
         ctx.scale(2.2 - 1.2 * k, 2.2 - 1.2 * k)
         rrect(ctx, -85, -55, 170, 110, 18)
@@ -325,3 +325,63 @@ def _init3(self, ep, chars):
 
 
 scm.Episode.__init__ = _init3
+
+
+# ---------------------------------------------------------------- Reels subtitles (short chunks, higher, bigger)
+import re as _re
+from odam import wrap as _wrap
+
+
+def split_reels(s, maxlen=34):
+    out = []
+    for sent in _re.findall(r'[^.!?]+[.!?…]*\s*', s) or [s]:
+        sent = sent.strip()
+        if not sent:
+            continue
+        ws, cur = sent.split(' '), ''
+        n = max(1, round(len(sent) / maxlen + 0.25))
+        target = len(sent) / n
+        for w_ in ws:
+            if cur and len(cur) + len(w_) + 1 > max(target, 14) and len(cur) >= 0.6 * target:
+                out.append(cur)
+                cur = w_
+            else:
+                cur = (cur + ' ' + w_).strip()
+        if cur:
+            if out and len(cur) < 8 and len(out[-1]) + len(cur) < maxlen + 8:
+                out[-1] += ' ' + cur
+            else:
+                out.append(cur)
+    return out or [s]
+
+
+odam.split_sub = split_reels
+SUB_Y = 1235           # centre of the text block: above the Reels caption area, below faces
+
+
+def _sub_reels(self, ctx, ln, t, ow=W, oh=H):
+    size = 64
+    bw = 860
+    cx = 520           # a little left of centre: keeps clear of the Reels buttons on the right
+    lines = _wrap(ctx, ln['text'], size, bw)
+    lh = 76
+    y0 = self.ep.get('subtitle_y', SUB_Y) - (len(lines) - 1) * lh / 2
+    a = clamp(min(t - ln['start'], ln['end'] - t) / 0.08)
+    pop = 0.9 + 0.1 * ease_out(clamp((t - ln['start']) / 0.12))
+    spk = ln['speaker']
+    name, col = odam.NAMES.get(spk, (None, '#ffffff'))
+    ctx.push_group()
+    ctx.save()
+    ctx.translate(cx, y0)
+    ctx.scale(pop, pop)
+    ctx.translate(-cx, -y0)
+    if name:
+        text(ctx, name, cx, y0 - 70, 34, col, outline='#000000', ow=7)
+    for i, s in enumerate(lines):
+        text(ctx, s, cx, y0 + 22 + i * lh, size, '#fff1b8' if spk == 'narrator' else '#ffffff', outline='#000000', ow=10)
+    ctx.restore()
+    ctx.pop_group_to_source()
+    ctx.paint_with_alpha(a)
+
+
+scm.Episode._subtitle = _sub_reels

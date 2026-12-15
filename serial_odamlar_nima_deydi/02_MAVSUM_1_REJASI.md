@@ -7,7 +7,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 
 ---
 
-## 1-blok. "To'ydan keyin" (1–5)
+## 1-blok. "To'ydan keyin" (1–6)
 
 ### 1-qism. "To'ydan keyingi ertalab" · QARZ: 120 000 000 · ⛔
 - **Hook:** 600 kishilik to'y, salyut, karnay-surnay. Keyin qora ekran va ertalabki jimlikda kalkulyatorning "taq-taq"i. Bekzod (ovoz): "To'yimiz 4 soat davom etdi. Qarzini necha yil to'laymiz?"
@@ -22,7 +22,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - ✅ 1) Qarzni qarz bilan yopmaslik. 2) Ortiqcha narsa (kortej uchun bo'yatilgan eski mashina, 30 mln) sotilib, puli foizli qarzga beriladi. 3) Qarindoshga ochiq gapirib muhlat so'rash. Madina birinchi marta oila oldida gapiradi (Gulnora opa so'raydi).
 - Ota: "Sotamanmi?! To'ydan bir kun o'tib?! Odamlar nima deydi?!" (birinchi marta derazalardagi yuzlar kadri).
 - ✨ H16 (tunning oxirgi uchdan biri), Q2 (savdo halol, ribo harom), Q4 (qarzdorga muhlat). Ar-Razzoq ismi (Q16, og'zaki). Hasan tog'a 10 millionni kechadi.
-- Ziyod aka 30 millionni asl qarzga yozadi, lekin: "Foiz o'z yo'liga. Daftarimda turibdi" (12–13-qismlarga ko'prik).
+- Ziyod aka 30 millionni asl qarzga yozadi, lekin: "Foiz o'z yo'liga. Daftarimda turibdi" (13–14-qismlarga ko'prik).
 - **Cliffhanger:** Mashina sotilgan kunning ertasiga darvoza oldida chiroyli kiyingan ayollar paydo bo'ladi: "Assalomu alaykum, biz sovchilikka keldik."
 
 ### 3-qism. "Sovchilar" · QARZ: 80 mln · TO'YGACHA: 110 kun · ⛔
@@ -30,16 +30,22 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - 💔 Bitta to'y qarzi to'lanmasdan ikkinchisi rejalashtirilyapti. Gulnora opa sep ro'yxatini ochadi: 3 sahifa.
 - ✅ Bekzod va Madina "to'y smetasi"ni tuzadi: majburiy xarajat va "odamlar uchun" xarajat ikki ustunga ajratiladi. Ikkinchi ustun birinchisidan 4 barobar katta chiqadi.
 - ✨ H3: "Nikohning eng yaxshisi eng osonidir." Buni Saodat buvi aytadi, u ham domladan eshitgan. Q17 (Rum, 21): muhabbatni to'yxona emas, Alloh beradi. Rustam aka "800 kishi"ni o'chirib "799" deb yozadi (birinchi kichik qadam).
+- **Cliffhanger:** Rustam aka bir og'iz gapirmay smetani olib ayvonga chiqib ketadi. (Video 3 daqiqadan oshmasligi uchun voqea 3 va 4-qismga bo'lindi.)
+
+### 4-qism. "Oson to'y" · QARZ: 80 mln · TO'YGACHA: 110 kun · ⛔
+- **Hook:** Oshxona devoridagi smeta: "odamlar uchun" ustuni 4 barobar katta, xira "155 000 000". Bekzod (ovoz): "Smeta esa boshqacha gapirdi."
+- 💔 Ota qizini yaxshi ko'radi, lekin "kuyov tomoni nima deydi" deb qo'rqadi.
+- ✨ H3 (Saodat buvi domladan eshitgan) va Q17 (Rum, 21, Muhammad Sodiq Muhammad Yusuf tarjimasi): sevgi va marhamatni to'yxona emas, Alloh soladi. Rustam aka "800"ni o'chirib "799" deb yozadi.
 - **Cliffhanger:** Shahzoda: "Menga Instagramdagidek to'y kerak. Bo'lmasa, umuman turmushga chiqmayman."
 
-### 4-qism. "Sep" · QARZ: 80 → 72 mln · 💰 e'lon/savdo platformasi yoki uy-ro'zg'or buyumlari
+### 5-qism. "Sep" · QARZ: 80 → 72 mln · 💰 e'lon/savdo platformasi yoki uy-ro'zg'or buyumlari
 - **Hook:** Madina shkafni ochadi va ichidan qadoqlari ham ochilmagan 14 ta ko'rpa ag'darilib tushadi.
 - 💔 Sep va to'y sovg'alari ishlatilmay chang bosib yotibdi, lekin "kelinning sepi kam bo'lmasin" deb qarzga olingan.
 - ✅ Ishlatilmagan narsalar ro'yxati tuziladi: bir qismi sotiladi, bir qismi muhtoj oilalarga beriladi. 8 million qaytadi.
 - ✨ Q7 (behuda sochish) va H5 (ko'z-ko'z qilish).
 - **Cliffhanger:** Muqaddas opa e'londagi ko'rpalarni ko'rib qoladi: "Voy, Rustamlar sepni sotyapti! Kambag'allashib qolishibdimi?" Butun mahalla ovozli xabarlari birin-ketin keladi.
 
-### 5-qism. "Muqaddas opa" · QARZ: 72 mln · ⛔
+### 6-qism. "Muqaddas opa" · QARZ: 72 mln · ⛔
 - **Hook:** Gulnora opa Muqaddas opaning Instagramidagi yangi suratini ko'radi: yangi mashina. Telefonni stolga qo'yadi, keyin uni teskari ag'darib qo'yadi.
 - 💔 Solishtirish va mish-mish. Ona kechasi yig'laydi: "Uyalib ko'chaga chiqolmayman."
 - ✅ Madina onaga 3 ta qoida aytadi: 1) solishtirishni ijtimoiy tarmoqdan boshlama, 2) mish-mishga javob qaytarma, 3) har kecha shukr qiladigan 3 ta narsani yoz.
@@ -48,37 +54,37 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 
 ---
 
-## 2-blok. "Qish" (6–10)
+## 2-blok. "Qish" (7–11)
 
-### 6-qism. "Uyat ish yo'q" · QARZ: 72 → 69 mln · 💰 ta'lim kurslari yoki ish/xizmat platformasi (ochiq)
+### 7-qism. "Uyat ish yo'q" · QARZ: 72 → 69 mln · 💰 ta'lim kurslari yoki ish/xizmat platformasi (ochiq)
 - **Hook:** Bekzod kechasi kuryer sumkasini kiyib, ko'chaga chiqadi. Birinchi buyurtma manzili: Muqaddas opaning uyi.
 - 💔 "Hisobchi bo'la turib kuryerlik qilsam, odamlar nima deydi?" Qo'shimcha ishdan uyalish.
 - ✅ Halol qo'shimcha daromad yo'llari, oilaviy byudjetning "kirim-chiqim" daftari.
 - ✨ H8 (qo'l mehnati) va Q5 (toqatdan ortiq yuk yo'q).
 - **Cliffhanger:** Eshikni Muqaddas opa emas, uning o'g'li ochadi. Uning ko'zlari qizargan va yonida yig'ma sumkalar turibdi: xotini uyidan ketib qolgan.
 
-### 7-qism. "Arzon usta" · QARZ: 69 mln · 💰 qurilish va ta'mir mollari (Stroy Grand: kraska, gipsokarton, reykalar)
+### 8-qism. "Arzon usta" · QARZ: 69 mln · 💰 qurilish va ta'mir mollari (Stroy Grand: kraska, gipsokarton, reykalar)
 - **Hook:** Mehmonxona shiftidan, to'y uchun qarzga qilingan yangi ta'mirdan, suvoq butun bo'lak bo'lib dasturxon ustiga tushadi.
 - 💔 To'y oldidan "tezroq va arzonroq" qilingan ta'mir 2 oyda buzildi. Usta telefonni ko'tarmayapti.
 - ✅ Qayta ta'mirga pul ketmasligi uchun 3 qoida: to'g'ri material, oldindan yozma smeta, ustaning eski ishini ko'rish. Shiftni to'g'ri qilish: gipsokarton, reykalar, kraska.
 - ✨ Hadis o'rniga Saodat buvining hayotiy gapi va qisqa duo. Bu qism yengilroq qilingan, chunki kulgili qism.
 - **Cliffhanger:** Ta'mir paytida ota yashirgan yangi tilxat yerga tushadi: "Ziyod aka: 20 000 000. Shahzodaning to'yi uchun." Qarz hisoblagichi qizil "dum" bilan 89 ga sakraydi.
 
-### 8-qism. "Ota va o'g'il" · QARZ: 89 mln · ⛔
+### 9-qism. "Ota va o'g'il" · QARZ: 89 mln · ⛔
 - **Hook:** Bekzod tilxatni stolga uradi: "Dada, nega?!" Ota qo'lini ko'taradi va kadr qotib qoladi.
 - 💔 Ota-bola janjali. O'g'il haq, lekin ovozini ko'tarishga haqqi yo'q.
 - ✅ Bekzod chiqib ketadi va tunni masjidda o'tkazadi. Domla unga "qanday qilib hurmat bilan 'yo'q' deyish" haqida 3 qadamni aytadi.
 - ✨ Q13 (ota-onaga "uf" dema) va H13 (g'azabni tiyish).
 - **Cliffhanger:** Bekzod ertalab uyga qaytib, uzr so'rash uchun ota xonasiga kiradi. Ota u yerda yo'q. Stolda xat qolgan: "Bozordaman. Kechqurun gaplashamiz." Xat yonida qo'lda yozilgan yangi qarz jadvali turibdi. Otaning yozuvida, xuddi Bekzodnikiga o'xshatib chizilgan.
 
-### 9-qism. "Buvining to'yi" · QARZ: 89 mln · 💰 oziq-ovqat yoki ochiq
+### 10-qism. "Buvining to'yi" · QARZ: 89 mln · 💰 oziq-ovqat yoki ochiq
 - **Hook:** Saodat buvi eski albomni ochadi. 1974-yil, oq-qora surat: 40 kishi, bitta qozon. "Mana mening to'yim. 50 yil yashadim. Sizlarniki-chi?"
 - 💔 "Bu bizning udumimiz" degan bahona. Aslida udumlarning ko'pi yaqinda paydo bo'lgan dabdaba ekan.
 - ✅ Udumni isrofdan ajratish ro'yxati: nimasi qoladi (nikoh, valima, duo, qarindoshlar) va nimasi qo'shimcha.
 - ✨ H4 (bir qo'y bilan bo'lsa ham valima).
 - **Cliffhanger:** Rustam akani mahalla yig'iniga chaqirishadi. Kun tartibida: "Rustamovlar oilasining qarzlari haqida (Muqaddas opa arizasi asosida)".
 
-### 10-qism. "Mahalla yig'ini" (blok cho'qqisi) · QARZ: 89 → 79 mln · ⛔
+### 11-qism. "Mahalla yig'ini" (blok cho'qqisi) · QARZ: 89 → 79 mln · ⛔
 - **Hook:** Mahalla yig'ini. 40 kishi Rustam akaga qarab turibdi. Muqaddas opa: "Hammamiz bilamiz, ular qarzga botgan!"
 - 💔 Oshkora sharmandalik: butun umr qochgan qo'rquvi ro'parasida turibdi.
 - ✅ Rustam aka hammasini tan oladi. Kutilmagan voqea yuz beradi: birin-ketin boshqa otalar ham turib, o'z to'y qarzlarini aytadi. Mahalla "to'y xarajatlarini cheklash" kelishuvini taklif qiladi.
@@ -87,23 +93,23 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 
 ---
 
-## 3-blok. "Ramazon" (11–15)
+## 3-blok. "Ramazon" (12–16)
 
-### 11-qism. "Iftorlik" · QARZ: 79 mln · 💰 oziq-ovqat
+### 12-qism. "Iftorlik" · QARZ: 79 mln · 💰 oziq-ovqat
 - **Hook:** Gulnora opa 30 kishilik iftorlik dasturxoni ro'yxatini tuzyapti, ro'yxati 2 metrga cho'zilgan. Madina sekin qaychini oladi.
 - 💔 Iftorlik ham ko'z-ko'z qilishga aylangan.
 - ✅ Sodda iftorlik, tejalgan pulning bir qismi sadaqa, bir qismi qarzga.
 - ✨ Q6 (isrof qilmang) va H12 (sadaqa molni kamaytirmaydi).
 - **Cliffhanger:** Iftorlikka chaqirilmagan mehmon keladi: Ziyod aka. "Men ham ro'zadorman. Va'damiz esingizdami?"
 
-### 12-qism. "Hayit hadyasi" · QARZ: 79 → 75 mln · ⛔
+### 13-qism. "Hayit hadyasi" · QARZ: 79 → 75 mln · ⛔
 - **Hook:** Hayit ertalabi. Gulnora opaning sovg'a daftarida 47 ta ism va har biriga "qaytarish kerak" belgisi bor.
 - 💔 Sovg'a qaytarish majburiyati: kim qancha berdi, shuncha qaytarish kerak.
 - ✅ Sovg'aning qiymati emas, e'tibori muhim. Qo'lda tayyorlangan hadyalar va tashriflar.
 - ✨ H15 (hadya mehr keltiradi) va H7 (haqiqiy boylik qalb boyligi).
 - **Cliffhanger:** Ziyod aka huquqiy ogohlantirish xati yuboradi: "Qarz to'lanmasa, uyga da'vo qilinadi."
 
-### 13-qism. "Faqat asl pul" · QARZ: 75 → 59 mln · ⛔
+### 14-qism. "Faqat asl pul" · QARZ: 75 → 59 mln · ⛔
 - **Hook:** Ziyod akaning odamlari hovlida uyni o'lchayotgan qilib turishibdi.
 - 💔 Sudxo'r tahdidi va qo'rquv.
 - ✅ Amaliy huquqiy qadamlar: tilxatlarni yig'ish, to'langan summalarni hujjatlashtirish, yuristga murojaat qilish. Foizli norasmiy qarz bo'yicha huquqiy holat haqida ekranda umumiy eslatma beriladi va aniq vaziyat uchun yurist bilan maslahatlashish tavsiya qilinadi.
@@ -111,14 +117,14 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - ✨ Q3 (asl mollaringiz o'zingizniki: na zulm qilasiz, na zulm ko'rasiz).
 - **Cliffhanger:** Tunda Rustam aka sumkasini yig'ib, Moskvaga bilet olayotgani ko'rinadi.
 
-### 14-qism. "Qochish" · QARZ: 59 mln · ⛔
+### 15-qism. "Qochish" · QARZ: 59 mln · ⛔
 - **Hook:** Tong. Aeroport. Rustam aka navbatda turibdi. Orqasidan Saodat buvining ovozi keladi: "Rustam!"
 - 💔 Uyatdan qochish vasvasasi: "chet elga ketib, qarzni u yerdan uzaman."
 - ✅ Qarzdorlarning har biri bilan alohida, yuzma-yuz gaplashib, to'lov jadvali tuzish.
 - ✨ H9 (qaytarish niyatida olsa, Alloh ado qiladi) va H10 (qarzning og'irligi).
 - **Cliffhanger:** Ota qaytadi. Uyda esa kuyov tomonining onasi kutib o'tiribdi: "To'yxonani buyurtma qildik. 500 kishilik."
 
-### 15-qism. "Kuyov tomoni" · QARZ: 59 → 55 mln · TO'YGACHA: 40 kun · 💰 ochiq
+### 16-qism. "Kuyov tomoni" · QARZ: 59 → 55 mln · TO'YGACHA: 40 kun · 💰 ochiq
 - **Hook:** Kuyovning onasi kalkulyatorni Gulnora opaga uzatadi: "Sizning ulushingiz: 140 million."
 - 💔 Ikkinchi tomondan kelayotgan bosim.
 - ✅ Bekzod Jahongir bilan erkakcha gaplashadi. Ma'lum bo'ladiki, Jahongir ham katta to'yni xohlamaydi, faqat onasidan uyaladi. Ikkalasi birgalikda onasiga taklif tayyorlaydi.
@@ -127,23 +133,23 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 
 ---
 
-## 4-blok. "Bahor" (16–20)
+## 4-blok. "Bahor" (17–21)
 
-### 16-qism. "Muqaddas opaning siri" · QARZ: 55 mln · ⛔
+### 17-qism. "Muqaddas opaning siri" · QARZ: 55 mln · ⛔
 - **Hook:** Muqaddas opa kechasi Rustamovlarning darvozasini taqillatadi, ko'zlari yosh: "Menga yordam beringlar."
 - 💔 "Odamlar nima deydi"ning eng katta qurboni aynan u ekan: qarz va o'g'lining buzilayotgan oilasi.
 - ✅ Oila unga o'zlari o'rgangan hamma narsani beradi: jadval, muhlat so'rash, kelinni qaytarish uchun uzr.
 - ✨ H14 (birovning tashvishini yengillatsang) va Q4 (sadaqa yaxshiroq).
 - **Cliffhanger:** Shahzoda Muqaddas opaning hikoyasini eshitib, telefonini o'chiradi va xonasiga kirib ketadi.
 
-### 17-qism. "Shahzodaning tanlovi" · QARZ: 55 → 34 mln · 💰 ochiq (kiyim, mato)
+### 18-qism. "Shahzodaning tanlovi" · QARZ: 55 → 34 mln · 💰 ochiq (kiyim, mato)
 - **Hook:** Shahzoda Instagramdagi saqlangan "orzu to'y" rasmlarini birin-ketin o'chirmoqda. 312 ta rasm.
 - 💔 Yosh qizning "boshqalardan kam bo'lishdan" qo'rqishi.
 - ✅ Shahzodaning o'zi oddiy to'y rejasini taklif qiladi. Ota do'konidagi turib qolgan matolarni sotadi va qarz katta qadam bilan kamayadi.
 - ✨ Q11 (qiyinchilik bilan yengillik) va H11 (qodir kishining qarzni cho'zishi zulmdir): ota pul tushishi bilan darhol qarzni to'laydi.
 - **Cliffhanger:** Kuyov tomonidan qo'ng'iroq keladi: "To'yxona bo'sh emas. Hammasi band. Qayerda qilamiz?"
 
-### 18-qism. "Hovlidagi to'y" · QARZ: 34 mln · TO'YGACHA: 10 kun · 💰 asosiy integratsiya: Stroy Grand (kraska, dekor, lyustra, xo'jalik mollari)
+### 19-qism. "Hovlidagi to'y" · QARZ: 34 mln · TO'YGACHA: 10 kun · 💰 asosiy integratsiya: Stroy Grand (kraska, dekor, lyustra, xo'jalik mollari)
 - **Hook:** Bekzod bo'm-bo'sh hovlining o'rtasida turib: "To'y shu yerda bo'ladi."
 - 💔 To'yxonasiz to'y: "odamlar nima deydi?" savoli oxirgi marta.
 - ✅ Hovlini 10 kunda o'z kuchi bilan tayyorlash. Xarajat smetasi: 150 million o'rniga 25 million, naqd, yangi qarzsiz. Butun mahalla, jumladan Muqaddas opa ham yordamga keladi.
@@ -151,14 +157,14 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - ✨ Q8 (isrof ham, xasislik ham yo'q, o'rtacha).
 - **Cliffhanger:** To'y kuni ertalab osmon qorayadi va momaqaldiroq gumburlaydi.
 
-### 19-qism. "To'y" · QARZ: 34 mln · ⛔
+### 20-qism. "To'y" · QARZ: 34 mln · ⛔
 - **Hook:** Yomg'ir hovlini suvga bostiryapti. To'yga 3 soat qoldi. Mehmonlar yo'lda.
 - 💔 Hamma narsa barbod bo'layotgandek tuyuladi. Ota pichirlaydi: "Odamlar nima..." va gapini tugatmaydi.
 - ✅ Butun mahalla soyabon, gilam va qo'shnilarning ayvonlarini olib keladi. To'y 4 ta hovliga tarqalgan holda o'tadi. Kulgili, iliq va barakali bo'ladi.
 - ✨ Q10 (kim Allohdan qo'rqsa, unga chiqish yo'li qilib beriladi).
 - **Cliffhanger:** To'y oxirida Muqaddas opa mikrofonni oladi. Hamma qo'rqib qoladi: endi nima deydi?
 
-### 20-qism. "Odamlar nima dedi" (final, uzaytirilgan) · QARZ: 34 → 18 mln · ⛔
+### 21-qism. "Odamlar nima dedi" (final, uzaytirilgan) · QARZ: 34 → 18 mln · ⛔
 - **Hook:** Muqaddas opa: "Men umrimda birinchi marta to'ydan uyga qarzsiz qaytyapman. Rustam aka, rahmat."
 - To'ydan keyin mahalla odamlari bittadan kelib, "qanday qildinglar" deb so'raydi. Ota esa endi daftarini boshqalarga o'rgatadi.
 - Qarz nolga tushmaydi: **18 million qoldi**. Lekin yangi qarz yo'q, foiz ham yo'q. Bekzod (ovoz): "Qarzimiz hali tugamadi. Lekin qo'rquvimiz tugadi."
@@ -174,7 +180,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Qarz (mln) | 120 | 80 | 72 | 69 | **89** ↑ | 79 | 75 | 59 | 55 | 34 | 18 |
 
-Qarz bir marta (7-qismda) oshadi: bu otaning yiqilishi va mavsumning eng og'ir nuqtasi.
+Qarz bir marta (8-qismda) oshadi: bu otaning yiqilishi va mavsumning eng og'ir nuqtasi.
 
 ## Reklama joylari
 

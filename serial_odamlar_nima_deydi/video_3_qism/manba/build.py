@@ -25,6 +25,9 @@ SEQ = [('p', 'h0', 0.5), ('l', 'l1', 0), ('p', 'gone', 0.9),
        ('l', 'l28', 0.2), ('l', 'l29', 0.1), ('l', 'l30', 0.05), ('l', 'l31', 0.45), ('p', 'hug', 1.1),
        ('l', 'l32', 0), ('l', 'l33', 0.45), ('l', 'l34', 0.15), ('p', 'calc', 1.6), ('l', 'l35', 0),
        ('l', 'l36', 0.3), ('p', 'ghost', 2.0), ('l', 'l37', 0.2), ('p', 'tip', 5.2),
+       ('p', 'walk', 0.5), ('l', 'l51', 0), ('p', 'walk2', 0.9), ('p', 'end3', 4.4),
+       # ---- 4-qism starts here
+       ('p', 'rec', 0.4), ('l', 'l52', 0), ('p', 'cnt4', 2.2),
        # nur
        ('p', 'night', 1.3), ('l', 'l38', 0), ('l', 'l39', 0.4), ('l', 'l40', 0.4), ('l', 'l41', 0.4),
        ('p', 'nur2in', 0.8), ('l', 'l42', 0), ('p', 'nur2out', 1.6), ('l', 'l43', 0.3), ('l', 'l44', 0.4),
@@ -282,18 +285,18 @@ ck = [(k0, 1.0, 540, 1100)]
 for lid, c in SP.items():
     if lid in ('l17', 'l20', 'l22', 'l24', 'l26', 'l29', 'l30', 'l34'):
         continue  # very short answers: no cut, keep the previous framing
-    ck.append((S(lid) - 0.15, 1.22, POS[c], 1060))
-    ck.append((E(lid), 1.22, POS[c], 1060))
+    ck.append((S(lid) - 0.15, 1.1, POS[c], 1130))
+    ck.append((E(lid), 1.1, POS[c], 1130))
 ck = [k for k in ck if k[0] < S('mouth')]
-ck += [(S('mouth'), 1.35, POS['rustam'], 1040), (E('mouth'), 1.35, POS['rustam'], 1040)]
+ck += [(S('mouth'), 1.2, POS['rustam'], 1120), (E('mouth'), 1.2, POS['rustam'], 1120)]
 for lid in ('l28', 'l31', 'l33', 'l35', 'l36', 'l37'):
-    ck.append((S(lid) - 0.15, 1.22, POS[SP[lid]], 1060))
-    ck.append((E(lid), 1.22, POS[SP[lid]], 1060))
-ck.insert(-6, (S('hug') + 0.1, 1.3, POS['gulnora'], 1050))
-ck.insert(-6, (E('l32'), 1.3, POS['gulnora'], 1050))
+    ck.append((S(lid) - 0.15, 1.1, POS[SP[lid]], 1130))
+    ck.append((E(lid), 1.1, POS[SP[lid]], 1130))
+ck.insert(-6, (S('hug') + 0.1, 1.15, POS['gulnora'], 1120))
+ck.insert(-6, (E('l32'), 1.15, POS['gulnora'], 1120))
 ck += [(S('ghost'), 1.0, 540, 1100), (E('ghost'), 1.0, 540, 1100)]
 ck.sort(key=lambda k: k[0])
-shot(k0, E('l37') + 0.4, 'kitchen3', meet({
+KOVER = {
     'gulnora': dict(expr=[[k0, 'serious'], [S('l17'), 'warm'], [S('l20'), 'happy'], [S('hug'), 'sad'], [S('l32'), 'ashamed'],
                           [S('l34'), 'tired'], [S('ghost'), 'scared']],
                     hold=[[k0, None], [S('hug'), 'list']], arms=[[k0, 'lap'], [S('hug'), 'chest']]),
@@ -313,12 +316,16 @@ shot(k0, E('l37') + 0.4, 'kitchen3', meet({
                          [S('mouth') + 0.6, 'ashamed'], [S('l29'), 'worried'], [E('l30'), 'ashamed'], [S('ghost'), 'scared'],
                          [S('l37'), 'ashamed']],
                    arms=[[k0, 'cross'], [S('l26') - 0.1, 'cheer'], [E('l27'), 'rest'], [S('mouth') + 0.8, 'cross']],
-                   gesture=[[S('mouth') + 0.1, 'shake']])}),
-     mtab, cam(*ck), bgo={"mode": "eve", "plan": True},
-     ov=[{"type": "caption", "t0": k0 + 0.1, "t1": k0 + 1.2, "text": "Kechqurun", "y": 230}, smeta,
-         {"type": "ghost", "t0": S('ghost') + 0.1, "t1": E('l37') + 0.3, "y": 1010},
-         {"type": "flash", "t0": S('ghost') + 0.1, "t1": S('ghost') + 0.3, "a": 0.25, "color": "#ff3030"}],
-     fade_in=0.3)
+                   gesture=[[S('mouth') + 0.1, 'shake']])}
+shot(k0, S('ghost'), 'kitchen3', meet(KOVER), mtab, cam(*ck), bgo={"mode": "eve", "plan": True},
+     ov=[{"type": "caption", "t0": k0 + 0.1, "t1": k0 + 1.2, "text": "Kechqurun", "y": 230}, smeta], fade_in=0.3)
+shot(S('ghost'), E('ghost'), 'black',
+     ov=[{"type": "counter3", "t0": S('ghost'), "t1": E('ghost'), "value": "80 000 000", "big": True, "y": 380, "shake": 12},
+         {"type": "ghost", "t0": S('ghost') + 0.3, "t1": E('ghost'), "y": 1000},
+         {"type": "flash", "t0": S('ghost'), "t1": S('ghost') + 0.2, "a": 0.3, "color": "#ff3030"}])
+shot(E('ghost'), E('l37') + 0.4, 'kitchen3', meet(KOVER), mtab,
+     cam((E('ghost'), 1.15, POS['buvi'], 1120), (E('l37') + 0.4, 1.18, POS['buvi'], 1120)), bgo={"mode": "eve", "plan": True},
+     ov=[smeta])
 tp0 = E('l37') + 0.4
 shot(tp0, E('tip'), 'kitchen3',
      [dict(char='madina', x=560, y=1700, scale=0.8, facing=1, expr='warm')],
@@ -327,6 +334,26 @@ shot(tp0, E('tip'), 'kitchen3',
           "items": ["Har xarajatni 2 ustunga yozing: «Kerak» va «Odamlar uchun»",
                     "Har biriga savol: «Hech kim ko'rmasa ham qilarmidim?»",
                     "«Odamlar uchun» ustunini hech qachon qarzga qilmang"]}])
+
+w0 = S('walk')
+shot(w0, E('walk2'), 'kitchen3', meet({
+    'gulnora': dict(expr='sad', hold='list', arms='chest', turn=0.6), 'buvi': dict(expr='serious', hold='tasbeh', arms='lap', turn=0.6),
+    'shahzoda': dict(expr='worried', hold='phone', arms='phone', turn=0.6), 'madina': dict(expr='worried', turn=0.6),
+    'bekzod': dict(expr='worried', turn=0.7),
+    'rustam': dict(expr=[[w0, 'ashamed'], [w0 + 1.5, 'sad']], hold='paper', arms='read', facing=1,
+                   move=[[w0, [1010, 1560]], [S('l51') + 1.6, [1010, 1560]], [E('walk2'), [1400, 1560]]])}),
+     mtab, cam((w0, 1.0, 540, 1100), (E('walk2'), 1.05, 640, 1100)), bgo={"mode": "eve", "plan": True}, fade_in=0.2)
+shot(S('end3'), E('end3'), 'black',
+     ov=[{"type": "end2", "t0": S('end3'), "t1": E('end3'), "sub": "Odamlar nima deydi · 3-qism",
+          "lines": ["Rustam aka smetaga", "rozi bo'ladimi?", "Izohda yozing!"]}])
+SMETA_FULL = dict(smeta, t0=S('rec') - 200, t1=E('l52') + 0.2)
+shot(S('rec'), E('l52') + 0.2, 'kitchen3', [], mtab, cam((S('rec'), 1.0, 540, 960)), bgo={"mode": "eve", "plan": True},
+     ov=[SMETA_FULL, {"type": "ghost", "t0": S('l52') + 3.0, "t1": E('l52') + 0.2, "y": 1000}], fade_in=0.2)
+shot(E('l52') + 0.2, E('cnt4'), 'black',
+     ov=[{"type": "counter3", "t0": E('l52') + 0.2, "t1": E('cnt4'), "value": "80 000 000", "roll": 0.4, "big": True, "y": 560},
+         {"type": "counter3", "t0": E('l52') + 0.5, "t1": E('cnt4'), "title": "SHAHZODANING TO'YIGACHA", "unit": "kun",
+          "value": "110", "roll": 0.4, "y": 1080, "color": "#ffc94a"},
+         {"type": "title2", "t0": E('l52') + 0.2, "t1": E('cnt4'), "text": "4-qism · Oson to'y"}])
 
 # ================= NUR: night, ayvon, buvi and Rustam
 n0 = S('night')
@@ -366,8 +393,8 @@ shot(m0, S('nur3in'), 'hovli2', SAT(),
      [tap], cam(*mk), bgo=NIGHT, ov=[dark(0.3)])
 shot(S('nur3in'), E('nur3out'), 'hovli2', STILL('thinking', 'warm'), [tap], cam((0, 1.5, 650, 1220)), bgo=NIGHT,
      ov=[dark(0.45), nur(S('nur3in'), E('nur3out'), "QUR'ONI KARIM",
-                         "“Uning alomatlaridan biri: sizlar uchun o'zlaringizdan juftlar yaratdi, toki ularga taskin topasizlar. Va o'rtangizda muhabbat va rahmat paydo qildi.”",
-                         "Rum surasi, 21-oyat (ma'no tarjimasi)", size=50, y=700)])
+                         "“Va sizlarga sokinlik topishingiz uchun o'zingizdan juftlar yaratganligi va oralaringizda sevgi va marhamatni solib qo'ygani (ham) Uning oyat-belgilaridandir. Albatta, bunda tafakkur qiladigan qavmlar uchun oyat-belgilar bordir.”",
+                         "Rum surasi, 21-oyat · Muhammad Sodiq Muhammad Yusuf tarjimasi", size=44, y=640)])
 e0 = E('nur3out')
 shot(e0, E('smile'), 'hovli2', SAT(), [tap],
      cam((e0, 1.5, 650, 1220), (E('l46'), 1.5, 650, 1220), (S('pen'), 1.6, 420, 1220), (S('l47') - 0.1, 1.35, 540, 1210),
@@ -402,7 +429,7 @@ shot(c0, S('end'), 'kitchen3', cfam, mtab, cam(*cc), bgo={"mode": "day", "plan":
           "value": "110", "y": 120, "hold_end": True, "color": "#ffc94a",
           "steps": [[1.0, "?", None]]}])
 shot(S('end'), E('end'), 'black',
-     ov=[{"type": "end2", "t0": S('end'), "t1": E('end'), "sub": "Odamlar nima deydi · 3-qism",
+     ov=[{"type": "end2", "t0": S('end'), "t1": E('end'), "sub": "Odamlar nima deydi · 4-qism",
           "lines": ["Sizning to'yingizda qaysi xarajat", "«odamlar uchun» edi?", "Izohda yozing!"]}])
 
 chars = {c: f"chars/{c}.json" for c in ['bekzod', 'madina', 'rustam', 'gulnora', 'shahzoda', 'buvi', 'domla',

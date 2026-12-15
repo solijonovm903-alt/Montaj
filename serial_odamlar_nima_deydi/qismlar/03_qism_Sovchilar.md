@@ -1,14 +1,12 @@
 # ODAMLAR NIMA DEYDI — 3-qism. "Sovchilar"
 
-- **Format:** 9:16, ~3 daqiqa (ovoz yozilganda uzayishi mumkin)
+- **Format:** 9:16, 2:45 (3 daqiqadan oshmaydi). 4-qism "Oson to'y" shu voqeaning davomi.
 - **Hisoblagichlar:** QARZ: 80 000 000 so'm (o'zgarmaydi) · SHAHZODANING TO'YIGACHA: ? → **110 kun**
 - **Reklama:** ⛔ yo'q (reklamasiz qism)
 - **Og'riq:** birinchi to'yning qarzi to'lanmay turib, ikkinchi, undan ham katta to'y rejalashtirilyapti
 - **Yechim:** "to'y smetasi". Har bir xarajat ikki ustunga yoziladi: KERAK va ODAMLAR UCHUN. Ajratish uchun bitta savol beriladi: "Buni hech kim ko'rmasa ham qilarmidingiz?"
 - **Nur:**
-  - H3: "Nikohning eng yaxshisi eng osonidir" (Abu Dovud). Buni Saodat buvi aytadi, u juma kuni domladan eshitgan.
   - H17: bokira qizdan izn so'raladi, uning izni jim turishi (Buxoriy, Muslim). Ota "Rozimiz!" deb shoshadi, buvi "Qizdan so'radingmi?" deydi.
-  - Q17: Rum surasi, 21-oyat. Er-xotin orasidagi muhabbat va rahmatni Alloh beradi, to'yxona bermaydi.
 - **2-qismdan davomi:** mashina sotilgan kunning ertasi. Sovchilar "Shahzodaxon uchun" kelishgan. Rustam aka to'y lentasini qo'lida siqib turgan edi. Ziyod aka "foiz o'z yo'liga" deb ketgan. Qarz 80 million.
 
 Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V.O.)** — kadr ortidan ovoz
@@ -171,90 +169,27 @@ Rustam aka og'zini ochadi, yopadi. Qog'oz sekin o'ng ustunga uchadi.
 
 ---
 
-## 1:40–2:25 · NUR
-
-**K14.** Tun. Ayvon. Rustam aka yolg'iz, qo'lida smeta varag'i. Saodat buvi ro'moliga o'ranib, yoniga kelib o'tiradi.
-
-> **RUSTAM AKA:** Oyi, siz ham "odamlar uchun" dedingiz. Men qizimni yaxshi ko'raman-ku.
-
-> **SAODAT BUVI:** Bilaman, bolam. Mening to'yim esingdami? Qirq kishi, bitta qozon osh. Televizor ham yo'q edi.
-
-> **RUSTAM AKA:** Esimda. Dadam rahmatli uni har yili aytib kulardi.
-
-> **SAODAT BUVI:** Ellik yil yashadik, Rustam. Bir kun ham "to'yimiz kichik bo'ldi" demadik. Juma kuni domla bir hadis aytdi. Shuni sen ham eshit.
-
-**K15.** **NUR KARTOCHKASI** (hadis). Musiqa yo'q, faqat tungi shamol.
-
-**S:**
-> "Nikohning eng yaxshisi eng osonidir."
-> — Imom Abu Dovud rivoyati
-
-**K16.** Ayvon.
-
-> **RUSTAM AKA:** Oson to'y... Lekin, oyi, kuyov tomoni-chi? Ular nima deydi?
-
-> **SAODAT BUVI:** Otang bilan oramizdagi mehrni qirq kishilik to'y bergan edimi? Yo'q. Uni Alloh bergan. Er-xotin qalbiga muhabbatni to'yxona solmaydi, Alloh soladi.
-
-**K17.** **NUR KARTOCHKASI** (oyat, 4 soniya). Musiqa yo'q.
-
-**S:**
-> "Uning alomatlaridan biri: sizlar uchun o'zlaringizdan juftlar yaratdi, toki ularga taskin topasizlar.
-> Va o'rtangizda muhabbat va rahmat paydo qildi."
-> — Rum surasi, 21-oyat (ma'no tarjimasi)
-
-**K18.** Ayvon.
-
-> **SAODAT BUVI:** Sen avval Alloh nima deydi, shuni so'ra. Keyin odamlar nima desa, desin.
-
-Rustam aka smetaga uzoq qaraydi. Cho'ntagidan ruchka oladi. "800 kishilik bazm" qatoridagi "800" ni o'chirib, yoniga yozadi: **799**.
-
-> **SAODAT BUVI** (bir lahza jim, keyin kulib yuboradi): Bir kishi kamaydi. Barakalla. Boshlanishi.
-
-Rustam aka ham beixtiyor jilmayadi.
-
 ---
 
-## 2:25–2:50 · CLIFFHANGER
+## 2:30–2:45 · CLIFFHANGER
 
-**K19.** Ertalab. Oshxona. Butun oila smeta oldida. Madina Shahzodaga varaqni ko'rsatadi. Rustam aka "799" ni barmog'i bilan yopib turibdi.
+**K-a.** Oshxona. Hamma jim. Rustam aka smetani qo'liga oladi, hech kimga qaramaydi va eshikdan chiqib ketadi.
 
-> **MADINA:** Shahzoda, to'y sening to'ying. Sen nima deysan?
+> **BEKZOD** (V.O.): Dadam bir og'iz ham gapirmadi. Smetani olib, ayvonga chiqib ketdi.
 
-**K20.** Shahzoda bir so'z demay telefonini aylantirib ko'rsatadi: ekranda yaltiroq bir to'y videosi. Dron, salyut, oq otlar, gullardan qilingan ravoq.
-
-> **SHAHZODA:** Menga Instagramdagidek to'y kerak. Bo'lmasa, umuman turmushga chiqmayman.
-
-**K21.** Hamma qotib qoladi. Gulnora opaning qo'lidagi sep ro'yxati yana polga dumalab ketadi. Rustam aka barmog'ini "799" dan sekin oladi va sarosimada Bekzodga qaraydi.
-
-**K22.** Yuqoridagi hisoblagich: SHAHZODANING TO'YIGACHA: **110 kun**. Raqamlar o'chib, yana **? kun** bo'ladi.
-**O:** "Taq... taq..." va jimlik.
-
-> **BEKZOD** (V.O.): Dadamdan bitta odamni zo'rg'a kamaytirdik. Endi singlimni kim ko'ndiradi?
-
----
-
-## 2:50–2:55 · YAKUN
+## 2:45–2:50 · YAKUN
 
 **S:** DAVOMI BOR
-**S** (izoh uchun savol): "Sizning to'yingizda qaysi xarajat "odamlar uchun" edi? 👇"
+**S** (izoh uchun savol): "Rustam aka smetaga rozi bo'ladimi? Izohda yozing!"
 
 ---
 
 ## Ishlab chiqarish eslatmalari
 
-- **Joylar:** darvoza, mehmonxona (dasturxon), oshxona (devorda jadval), ayvon (tun). Hammasi 1–2-qismlardan, yangi joy yo'q.
-- **Qahramonlar:** 2-qismdagi sovchi ayol (Gizem ovozi) faqat K1 da gapiradi. Jahongirning o'zi bu qismda ko'rinmaydi, faqat nomi aytiladi ("yigit usta ekan").
-- **Ovozlar:** 2-qismdagi ovozlar. Yangi ovoz kerak emas. Bu qismda domla ekranda gapirmaydi, shuning uchun nur kartochkalarini domla ovozi (Mirjalol) o'qiydi, 2-qismdagidek.
-- **Hisoblagichlar:** QARZ 80 da qoladi. "155" faqat xira "arvoh" raqam, hech qachon asl hisoblagichga yozilmaydi. TO'YGACHA 110 kun bilan boshlanadi va oxirida "?" ga qaytadi. 4-qism 110 kun bilan davom etadi, sovchilar javob kutishadi.
-- **Izchillik:**
-  - Gulnora opa 2-qismda "birga to'laymiz" degan. Shuning uchun u to'yga emas, faqat sepga yopishib oladi ("qizim uyalmasin"). Bu bibliyadagi qo'rquviga mos keladi.
-  - Ortiqcha sepni "odamlar uchun" deb tan olishi 4-qismga ko'prik. Madinaning shkafga qarashi o'sha 14 ta ko'rpani oldindan sezdiradi.
-  - Rustam akaning "799" i haqiqiy o'zgarish emas, eng kichik birinchi qadam. 7-qismda u baribir yashirin qarz oladi. Uning to'liq o'zgarishi mavsum oxirida bo'ladi.
-  - Buvining "Alloh nima deydi" gapi 10-qismdagi H2 ga og'zaki tayyorgarlik. Kartochka bu yerda chiqmaydi.
-- **Qizning roziligi:** qismning yuragi. Ota qarorni o'zi chiqarmoqchi bo'ladi, buvi to'xtatadi, ota qizidan o'zi so'raydi. Cliffhangerda Madina ham "Sen nima deysan?" deb so'raydi: oila qizning ovozini endi eshitadi, garchi uning javobi kutilmagan bo'lsa ham.
-- **Arabcha matn** videoga qo'yilmaydi, faqat ma'no tarjimasi va manba chiqadi.
-- **Nur kartochkalarida musiqa yo'q.** Kulgili kadr (799) faqat ikkinchi kartochkadan keyin, alohida kadrda keladi.
-- **Muqova:** dasturxondan polga dumalab tushgan uch sahifali sep ro'yxati. Katta matn: "QARZ TO'LANMAY TURIB... 2-TO'Y?"
+- **Nega ikkiga bo'lindi:** 3 daqiqadan uzun video kamroq ko'riladi. Sahna olib tashlanmadi, voqea 3 va 4-qismga bo'lindi.
+- **Joylar:** darvoza, mehmonxona (dasturxon), oshxona (devorda jadval).
+- **Qizning roziligi:** qismning yuragi. Ota qarorni o'zi chiqarmoqchi bo'ladi, buvi to'xtatadi, ota qizidan o'zi so'raydi.
+- **Hisoblagichlar:** QARZ 80 da qoladi. "155" faqat qora kadrdagi xira "arvoh" raqam.
+- **Muqova:** polga dumalab tushgan uch sahifali sep ro'yxati. Katta matn: "QARZ TO'LANMAY TURIB... 2-TO'Y?!"
 - **Sarlavha:** "Qarz 80 million. Dadam esa: "Qizimning to'yi 800 kishi bo'ladi!" | Odamlar nima deydi, 3-qism"
-- **Izoh (caption):** "To'y xarajatining qanchasi o'zingiz uchun, qanchasi odamlar uchun? 3-qism. To'y smetasi tuzishning oddiy usuli videoning ichida 👇"
-- **Diniy matn:** chiqishdan oldin imom tekshiradi (H17, H3, Q17).
+- **Diniy matn:** chiqishdan oldin imom tekshiradi (H17).

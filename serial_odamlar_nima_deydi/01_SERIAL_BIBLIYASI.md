@@ -40,10 +40,10 @@ Alloh nima deydi.
 
 ## 4. Format
 
-- **Asosiy format:** vertikal 9:16 (Reels, TikTok, Shorts), har qism 2,5–3 daqiqa.
+- **Asosiy format:** vertikal 9:16 (Reels, TikTok, Shorts), har qism 2–2,5 daqiqa, hech qachon 3 daqiqadan oshmaydi. Voqea uzun bo'lsa, sahna qisqartirilmaydi, qism ikkiga bo'linadi.
 - **YouTube:** har 5 qismdan keyin 16:9 formatdagi to'plam.
 - **Chiqish ritmi:** haftasiga 2–3 qism. Juma kuni chiqadigan qismlarda "nur" bo'lagi kuchliroq bo'ladi.
-- **Mavsum:** 20 qism. Vaqt dekabrdan aprelgacha: qish, Ramazon, Hayit va bahordagi to'y.
+- **Mavsum:** 21 qism (3-qism ikkiga bo'lingani uchun; kerak bo'lsa yana bo'linadi). Vaqt dekabrdan aprelgacha: qish, Ramazon, Hayit va bahordagi to'y.
   2027-yilda Ramazon taxminan fevral boshida (8-fevral atrofida) boshlanadi, shuning uchun 11–12-qismlar Ramazon va Hayitga to'g'ri keladi.
 
 ### Bitta qism skeleti (~165 soniya)

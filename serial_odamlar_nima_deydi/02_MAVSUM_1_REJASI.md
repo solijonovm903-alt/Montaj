@@ -29,7 +29,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - **Hook:** Sovchilar ketishi bilan ota, hali choy sovumasdan: "Shahzodaning to'yini akasinikidan katta qilamiz!" Qarz hisoblagichi qizarib, tebrana boshlaydi.
 - 💔 Bitta to'y qarzi to'lanmasdan ikkinchisi rejalashtirilyapti. Gulnora opa sep ro'yxatini ochadi: 3 sahifa.
 - ✅ Bekzod va Madina "to'y smetasi"ni tuzadi: majburiy xarajat va "odamlar uchun" xarajat ikki ustunga ajratiladi. Ikkinchi ustun birinchisidan 4 barobar katta chiqadi.
-- ✨ H3: "Nikohning eng yaxshisi eng osonidir." Buni Saodat buvi aytadi, u ham domladan eshitgan.
+- ✨ H3: "Nikohning eng yaxshisi eng osonidir." Buni Saodat buvi aytadi, u ham domladan eshitgan. Q17 (Rum, 21): muhabbatni to'yxona emas, Alloh beradi. Rustam aka "800 kishi"ni o'chirib "799" deb yozadi (birinchi kichik qadam).
 - **Cliffhanger:** Shahzoda: "Menga Instagramdagidek to'y kerak. Bo'lmasa, umuman turmushga chiqmayman."
 
 ### 4-qism. "Sep" · QARZ: 80 → 72 mln · 💰 e'lon/savdo platformasi yoki uy-ro'zg'or buyumlari

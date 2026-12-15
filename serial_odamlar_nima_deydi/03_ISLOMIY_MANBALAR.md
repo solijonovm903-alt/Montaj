@@ -26,6 +26,7 @@
 | Q15 | Ribo barakasizdir | Baqara, 276 | يَمْحَقُ اللَّهُ الرِّبَا وَيُرْبِي الصَّدَقَاتِ | Alloh riboni (barakasini) yo'q qiladi, sadaqalarni esa ziyoda qiladi. | 1 |
 | Q16 | Rizq beruvchi Alloh (Ar-Razzoq) | Zoriyot, 58 | إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ | Albatta, Allohning O'zi rizq beruvchi, quvvat sohibi, mustahkamdir. | 2 (og'zaki) |
 | Q14 | G'iybat | Hujurot, 12 | وَلَا يَغْتَب بَّعْضُكُم بَعْضًا | Ba'zingiz ba'zingizni g'iybat qilmasin. | 5 |
+| Q17 | Juftlar orasidagi muhabbatni Alloh beradi | Rum, 21 | وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً | Uning alomatlaridan biri: sizlar uchun o'zlaringizdan juftlar yaratdi, toki ularga taskin topasizlar. Va o'rtangizda muhabbat va rahmat paydo qildi. | 3 |
 
 ## Hadislar
 

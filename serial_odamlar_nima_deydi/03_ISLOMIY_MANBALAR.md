@@ -38,7 +38,7 @@
 | H3 | Nikohning eng yaxshisi | Abu Dovud | Nikohning eng yaxshisi eng osonidir. | 4 |
 | H4 | Valima, hatto bir qo'y bilan | Buxoriy, Muslim | Payg'ambarimiz ﷺ Abdurrahmon ibn Avfga (r.a.): "Bir qo'y bilan bo'lsa ham valima qil," dedilar. | 10 |
 | H5 | Ko'z-ko'z qilish (riyo) | Buxoriy, Muslim | Kim (amalini odamlarga) eshittirish uchun qilsa, Alloh uni (qiyomatda) eshittiradi. Kim ko'z-ko'z qilish uchun qilsa, Alloh uni ko'z-ko'z qiladi. | 5 |
-| H6 | O'zingizdan pastroqqa qarang | Muslim | O'zingizdan pastroq holatdagilarga qarang, o'zingizdan yuqoriroqqa qaramang. Bu sizlarga Allohning ne'matini kamsitmaslikka loyiqroqdir. | 6 |
+| H6 | O'zingizdan pastroqqa qarang | Muslim (Abu Hurayra r.a.dan). Arabchasi: «انظروا إلى من أسفل منكم ولا تنظروا إلى من هو فوقكم فهو أجدر أن لا تزدروا نعمة الله عليكم». Buxoriyda ham shu ma'noda: mol-dunyo va qiyofada o'zidan ortiq kishini ko'rsa, o'zidan pastdagiga qarasin. | O'zingizdan pastdagilarga qarang, o'zingizdan yuqoridagilarga qaramang. Bu Allohning sizlarga bergan ne'matini kamsitmasligingiz uchun loyiqroqdir. (So'zma-so'z tarjimaga yaqinlashtirildi: avvalgi "holatdagilarga" so'zi asl matnda yo'q edi.) | 6 |
 | H7 | Haqiqiy boylik | Buxoriy, Muslim | Boylik mol-dunyoning ko'pligi emas, balki boylik qalbning (nafsning) boyligidir. | 13 |
 | H8 | Qo'l mehnati | Buxoriy | Hech kim o'z qo'l mehnatidan yeganidan yaxshiroq taom yemagan. | 7 |
 | H9 | Qarzni qaytarish niyati | Buxoriy | Kim odamlarning molini qaytarish niyatida olsa, Alloh uning nomidan ado qiladi. Kim uni yo'q qilish niyatida olsa, Alloh uni yo'q qiladi. | 15 |
@@ -50,7 +50,7 @@
 | H16 | Tunning oxirgi uchdan biri | Buxoriy, Muslim | Rabbimiz tabaroka va ta'olo har kecha, tunning oxirgi uchdan biri qolganda, dunyo osmoniga tushadi va aytadi: Kim Menga duo qilsa, ijobat qilay. Kim Mendan so'rasa, unga beray. Kim Mendan mag'firat so'rasa, uni mag'firat qilay. | 2 |
 | H15 | Hadya | Buxoriy ("Al-Adab al-mufrad") | Bir-biringizga hadya qilinglar, o'zaro mehr-muhabbatli bo'lasizlar. | 13 |
 | H17 | Qizning roziligi | Buxoriy, Muslim | Beva ayol o'zi bilan maslahatlashilmaguncha nikohlab berilmaydi, bokira qiz izni so'ralmaguncha nikohlab berilmaydi. Sahobalar: "Ey Allohning Rasuli, uning izni qanday?" dedilar. U zot: "Jim turishi," dedilar. | 3 |
-| H18 | G'iybatning ta'rifi | Muslim | G'iybat — birodaringni u yoqtirmaydigan narsa bilan eslashingdir. | 6 |
+| H18 | G'iybatning ta'rifi | Muslim (Abu Hurayra r.a.dan). Arabchasi: «ذكرك أخاك بما يكره» | G'iybat — birodaringni u yoqtirmaydigan narsa bilan eslashingdir. | 6 |
 
 ## Ekranda ko'rsatish shabloni
 

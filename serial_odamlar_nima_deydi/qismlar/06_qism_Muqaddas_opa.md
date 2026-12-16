@@ -9,7 +9,7 @@
   2. Mish-mishga javob qaytarmang va o'zingiz ham uni tarqatmang.
   3. Har kecha shukr qiladigan 3 ta narsani yozing.
 - **Nur:**
-  - H6: "O'zingizdan pastroq holatdagilarga qarang..." (Muslim). Nur kartochkasi.
+  - H6: "O'zingizdan pastdagilarga qarang..." (Muslim). Nur kartochkasi.
   - H18: g'iybatning ta'rifi (Muslim). Madina og'zaki aytadi, kartochkasiz.
 - **5-qismdan davomi:** ertasi kuni ertalab. Kecha Gulnora opaning telefoniga 17 ta ovozli xabar kelgan: "Rustamlar kambag'allashib qolishibdimi?"
 
@@ -82,8 +82,8 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 **K7.** **NUR KARTOCHKASI** (hadis). Musiqa yo'q.
 
 **S:**
-> "O'zingizdan pastroq holatdagilarga qarang, o'zingizdan yuqoriroqqa qaramang. Bu sizlarga Allohning ne'matini kamsitmaslikka loyiqroqdir."
-> — Imom Muslim rivoyati
+> "O'zingizdan pastdagilarga qarang, o'zingizdan yuqoridagilarga qaramang. Bu Allohning sizlarga bergan ne'matini kamsitmasligingiz uchun loyiqroqdir."
+> — Abu Hurayra (r.a.) rivoyati · Imom Muslim
 
 **K8.** Oshxona. Gulnora opa daftarning orqa varag'ini ochadi va ruchka bilan sekin yozadi. Ekranda daftar (yaqin plan), har qator yozilib boradi.
 

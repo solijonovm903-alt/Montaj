@@ -183,8 +183,8 @@ shot(S('nurin'), E('nurout'), 'kitchen3', kit({'gulnora': dict(expr='thinking', 
                                                'madina': dict(expr='warm')}, skip=('buvi',)), tab,
      cam((0, 1.2, 440, 1200)), bgo=NIGHTK,
      ov=[dark(0.45), nur(S('nurin'), E('nurout'), "HADIS",
-                         "“O'zingizdan pastroq holatdagilarga qarang, o'zingizdan yuqoriroqqa qaramang. Bu sizlarga Allohning ne'matini kamsitmaslikka loyiqroqdir.”",
-                         "Imom Muslim rivoyati", size=48, y=680, pre="Payg'ambarimiz alayhissalom aytganlar:")])
+                         "“O'zingizdan pastdagilarga qarang, o'zingizdan yuqoridagilarga qaramang. Bu Allohning sizlarga bergan ne'matini kamsitmasligingiz uchun loyiqroqdir.”",
+                         "Abu Hurayra (r.a.) rivoyati · Imom Muslim", size=48, y=680, pre="Payg'ambarimiz alayhissalom aytganlar:")])
 w0 = S('write')
 l16 = S('l16') - w0
 KW = {'gulnora': dict(expr=[[w0, 'thinking'], [S('l16') + 2.0, 'warm'], [S('l17'), 'crying'], [S('l18'), 'surprised'],

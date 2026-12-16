@@ -25,5 +25,5 @@ Gulnora opa o'rnida siz nima qilardingiz? Izohda yozing 👇
 #odamlarnimadeydi #instagram #qoshni #qarz #shukr #giybat #oila #ozbekiston #multfilm #serial #islom #reels
 
 ## Chiqarishdan oldin
-- Imom tekshirsin: "O'zingizdan pastroq holatdagilarga qarang..." hadisi (H6, Muslim) va g'iybat ta'rifi (H18, Muslim).
+- Imom tekshirsin: "O'zingizdan pastdagilarga qarang..." hadisi (H6, Muslim) va g'iybat ta'rifi (H18, Muslim).
 - Muqaddas opaning siri faqat ishora qilindi, to'liq 17-qismda ochiladi.

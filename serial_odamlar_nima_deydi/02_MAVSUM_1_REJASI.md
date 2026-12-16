@@ -49,14 +49,15 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - **Hook:** Gulnora opa Muqaddas opaning Instagramidagi yangi suratini ko'radi: yangi mashina. Telefonni stolga qo'yadi, keyin uni teskari ag'darib qo'yadi.
 - 💔 Solishtirish va mish-mish. Ona kechasi yig'laydi: "Uyalib ko'chaga chiqolmayman."
 - ✅ Madina onaga 3 ta qoida aytadi: 1) solishtirishni ijtimoiy tarmoqdan boshlama, 2) mish-mishga javob qaytarma, 3) har kecha shukr qiladigan 3 ta narsani yoz.
-- ✨ H6 (o'zingizdan pastroqqa qarang) va Q14 (g'iybat).
-- **Cliffhanger:** Bozorda Gulnora opa Muqaddas opaning o'sha yangi mashinasini olib kelib, ko'z yoshi bilan lombardga topshirayotganini ko'rib qoladi.
+- ✨ H6 (o'zingizdan pastroqqa qarang) va H18 (g'iybat ta'rifi, og'zaki). Q14 tarjimasi tasdiqlangach qo'shilishi mumkin.
+- **Cliffhanger:** Bozorda Gulnora opa Muqaddas opaning ko'z yoshi bilan tillasini lombardga topshirayotganini ko'rib qoladi: "Faqat kelinim bilmasin." Mish-mish endi Gulnora opaning qo'lida.
 
 ---
 
 ## 2-blok. "Qish" (7–11)
 
 ### 7-qism. "Uyat ish yo'q" · QARZ: 72 → 69 mln · 💰 ta'lim kurslari yoki ish/xizmat platformasi (ochiq)
+- **Ochilish (6-qism javobi):** qo'shni ayol "Bozorda Muqaddasni ko'rdingizmi?" deb so'raydi. Gulnora opa: "Men hech narsa ko'rmadim."
 - **Hook:** Bekzod kechasi kuryer sumkasini kiyib, ko'chaga chiqadi. Birinchi buyurtma manzili: Muqaddas opaning uyi.
 - 💔 "Hisobchi bo'la turib kuryerlik qilsam, odamlar nima deydi?" Qo'shimcha ishdan uyalish.
 - ✅ Halol qo'shimcha daromad yo'llari, oilaviy byudjetning "kirim-chiqim" daftari.

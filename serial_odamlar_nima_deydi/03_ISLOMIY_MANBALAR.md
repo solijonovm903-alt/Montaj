@@ -50,6 +50,7 @@
 | H16 | Tunning oxirgi uchdan biri | Buxoriy, Muslim | Rabbimiz tabaroka va ta'olo har kecha, tunning oxirgi uchdan biri qolganda, dunyo osmoniga tushadi va aytadi: Kim Menga duo qilsa, ijobat qilay. Kim Mendan so'rasa, unga beray. Kim Mendan mag'firat so'rasa, uni mag'firat qilay. | 2 |
 | H15 | Hadya | Buxoriy ("Al-Adab al-mufrad") | Bir-biringizga hadya qilinglar, o'zaro mehr-muhabbatli bo'lasizlar. | 13 |
 | H17 | Qizning roziligi | Buxoriy, Muslim | Beva ayol o'zi bilan maslahatlashilmaguncha nikohlab berilmaydi, bokira qiz izni so'ralmaguncha nikohlab berilmaydi. Sahobalar: "Ey Allohning Rasuli, uning izni qanday?" dedilar. U zot: "Jim turishi," dedilar. | 3 |
+| H18 | G'iybatning ta'rifi | Muslim | G'iybat — birodaringni u yoqtirmaydigan narsa bilan eslashingdir. | 6 |
 
 ## Ekranda ko'rsatish shabloni
 

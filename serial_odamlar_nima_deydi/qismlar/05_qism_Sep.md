@@ -1,6 +1,6 @@
 # ODAMLAR NIMA DEYDI — 5-qism. "Sep"
 
-- **Format:** 9:16, taxminan 2:40 (3 daqiqadan oshmaydi)
+- **Format:** 9:16, taxminan 2:55 (oyat kartasi bilan) (3 daqiqadan oshmaydi)
 - **Hisoblagichlar:** QARZ: 80 000 000 → **72 000 000** so'm · SHAHZODANING TO'YIGACHA: **? kun**
 - **Reklama:** 💰 bitta joy, e'lon/savdo platformasi (8–10 soniya, voqea ichida). Homiy bo'lmasa, nomsiz "e'lon ilovasi" ko'rsatiladi. Kredit, bo'lib to'lash, foiz haqida reklama yo'q.
 - **Og'riq:** to'y uchun qarzga olingan ko'rpa, dasturxon, servizlar shkafda ochilmay chang bosib yotibdi. Ona esa Shahzodaga yana shuncha sep olmoqchi.
@@ -79,11 +79,11 @@ Gulnora opa jim qoladi.
 
 **K10.** 💰 **REKLAMA JOYI** (8–10 soniya). Bekzod ko'rpalarni suratga oladi va telefonidagi e'lon ilovasiga joylaydi: surat, narx, "yangi, qadog'i ochilmagan". Ekranda e'lonlar ro'yxati paydo bo'ladi.
 
-> **BEKZOD:** Yangi narsa shkafda yotsa, har yili arzonlashadi. Bugun sotsak, pulini bugun qarzga beramiz.
+**S** (telefonda): "Ko'rpa, 14 ta, yangi · Qadog'i ochilmagan · Narxi kelishiladi" → "Joylandi ✓" → "Mening e'lonlarim": ko'rpa, choy servisi, dasturxon to'plami.
 
 **K11.** Darvoza. Xaridorlar kelib-ketadi (ovozsiz, tez montaj): yosh kelin ikkita ko'rpa oladi, kafe egasi servislarni oladi. Bekzod pulni sanaydi.
 
-**K12.** Shahzoda ayvonda, telefonda. Instagramdagi yaltiroq to'yni varaqlaydi, keyin boshini ko'tarib, hovlida qutilarga solinayotgan, bir oy oldin xuddi shunday "ko'z-ko'z" uchun olingan narsalarga qaraydi. Indamaydi.
+**K12.** Shahzoda hovlida, telefonda. Instagramdagi yaltiroq to'yni varaqlaydi, keyin boshini ko'tarib, hovlida qutilarga solinayotgan, bir oy oldin xuddi shunday "ko'z-ko'z" uchun olingan narsalarga qaraydi. Indamaydi.
 
 ---
 
@@ -131,7 +131,7 @@ Gulnora opa jim qoladi.
 
 ## 2:05–2:32 · CLIFFHANGER
 
-**K18.** Qo'shni hovli. Muqaddas opa televizor oldida telefonni varaqlaydi. To'xtaydi. Ekranda Bekzodning e'loni: "Ko'rpa, 14 ta, yangi". Surat fonida Rustamlarning darvozasi taniladi.
+**K18.** Qo'shni hovli, ayvon. Muqaddas opa telefonni varaqlaydi. To'xtaydi. Ekranda Bekzodning e'loni: "Ko'rpa, 14 ta, yangi". Surat fonida Rustamlarning darvozasi taniladi.
 
 > **MUQADDAS OPA** (ko'zoynagini tushirib): Voy... Rustamlar sepni sotyapti! Kambag'allashib qolishibdimi?
 

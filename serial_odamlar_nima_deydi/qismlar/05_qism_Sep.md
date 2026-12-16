@@ -1,6 +1,6 @@
 # ODAMLAR NIMA DEYDI — 5-qism. "Sep"
 
-- **Format:** 9:16, taxminan 2:55 (oyat kartasi bilan) (3 daqiqadan oshmaydi)
+- **Format:** 9:16, 2:41 (video tayyor, Isro oyati kartasisiz) (3 daqiqadan oshmaydi)
 - **Hisoblagichlar:** QARZ: 80 000 000 → **72 000 000** so'm · SHAHZODANING TO'YIGACHA: **? kun**
 - **Reklama:** 💰 bitta joy, e'lon/savdo platformasi (8–10 soniya, voqea ichida). Homiy bo'lmasa, nomsiz "e'lon ilovasi" ko'rsatiladi. Kredit, bo'lib to'lash, foiz haqida reklama yo'q.
 - **Og'riq:** to'y uchun qarzga olingan ko'rpa, dasturxon, servizlar shkafda ochilmay chang bosib yotibdi. Ona esa Shahzodaga yana shuncha sep olmoqchi.
@@ -97,7 +97,7 @@ Gulnora opa jim qoladi.
 
 > **ABDULLOH DOMLA:** Qarzdor odamga avval qarzini to'lash vojib. Sotganingizni qarzga beryapsiz, to'g'ri. Sotilmaydiganini chiritib yuborgandan ko'ra muhtojga bergan yaxshi. Alloh behuda sochishdan qaytargan.
 
-**K14.** **NUR KARTOCHKASI** (oyat; davomiyligi ovozga qarab, taxminan 12 soniya). Musiqa yo'q, faqat kechki shamol.
+**K14.** *(Videoga qo'yilmadi: Muhammad Sodiq tarjimasi tasdiqlanmagan.)* **NUR KARTOCHKASI** (oyat; davomiyligi ovozga qarab, taxminan 12 soniya). Musiqa yo'q, faqat kechki shamol.
 
 **S:**
 > [Isro surasi, 26–27-oyatlar, Muhammad Sodiq Muhammad Yusuf tarjimasi — ovoz yozishdan oldin ilovadagi matndan aynan ko'chiriladi]

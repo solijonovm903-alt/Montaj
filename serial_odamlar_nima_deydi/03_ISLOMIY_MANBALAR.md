@@ -15,7 +15,7 @@
 | Q2 | Ribo (foiz) | Baqara, 275 | وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا | Alloh savdoni halol, riboni (sudxo'rlikni) harom qildi. | 2 (og'zaki + kichik yozuv) |
 | Q3 | Faqat asl pul | Baqara, 279 | فَلَكُمْ رُءُوسُ أَمْوَالِكُمْ لَا تَظْلِمُونَ وَلَا تُظْلَمُونَ | ...asl mollaringiz o'zingizniki: na zulm qilasiz, na zulm ko'rasiz. | 14 |
 | Q4 | Qarzdorga muhlat | Baqara, 280 | وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا خَيْرٌ لَّكُمْ | Agar (qarzdor) qiyinchilikda bo'lsa, unga yengillik bo'lguncha muhlat berish (lozim). Sadaqa qilib yuborishingiz esa siz uchun yaxshiroqdir. | 2, 17 |
-| Q5 | Toqatdan ortiq yuk yo'q | Baqara, 286 | لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا | Alloh hech bir jonni toqatidan tashqari narsaga taklif qilmaydi. | 7 |
+| Q5 | Toqatdan ortiq yuk yo'q | Baqara, 286 | لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا | Alloh hech bir jonni toqatidan tashqari narsaga taklif qilmas. (Muhammad Sodiq Muhammad Yusuf tarjimasi, tasdiqlandi) | 7 |
 | Q6 | Isrof qilmang | A'rof, 31 | وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ | Yenglar, ichinglar va isrof qilmanglar. Albatta, U isrof qiluvchilarni sevmaydi. | 12 |
 | Q7 | Behuda sochish | Isro, 26–27 | وَلَا تُبَذِّرْ تَبْذِيرًا ۝ إِنَّ الْمُبَذِّرِينَ كَانُوا إِخْوَانَ الشَّيَاطِينِ | Behuda sochib-sovurmagin. Albatta, behuda sochuvchilar shaytonlarning birodarlaridir. | 5 |
 | Q8 | O'rtacha sarf | Furqon, 67 | وَالَّذِينَ إِذَا أَنفَقُوا لَمْ يُسْرِفُوا وَلَمْ يَقْتُرُوا وَكَانَ بَيْنَ ذَٰلِكَ قَوَامًا | Ular infoq qilganlarida isrof ham, xasislik ham qilmaslar, balki buning o'rtasida mo''tadil bo'lurlar. | 19 |

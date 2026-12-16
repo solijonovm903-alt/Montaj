@@ -10,6 +10,7 @@
   3. Oyim va buvim: buyurtmaga somsa.
   - **Qoida:** qo'shimcha topilgan har so'm to'g'ri qarzga ketadi.
 - **Nur:**
+  - Q5: "Alloh hech bir jonni toqatidan tashqari narsaga taklif qilmas." (Baqara, 286, Muhammad Sodiq Muhammad Yusuf tarjimasi). Nur kartochkasi.
   - H8: "Hech kim o'z qo'l mehnatidan yeganidan yaxshiroq taom yemagan..." (Buxoriy). Nur kartochkasi.
   - H19: "Kim bir musulmonning aybini yopsa..." (Muslim). Gulnora opa og'zaki aytadi, kartochkasiz.
 - **6-qismdan davomi:** ertasi kuni. Gulnora opa bozorda Muqaddas opaning tillasini lombardga topshirayotganini ko'rgan edi.
@@ -81,11 +82,21 @@ Qo'shni ayol og'zini ochib qoladi. Gulnora opa jilmayib yo'lida davom etadi.
 > "Hech kim hech qachon o'z qo'l mehnatidan yeganidan yaxshiroq taom yemagan. Albatta, Allohning payg'ambari Dovud alayhissalom o'z qo'l mehnatidan yer edilar."
 > — Miqdom ibn Ma'dikarib (r.a.) rivoyati · Imom Buxoriy
 
+> **SAODAT BUVI:** Qur'onda esa shunday deyilgan:
+
+**K7a.** **NUR KARTOCHKASI** (oyat). Musiqa yo'q.
+
+**S:**
+> "Alloh hech bir jonni toqatidan tashqari narsaga taklif qilmas."
+> — Baqara surasi, 286-oyat · Muhammad Sodiq Muhammad Yusuf tarjimasi
+
+> **SAODAT BUVI:** Ya'ni Alloh hech kimga ko'tarolmaydigan yuk bermaydi.
+
 **K8.** Ayvonga Madina va Gulnora opa chiqishadi.
 
 > **MADINA:** Yuk og'ir bo'lsa, uni bo'lib ko'taramiz. Men bolalarga ingliz tilidan dars beraman.
 
-> **GULNORA OPA:** Biz ham buvim bilan somsa yopamiz. Buyurtmaga!
+> **GULNORA OPA:** Biz ham oyim bilan somsa yopamiz. Buyurtmaga!
 
 > **BEKZOD:** Unda hammasini bitta daftarga yozamiz. Qo'shimcha topilgan har so'm to'g'ri qarzga ketadi.
 
@@ -152,7 +163,7 @@ Qo'shni ayol og'zini ochib qoladi. Gulnora opa jilmayib yo'lida davom etadi.
 - **Rejadan o'zgarishlar (xatolar tuzatildi):**
   - Rejada Gulnora opa "Men hech narsa ko'rmadim" derdi. Lekin u ko'rgan edi, bu yolg'on bo'lib qolardi. Islom aybni yopishga buyuradi, yolg'onga emas. Shuning uchun u rost gapiradi: "Men mish-mish tarqatmayman" va aybni yopish haqidagi hadisni aytadi.
   - Rejada "birinchi buyurtma manzili Muqaddas opaning uyi" deyilgan edi, lekin Bekzod uch hafta ishlagan bo'ladi. Shuning uchun "bugungi oxirgi buyurtma" qilindi.
-  - Q5 (Baqara, 286) oyati qo'yilmadi: Muhammad Sodiq Muhammad Yusuf tarjimasi tasdiqlanmagan. Skrinshot yuborilsa, buvining gapiga qo'shish mumkin.
+  - Q5 (Baqara, 286) oyati Muhammad Sodiq Muhammad Yusuf tarjimasidan aynan olindi (foydalanuvchi skrinshoti). Oyatning faqat birinchi jumlasi ishlatildi. Keyingi "Foydasi ham kasbidan..." jumlasi qo'yilmadi: u yerda "kasb" amal ma'nosida, uni "kasb-kor" deb noto'g'ri tushunish mumkin. "Taklif qilmas" so'zi tushunarli bo'lishi uchun buvi alohida izohlaydi: "Ya'ni...". Bu izoh tarjimaning o'zi emas.
   - 3 million qayerdan kelgani aniq ko'rsatildi: kuryerlik 1,5 mln, darslar 0,8 mln, somsa 0,7 mln.
   - Sardor faqat "xotinim ketyapti" deydi. Muqaddas opaning qarzi to'liq 17-qismda ochiladi, bu yerda oshkor qilinmaydi.
   - Bekzodning oyligi (4,5 mln) seriya bibliyasi bilan mos.
@@ -164,4 +175,4 @@ Qo'shni ayol og'zini ochib qoladi. Gulnora opa jilmayib yo'lida davom etadi.
 - **Rustam aka:** u yovuz emas. Gapirmay somsa yeyishi uning yumshay boshlaganini ko'rsatadi. 8–9-qismlardagi ota-bola mojarosiga yo'l qoldiriladi.
 - **Muqova:** Bekzod kuryer sumkasi bilan qorda, telefonida "Muqaddas opaning uyi". Katta matn: "HISOBCHI... KURYER?!"
 - **Sarlavha:** "Hisobchi bo'la turib kuryer bo'ldim. Oxirgi buyurtma qo'shnimizning uyiga ekan 😳 | Odamlar nima deydi, 7-qism"
-- **Diniy matn:** imom tekshiradi: H8 (Buxoriy), H19 (aybni yopish, Muslim).
+- **Diniy matn:** imom tekshiradi: Q5 (Baqara, 286), H8 (Buxoriy), H19 (aybni yopish, Muslim).

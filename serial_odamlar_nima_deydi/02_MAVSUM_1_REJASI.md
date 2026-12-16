@@ -61,7 +61,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - **Hook:** Bekzod kechasi kuryer sumkasini kiyib, ko'chaga chiqadi. Birinchi buyurtma manzili: Muqaddas opaning uyi.
 - 💔 "Hisobchi bo'la turib kuryerlik qilsam, odamlar nima deydi?" Qo'shimcha ishdan uyalish.
 - ✅ Halol qo'shimcha daromad yo'llari, oilaviy byudjetning "kirim-chiqim" daftari.
-- ✨ H8 (qo'l mehnati, kartochka) va H19 (aybni yopish, og'zaki). Q5 tarjimasi tasdiqlangach qo'shilishi mumkin.
+- ✨ H8 (qo'l mehnati, kartochka) va H19 (aybni yopish, og'zaki). Q5 (Muhammad Sodiq tarjimasi, kartochka).
 - **Cliffhanger:** Eshikni Muqaddas opa emas, uning o'g'li ochadi. Uning ko'zlari qizargan va yonida yig'ma sumkalar turibdi: xotini uyidan ketib qolgan.
 
 ### 8-qism. "Arzon usta" · QARZ: 69 mln · 💰 qurilish va ta'mir mollari (Stroy Grand: kraska, gipsokarton, reykalar)

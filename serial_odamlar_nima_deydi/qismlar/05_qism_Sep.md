@@ -4,10 +4,11 @@
 - **Hisoblagichlar:** QARZ: 80 000 000 → **72 000 000** so'm · SHAHZODANING TO'YIGACHA: **? kun**
 - **Reklama:** 💰 bitta joy, e'lon/savdo platformasi (8–10 soniya, voqea ichida). Homiy bo'lmasa, nomsiz "e'lon ilovasi" ko'rsatiladi. Kredit, bo'lib to'lash, foiz haqida reklama yo'q.
 - **Og'riq:** to'y uchun qarzga olingan ko'rpa, dasturxon, servizlar shkafda ochilmay chang bosib yotibdi. Ona esa Shahzodaga yana shuncha sep olmoqchi.
-- **Yechim:** "uch quti" usuli. Har bir narsaga bitta savol: "Oxirgi bir yilda ishlatdikmi?" Ishlatilgani qoladi, yaxshisi sotilib qarzga beriladi, sotilmaydigani eskirmasdan muhtojga beriladi.
+- **Yechim:** "uch quti" usuli. Har bir narsaga bitta savol: "Kelasi bir yilda rostdan ishlatamizmi?" Ishlatiladigani qoladi, yaxshisi sotilib qarzga beriladi, sotilmaydigani eskirmasdan muhtojga beriladi.
 - **Nur:**
   - Q7: Isro surasi, 26–27-oyatlar. Behuda sochib-sovurmaslik, haqdorga haqini berish.
   - H5: ko'z-ko'z qilish (Buxoriy, Muslim).
+- **Vaqt:** to'ydan taxminan bir oy o'tgan.
 - **4-qismdan davomi:** ertasi kuni. Shahzoda "Instagramdagidek to'y bo'lmasa, turmushga chiqmayman" degan. Gulnora opa sep ro'yxatini qayta ochgan.
 
 Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V.O.)** — kadr ortidan ovoz
@@ -16,14 +17,14 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 
 ## 0:00–0:10 · HOOK
 
-**K1.** Yotoqxona. Madina katta shkafning eshigini ochadi. Ichidan qadoqlari ochilmagan ko'rpalar birin-ketin ag'darilib tushadi va Madinani ko'mib yuboradi. Faqat ro'moli ko'rinib qoladi.
+**K1.** Omborxona (uyning orqa xonasi). Madina katta shkafning eshigini ochadi. Ichidan qadoqlari ochilmagan ko'rpalar birin-ketin ag'darilib tushadi va Madinani ko'mib yuboradi. Faqat ro'moli ko'rinib qoladi.
 **O:** "Gup... gup... gup..."
 
-> **MADINA** (ko'rpalar ostidan): Oyi... bular nechta o'zi?
+> **MADINA** (ko'rpalar ostidan): Oyijon... bular nechta o'zi?
 
 **K2.** Ostonada Gulnora opa, qo'lida sovg'a daftari.
 
-> **GULNORA OPA** (daftarga qarab, faxr bilan): O'n to'rtta! Daftarga yozib qo'yganman.
+> **GULNORA OPA** (daftarga qarab, faxr bilan): O'n to'rtta! Sizlarning to'yingizga olganman. Daftarga yozib qo'yganman.
 
 **S:** QARZ: 80 000 000 · SHAHZODANING TO'YIGACHA: ? kun · "5-qism · Sep"
 
@@ -35,23 +36,25 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 
 > **GULNORA OPA:** Shahzodaning sepi Madinanikidan kam bo'lmasin. Yana o'n ikkita ko'rpa, uchta dasturxon to'plami, ikkita servis...
 
-> **BEKZOD:** Oyi, akamning to'yidagi ko'rpalar hali qadog'idan ham chiqmagan-ku.
+> **BEKZOD:** Oyi, bizning to'yimizdagi ko'rpalar hali qadog'idan ham chiqmagan-ku.
 
 > **GULNORA OPA:** Ular mehmon uchun! Odamlar kelib qolsa, ko'rpa yetmasa, uyat bo'ladi.
 
 **K4.** Madina yonida, boshidagi ro'molini tuzatib.
 
-> **MADINA:** Oyi, bir yilda bizda nechta mehmon yotib qoldi?
+> **MADINA:** Oyijon, to'yda bizda nechta mehmon yotib qolgandi?
 
 **K5.** Gulnora opa daftarni varaqlaydi. Uzoq varaqlaydi.
 
 > **GULNORA OPA** (sekin): ...Bitta. Sening xolang.
 
-> **SAODAT BUVI** (burchakdan, choy ho'plab): U ham o'z ko'rpasini olib kelgan edi.
+> **SAODAT BUVI** (burchakdan, choy ho'plab): U ham o'z ko'rpasini olib kelgan edi. Gulnora, sening sepingdagi ko'rpalar ham o'sha shkafda. Yigirma yetti yildan beri ochilmagan.
+
+Gulnora opa jim qoladi.
 
 **K6.** Bekzod daftarning orqa sahifasini ochadi. Pastda qizil ruchka bilan: "Ko'rpa, servis, dasturxon — do'kondan nasiyaga. 11 000 000."
 
-> **BEKZOD:** Mana. Bu ham o'sha 80 millionning ichida. Biz qarzga olib, shkafga qamab qo'ygan ekanmiz.
+> **BEKZOD:** Mana. Bu ham o'sha 80 millionning ichida. Qarzga olib, shkafga qamab qo'ygan ekanmiz.
 
 **K7.** Rustam aka eshik oldida to'xtaydi. Tasbehni o'girib, shkafga qaraydi, keyin Gulnora opaga.
 
@@ -64,13 +67,13 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 **K8.** Hovli. Madina uchta karton qutini qatorlab qo'yadi va har biriga marker bilan yozadi:
 **S:** ISHLATAMIZ · SOTAMIZ · BERAMIZ
 
-> **MADINA:** Har bir narsaga bitta savol beramiz: "Oxirgi bir yilda ishlatdikmi?" Ishlatgan bo'lsak, qoladi. Ishlatmagan bo'lsak, yaxshisini sotamiz, pulini qarzga beramiz.
+> **MADINA:** Oyijon, ruxsat bersangiz, har bir narsaga bitta savol beramiz: "Kelasi bir yilda rostdan ishlatamizmi?" Ishlatsak, qoladi. Ishlatmasak, yaxshisini sotamiz, pulini qarzga beramiz.
 
 > **BEKZOD:** Sotilmaydiganini-chi?
 
 > **MADINA:** Eskirib ketmasdan, muhtojga beramiz. Shkafda chang bosgandan ko'ra, birovning uyini isitsin.
 
-**K9.** Tez montaj (har biri 1 soniya, "taq" ovozi bilan): ko'rpa → SOTAMIZ. Servis → SOTAMIZ. Ikkinchi servis → SOTAMIZ. Gulnora opa sevimli piyolasini quchoqlab olib qoladi → ISHLATAMIZ. Saodat buvi o'zining eski, yamoqli ko'rpasini olib keladi.
+**K9.** Gulnora opa bir lahza o'ylab, daftarini yopadi va bosh irg'aydi. Tez montaj (har biri 1 soniya, "taq" ovozi bilan): nasiyaga olingan ko'rpa → SOTAMIZ. Servis → SOTAMIZ. Ikkinchi servis → SOTAMIZ. Gulnora opa o'z sepidagi bitta gulli ko'rpani quchoqlab olib qoladi → ISHLATAMIZ ("Buni bugun kechasi o'zim yopinaman!" degandek yuz ifodasi, ovozsiz). Saodat buvi o'zining eski, yamoqli ko'rpasini olib keladi.
 
 > **SAODAT BUVI:** Bunisi ISHLATAMIZ. Ellik yildan beri ishlatyapman.
 
@@ -80,7 +83,7 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 
 **K11.** Darvoza. Xaridorlar kelib-ketadi (ovozsiz, tez montaj): yosh kelin ikkita ko'rpa oladi, kafe egasi servislarni oladi. Bekzod pulni sanaydi.
 
-**K12.** Shahzoda ayvonda, telefonda. Instagramdagi yaltiroq to'yni varaqlaydi, keyin boshini ko'tarib, hovlida qutilarga solinayotgan, bir yil oldin xuddi shunday "ko'z-ko'z" uchun olingan narsalarga qaraydi. Indamaydi.
+**K12.** Shahzoda ayvonda, telefonda. Instagramdagi yaltiroq to'yni varaqlaydi, keyin boshini ko'tarib, hovlida qutilarga solinayotgan, bir oy oldin xuddi shunday "ko'z-ko'z" uchun olingan narsalarga qaraydi. Indamaydi.
 
 ---
 
@@ -94,7 +97,7 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 
 > **ABDULLOH DOMLA:** Qarzdor odamga avval qarzini to'lash vojib. Sotganingizni qarzga beryapsiz, to'g'ri. Sotilmaydiganini chiritib yuborgandan ko'ra muhtojga bergan yaxshi. Alloh behuda sochishdan qaytargan.
 
-**K14.** **NUR KARTOCHKASI** (oyat, 4 soniya). Musiqa yo'q, faqat kechki shamol.
+**K14.** **NUR KARTOCHKASI** (oyat; davomiyligi ovozga qarab, taxminan 12 soniya). Musiqa yo'q, faqat kechki shamol.
 
 **S:**
 > [Isro surasi, 26–27-oyatlar, Muhammad Sodiq Muhammad Yusuf tarjimasi — ovoz yozishdan oldin ilovadagi matndan aynan ko'chiriladi]
@@ -114,13 +117,13 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 > "Kim (amalini odamlarga) eshittirish uchun qilsa, Alloh uni (qiyomatda) eshittiradi. Kim ko'z-ko'z qilish uchun qilsa, Alloh uni ko'z-ko'z qiladi."
 > — Imom Buxoriy va Imom Muslim rivoyati
 
-**K17.** Uy, kechasi. Oshxona. Bekzod sotilgan narsalarning pulini stolga qo'yadi. Yuqoridagi hisoblagich:
+**K17.** Uy, kechasi. Oshxona. Bekzod sotilgan narsalarning pulini stolga qo'yadi. Yonida do'kondan olingan kvitansiya: "Nasiya qarzi qisman to'landi: 8 000 000". Yuqoridagi hisoblagich:
 **O:** "Taq-taq-taq..."
 **S:** QARZ: 80 000 000 → **72 000 000**
 
 > **GULNORA OPA** (pulga, keyin bo'shagan shkafga qaraydi): Sakkiz million... shkafda yotgan ekan.
 
-> **RUSTAM AKA:** Daftaringga yozib qo'y.
+> **RUSTAM AKA:** Nasiyaning qolgan uch millionini ham shu oyda yopamiz. Daftaringga yozib qo'y.
 
 > **GULNORA OPA** (birinchi marta kulib): Yozib qo'ydim!
 
@@ -134,7 +137,7 @@ Belgilar: **K** — kadr, **O** — ovoz/effekt, **S** — ekrandagi yozuv, **(V
 
 U ovozli xabar yozish tugmasini bosib turadi.
 
-> **MUQADDAS OPA** (telefonga, pichirlab): Men hech narsa demadim-ku, odamlar shunaqa deyapti...
+> **MUQADDAS OPA** (telefonga, pichirlab): Qizlar, eshitdinglarmi? Men hech narsa demadim-ku, odamlar shunaqa deyapti...
 
 **K19.** Rustamlarning oshxonasi. Gulnora opaning telefoni stolda titray boshlaydi.
 **O:** "Dzin." Ekranda: 1 ta ovozli xabar. "Dzin-dzin." 5 ta. "Dzin-dzin-dzin..." **17 ta**.
@@ -156,8 +159,9 @@ Gulnora opa telefonga qo'l uzatadi va to'xtab qoladi. Rangi o'chadi.
 
 ## Ishlab chiqarish eslatmalari
 
-- **Joylar:** yotoqxona (shkaf), mehmonxona, hovli, masjid darvozasi oldi, oshxona, Muqaddas opaning uyi.
+- **Joylar:** omborxona (shkaf), mehmonxona, hovli, masjid darvozasi oldi, oshxona, Muqaddas opaning uyi.
 - **Ovozlar:** Muqaddas opa birinchi marta gapiradi, unga yangi ovoz tanlanadi va seriya bibliyasiga yoziladi. Qolganlar eski ovozlar.
+- **Kimning narsasi:** sotilgani faqat Gulnora opa Bekzod va Madinaning to'yi uchun nasiyaga olgan narsalar (oila qarzi). Madinaning sepi, ya'ni kelinning shaxsiy mulki, sotilmaydi. Gulnora opaning o'z sepini qoldirish yoki qoldirmaslik o'ziga havola. Madina qaynonasidan ruxsat so'rab gapiradi.
 - **Qarz va sadaqa:** domlaning javobi qasddan qo'yilgan. Oila qarzdor, shuning uchun sotilgani qarzga ketadi, muhtojga faqat sotilmaydigani beriladi. Bu "qarz to'lash birinchi" degan 1–2-qismdagi gap bilan zid kelmaydi.
 - **Shahzoda** bu qismda indamaydi. U qutilarga qaraydi, lekin fikrini o'zgartirmaydi: uning tanlovi 18-qismda.
 - **Masjid:** faqat darvoza oldi ko'rsatiladi, namoz tasvirlanmaydi.

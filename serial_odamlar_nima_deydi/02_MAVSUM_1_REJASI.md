@@ -57,11 +57,11 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 ## 2-blok. "Qish" (7–11)
 
 ### 7-qism. "Uyat ish yo'q" · QARZ: 72 → 69 mln · 💰 ta'lim kurslari yoki ish/xizmat platformasi (ochiq)
-- **Ochilish (6-qism javobi):** qo'shni ayol "Bozorda Muqaddasni ko'rdingizmi?" deb so'raydi. Gulnora opa: "Men hech narsa ko'rmadim."
+- **Ochilish (6-qism javobi):** qo'shni ayol "Bozorda Muqaddasni ko'rdingizmi?" deb so'raydi. Gulnora opa: "Men mish-mish tarqatmayman" va aybni yopish haqidagi hadisni (H19) aytadi (yolg'on gapirmaydi).
 - **Hook:** Bekzod kechasi kuryer sumkasini kiyib, ko'chaga chiqadi. Birinchi buyurtma manzili: Muqaddas opaning uyi.
 - 💔 "Hisobchi bo'la turib kuryerlik qilsam, odamlar nima deydi?" Qo'shimcha ishdan uyalish.
 - ✅ Halol qo'shimcha daromad yo'llari, oilaviy byudjetning "kirim-chiqim" daftari.
-- ✨ H8 (qo'l mehnati) va Q5 (toqatdan ortiq yuk yo'q).
+- ✨ H8 (qo'l mehnati, kartochka) va H19 (aybni yopish, og'zaki). Q5 tarjimasi tasdiqlangach qo'shilishi mumkin.
 - **Cliffhanger:** Eshikni Muqaddas opa emas, uning o'g'li ochadi. Uning ko'zlari qizargan va yonida yig'ma sumkalar turibdi: xotini uyidan ketib qolgan.
 
 ### 8-qism. "Arzon usta" · QARZ: 69 mln · 💰 qurilish va ta'mir mollari (Stroy Grand: kraska, gipsokarton, reykalar)

@@ -41,7 +41,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 ### 5-qism. "Sep" · QARZ: 80 → 72 mln · 💰 e'lon/savdo platformasi yoki uy-ro'zg'or buyumlari
 - **Hook:** Madina shkafni ochadi va ichidan qadoqlari ham ochilmagan 14 ta ko'rpa ag'darilib tushadi.
 - 💔 Sep va to'y sovg'alari ishlatilmay chang bosib yotibdi, lekin "kelinning sepi kam bo'lmasin" deb qarzga olingan.
-- ✅ Ishlatilmagan narsalar ro'yxati tuziladi: bir qismi sotiladi, bir qismi muhtoj oilalarga beriladi. 8 million qaytadi.
+- ✅ "Uch quti" usuli: ISHLATAMIZ / SOTAMIZ / BERAMIZ. Sotilgani qarzga ketadi (qarzdorga avval qarz), sotilmaydigani muhtojga beriladi. 8 million qaytadi.
 - ✨ Q7 (behuda sochish) va H5 (ko'z-ko'z qilish).
 - **Cliffhanger:** Muqaddas opa e'londagi ko'rpalarni ko'rib qoladi: "Voy, Rustamlar sepni sotyapti! Kambag'allashib qolishibdimi?" Butun mahalla ovozli xabarlari birin-ketin keladi.
 

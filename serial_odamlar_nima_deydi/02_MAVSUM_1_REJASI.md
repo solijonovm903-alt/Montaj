@@ -68,7 +68,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - **Hook:** Mehmonxona shiftidan, to'y uchun qarzga qilingan yangi ta'mirdan, suvoq butun bo'lak bo'lib dasturxon ustiga tushadi.
 - 💔 To'y oldidan "tezroq va arzonroq" qilingan ta'mir 2 oyda buzildi. Usta telefonni ko'tarmayapti.
 - ✅ Qayta ta'mirga pul ketmasligi uchun 3 qoida: to'g'ri material, oldindan yozma smeta, ustaning eski ishini ko'rish. Shiftni to'g'ri qilish: gipsokarton, reykalar, kraska.
-- ✨ Hadis o'rniga Saodat buvining hayotiy gapi va qisqa duo. Bu qism yengilroq qilingan, chunki kulgili qism.
+- ✨ H20 ("Kim bizni aldasa, u bizdan emas", Muslim) va Saodat buvining hayotiy gapi: "Arzon go'shtning sho'rvasi tatimas." Bu qism yengilroq qilingan, chunki kulgili qism.
 - **Cliffhanger:** Ta'mir paytida ota yashirgan yangi tilxat yerga tushadi: "Ziyod aka: 20 000 000. Shahzodaning to'yi uchun." Qarz hisoblagichi qizil "dum" bilan 89 ga sakraydi.
 
 ### 9-qism. "Ota va o'g'il" · QARZ: 89 mln · ⛔

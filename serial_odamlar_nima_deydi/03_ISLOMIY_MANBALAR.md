@@ -51,6 +51,7 @@
 | H15 | Hadya | Buxoriy ("Al-Adab al-mufrad") | Bir-biringizga hadya qilinglar, o'zaro mehr-muhabbatli bo'lasizlar. | 13 |
 | H17 | Qizning roziligi | Buxoriy, Muslim | Beva ayol o'zi bilan maslahatlashilmaguncha nikohlab berilmaydi, bokira qiz izni so'ralmaguncha nikohlab berilmaydi. Sahobalar: "Ey Allohning Rasuli, uning izni qanday?" dedilar. U zot: "Jim turishi," dedilar. | 3 |
 | H19 | Aybni yopish | Muslim (Abu Hurayra r.a.dan, H14 bilan bitta uzun hadis). Arabchasi: «ومن ستر مسلما ستره الله في الدنيا والآخرة» | Kim bir musulmonning (aybini) yopsa, Alloh dunyo va oxiratda uning (aybini) yopadi. | 7 (og'zaki) |
+| H20 | Aldash | Muslim (Abu Hurayra r.a.dan). Arabchasi: «من غشنا فليس منا» | Kim bizni aldasa, u bizdan emas. | 8 |
 | H18 | G'iybatning ta'rifi | Muslim (Abu Hurayra r.a.dan). Arabchasi: «ذكرك أخاك بما يكره» | G'iybat — birodaringni u yoqtirmaydigan narsa bilan eslashingdir. | 6 |
 
 ## Ekranda ko'rsatish shabloni

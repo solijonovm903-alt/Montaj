@@ -11,7 +11,7 @@ const NEW = 0x9a2a22, OLD = 0x6e3418;
 function rustMat() {
   return new THREE.MeshStandardMaterial({ color: OLD, roughness: 1, metalness: .1 });
 }
-function home() {
+export function home() {
   const g = new THREE.Group();
   const walls = box(WX, WH, DZ, 0xf1e6d2, { roughness: .9 }); walls.position.y = WH / 2; g.add(walls);
   const tri = new THREE.Shape(); tri.moveTo(-DZ / 2, 0); tri.lineTo(DZ / 2, 0); tri.lineTo(0, RH); tri.closePath();
@@ -47,7 +47,7 @@ function home() {
   return g;
 }
 // old: 1 = old roof on; strip 0..1 removing; lay 0..1; scr 0..1; rid 0..1
-function setRoof(g, { strip = 0, lay = 0, scr = 0, rid = 0 }) {
+export function setRoof(g, { strip = 0, lay = 0, scr = 0, rid = 0 }) {
   const u = g.userData;
   u.olds.forEach(({ m, s, r, cI, base }, i) => {
     const q = easeIO(clamp(strip * 1.6 - i / u.olds.length * .6));

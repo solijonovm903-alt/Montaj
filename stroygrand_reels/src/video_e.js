@@ -5,7 +5,7 @@ const V = (x, y, z) => new THREE.Vector3(x, y, z);
 const BLUE = 0x2f5d8a;
 
 // falling rain / drops
-function rain(n, area, top, speed = 3.2) {
+export function rain(n, area, top, speed = 3.2) {
   const im = new THREE.InstancedMesh(new THREE.CylinderGeometry(.006, .006, .14, 5),
     new THREE.MeshStandardMaterial({ color: 0x9fd3ff, roughness: .1, transparent: true, opacity: .7 }), n);
   let s = 11; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
@@ -22,7 +22,7 @@ function rain(n, area, top, speed = 3.2) {
   };
   return im;
 }
-function drop() {
+export function drop() {
   const m = new THREE.Mesh(new THREE.SphereGeometry(.035, 16, 12), new THREE.MeshStandardMaterial({ color: 0x6ec3ff, roughness: .05, metalness: .1, transparent: true, opacity: .9 }));
   m.scale.y = 1.3; return m;
 }

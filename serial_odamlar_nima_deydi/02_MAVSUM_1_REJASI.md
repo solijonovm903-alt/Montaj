@@ -75,7 +75,8 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - **Hook:** Bekzod tilxatni stolga uradi: "Dada, nega?!" Ota qo'lini ko'taradi va kadr qotib qoladi.
 - 💔 Ota-bola janjali. O'g'il haq, lekin ovozini ko'tarishga haqqi yo'q.
 - ✅ Bekzod chiqib ketadi va tunni masjidda o'tkazadi. Domla unga "qanday qilib hurmat bilan 'yo'q' deyish" haqida 3 qadamni aytadi.
-- ✨ Q13 (ota-onaga "uf" dema) va H13 (g'azabni tiyish).
+- ✨ H13 (g'azabni tiyish) nur kartochkasida. Q13 (ota-onaga "uf" dema) domlaning gapida og'zaki.
+- Ota qo'lini ko'taradi, lekin qo'li o'g'liga emas, stolga tushadi (zo'ravonlik ko'rsatilmaydi).
 - **Cliffhanger:** Bekzod ertalab uyga qaytib, uzr so'rash uchun ota xonasiga kiradi. Ota u yerda yo'q. Stolda xat qolgan: "Bozordaman. Kechqurun gaplashamiz." Xat yonida qo'lda yozilgan yangi qarz jadvali turibdi. Otaning yozuvida, xuddi Bekzodnikiga o'xshatib chizilgan.
 
 ### 10-qism. "Buvining to'yi" · QARZ: 89 mln · 💰 oziq-ovqat yoki ochiq

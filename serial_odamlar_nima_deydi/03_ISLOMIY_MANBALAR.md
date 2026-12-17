@@ -23,7 +23,7 @@
 | Q10 | Chiqish yo'li | Talaq, 2–3 | وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ | Kim Allohdan qo'rqsa, U unga (har bir tanglikdan) chiqish yo'lini qilib beradi va uni o'ylamagan tomonidan rizqlantiradi. | 20 |
 | Q11 | Qiyinchilik bilan yengillik | Sharh, 5–6 | فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا | Albatta, qiyinchilik bilan birga yengillik bor. Albatta, qiyinchilik bilan birga yengillik bor. | 18 |
 | Q12 | O'zgarish o'zingizdan | Ra'd, 11 | إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ | Albatta, Alloh biror qavmning holini ular o'zlaridagi narsani o'zgartirmagunlaricha o'zgartirmaydi. | 21 |
-| Q13 | Ota-onaga hurmat | Isro, 23 | فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا | Ularga "uf" dema, ularni jerkima va ularga yaxshi so'z ayt. | 9 |
+| Q13 | Ota-onaga hurmat | Isro, 23 | فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا | Ularga "uf" dema, ularni jerkima va ularga yaxshi so'z ayt. | 9 (faqat og'zaki eslatma; Muhammad Sodiq tarjimasi skrinshoti kelsa, kartochka) |
 | Q15 | Ribo barakasizdir | Baqara, 276 | يَمْحَقُ اللَّهُ الرِّبَا وَيُرْبِي الصَّدَقَاتِ | Alloh riboni (barakasini) yo'q qiladi, sadaqalarni esa ziyoda qiladi. | 1 |
 | Q16 | Rizq beruvchi Alloh (Ar-Razzoq) | Zoriyot, 58 | إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ | Albatta, Allohning O'zi rizq beruvchi, quvvat sohibi, mustahkamdir. | 2 (og'zaki) |
 | Q14 | G'iybat | Hujurot, 12 | وَلَا يَغْتَب بَّعْضُكُم بَعْضًا | Ba'zingiz ba'zingizni g'iybat qilmasin. | 6 |
@@ -45,7 +45,7 @@
 | H10 | Qarzning og'irligi | Muslim | Shahidning qarzdan boshqa hamma gunohi kechiriladi. | 15 |
 | H11 | Boyning cho'zishi | Buxoriy, Muslim | (Qarzni to'lashga) qodir kishining uni cho'zishi zulmdir. | 18 |
 | H12 | Sadaqa | Muslim | Sadaqa moldan hech narsani kamaytirmaydi. | 12 |
-| H13 | G'azabni tiyish | Buxoriy, Muslim | Kuchli odam kurashda yenguvchi emas, kuchli odam g'azablanganda o'zini tuta oladigan kishidir. | 9 |
+| H13 | G'azabni tiyish | Buxoriy, Muslim (Abu Hurayra r.a.dan). Arabchasi: «ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب» | Kuchli odam kurashda yiqituvchi emas. Kuchli odam g'azab paytida o'zini tuta oladigan kishidir. | 9 |
 | H14 | Birovning tashvishini yengillatish | Muslim | Kim mo'minning dunyo tashvishlaridan birini ketkazsa, Alloh undan qiyomat kunining tashvishlaridan birini ketkazadi. Kim qiyinchilikdagi kishiga yengillik qilsa, Alloh unga dunyo va oxiratda yengillik qiladi. | 17 |
 | H16 | Tunning oxirgi uchdan biri | Buxoriy, Muslim | Rabbimiz tabaroka va ta'olo har kecha, tunning oxirgi uchdan biri qolganda, dunyo osmoniga tushadi va aytadi: Kim Menga duo qilsa, ijobat qilay. Kim Mendan so'rasa, unga beray. Kim Mendan mag'firat so'rasa, uni mag'firat qilay. | 2 |
 | H15 | Hadya | Buxoriy ("Al-Adab al-mufrad") | Bir-biringizga hadya qilinglar, o'zaro mehr-muhabbatli bo'lasizlar. | 13 |

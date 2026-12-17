@@ -24,6 +24,9 @@ Yangi ma'lumot faqat egasi tasdiqlagandan keyin qo'shiladi.
 - Ustalar xizmati butun O'zbekiston bo'ylab ishlaydi.
 - Shahrixon bo'ylab yetkazib berish bepul.
 
+## Kontent qoidalari
+- Tunukafon videolarida yetkazib berish haqida gapirilmaydi.
+
 ## Sotilmaydi / mavjud emas
 - G'isht sotilmaydi.
 - Andijon filiali yo'q.

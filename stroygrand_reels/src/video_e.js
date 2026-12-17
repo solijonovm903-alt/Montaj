@@ -37,7 +37,7 @@ function screw() {
 }
 
 export default {
-  duration: 40.2,
+  duration: 37.66,
   words: 'e',
   keywords: ['tom', 'yomg', 'oqdimi', 'tunuka', "o'rnatish", 'uchta', 'xato', 'samorez', 'qiyshiq', 'qattiq', 'rezina', 'shayba', 'suv', 'ustma-ust', 'kam', 'bitta', "to'lqin", 'bolgarka', 'rux', 'kuydir', 'zang', 'stroy', 'grand', 'ustalar', 'butun', "o'zbekiston", 'shahrixon', 'bepul', 'izohda', 'list'],
   scenes: [
@@ -51,7 +51,6 @@ export default {
       const t1 = c.el('YANGI TOM<br><span style="color:#FFC531">OQYAPTIMI?</span>', 'title', 'top:220px;font-size:120px;line-height:1.02');
       const p1 = c.el('✕ TUNUKADA EMAS', 'lab pill dark', 'font-size:60px');
       const p2 = c.el("AYB — O'RNATISHDA", 'lab pill red', 'font-size:66px');
-      const p3 = c.el('3 TA XATO', 'title', 'top:1230px;font-size:110px;color:#FFC531');
       return { update(t) {
         const z = easeIO(seg(t, 0, 7.7));
         c.look([lerp(-1.4, 1.2, z), lerp(2.6, 2.2, z), lerp(7.6, 6.4, z)], [0, .8, 0]);
@@ -61,7 +60,6 @@ export default {
         c.show(t1, seg(t, .1, .4)); t1.style.opacity = clamp(seg(t, .1, .4) - seg(t, 3.7, 3.9));
         c.show(p1, seg(t, 3.9, 4.2)); p1.style.left='540px'; p1.style.top='300px';
         c.show(p2, seg(t, 5.0, 5.3)); p2.style.left='540px'; p2.style.top='430px';
-        c.show(p3, seg(t, 6.6, 6.9));
       } };
     } },
     // 2. MISTAKE 1: screw
@@ -161,19 +159,12 @@ export default {
       } };
     } },
     // 5. BRAND: masters install
-    { start: 28.84, end: 36.06, build(c) {
+    { start: 28.84, end: 33.56, build(c) {
       const h = house(0x2f5d8a); h.scale.setScalar(1.45); c.root.add(h);
       const r1 = h.userData['roof-1'], r2 = h.userData['roof1'];
-      const truck = new THREE.Group();
-      const cab = box(.32, .3, .36, 0xF28C28); cab.position.set(.45, .2, 0); truck.add(cab);
-      const bed = box(.6, .08, .4, 0x2d2f36); bed.position.set(0, .1, 0); truck.add(bed);
-      const load = box(.56, .12, .34, 0x3a6fa3, { metalness: .5, roughness: .3 }); load.position.set(0, .2, 0); truck.add(load);
-      for (const x of [-.2, .45]) for (const z of [-.2, .2]) { const w = cyl(.07, .07, .05, 0x111111, {}, 20); w.rotation.x = Math.PI / 2; w.position.set(x, .07, z); truck.add(w); }
-      truck.scale.setScalar(1.3); c.root.add(truck);
       const brand = c.el('<span class="b1">STROY GRAND</span><span class="b2">TUNUKAFON</span>', 'brandbar', 'top:200px');
       const p1 = c.el("🔧 USTALAR O'RNATIB BERADI", 'lab pill', 'font-size:56px');
       const p2 = c.el("BUTUN O'ZBEKISTON BO'YLAB", 'lab pill dark', 'font-size:52px');
-      const p3 = c.el("🚚 SHAHRIXON BO'YLAB YETKAZISH <b style='color:#FFC531'>BEPUL</b>", 'lab pill green', 'font-size:48px');
       return { update(t, dd, T) {
         const o = -.5 + t * .1;
         c.look([Math.sin(o) * 7.6, 3.0, Math.cos(o) * 7.6], [0, 1.0, 0]);
@@ -183,15 +174,13 @@ export default {
         r1.position.y = r1.userData.y0 + (1 - a) * 1.5; r2.position.y = r2.userData.y0 + (1 - b) * 1.5;
         r1.visible = T > 30.0; r2.visible = T > 30.4;
         const tr = easeOut(seg(T, 33.5, 34.6));
-        truck.visible = T > 33.4; truck.position.set(lerp(-4.5, -1.4, tr), 0, 1.3);
         brand.style.opacity = seg(T, 28.9, 29.2); brand.style.transform = `scale(${lerp(.8, 1, backOut(seg(T, 28.9, 29.3)))})`;
         c.show(p1, seg(T, 30.1, 30.4)); p1.style.left = '540px'; p1.style.top = '520px';
         c.show(p2, seg(T, 31.5, 31.8)); p2.style.left = '540px'; p2.style.top = '640px';
-        c.show(p3, seg(T, 33.6, 33.9)); p3.style.left = '540px'; p3.style.top = '1290px';
       } };
     } },
     // 6. CTA: comment with roof size
-    { start: 36.06, end: 40.2, build(c) {
+    { start: 33.56, end: 37.66, build(c) {
       const h = house(0x2f5d8a); h.scale.setScalar(1.2); c.root.add(h);
       const card = c.el(`<div style="font-size:68px;font-weight:700;line-height:1.1">TOM O'LCHAMINI<br><span style="color:#FFC531">IZOHDA</span> YOZING</div>
         <div style="margin:26px auto 0;display:inline-block;background:#fff;color:#111;border-radius:22px;padding:14px 30px;font-size:52px;font-weight:700;text-shadow:none">💬 16.20 × 15.80</div>
@@ -200,10 +189,10 @@ export default {
       return { update(t, dd, T) {
         h.rotation.y = -.6 + t * .18;
         c.look([0, 2.0, 5.2], [0, .6, 0]);
-        card.style.opacity = seg(T, 36.1, 36.4); card.style.transform = `translateY(${(1 - easeOut(seg(T, 36.1, 36.5))) * -60}px)`;
-        brand.style.opacity = seg(T, 39.4, 39.7);
+        card.style.opacity = seg(T, 33.58, 33.88); card.style.transform = `translateY(${(1 - easeOut(seg(T, 33.58, 33.98))) * -60}px)`;
+        brand.style.opacity = seg(T, 36.86, 37.16);
       } };
     } },
   ],
-  hideCaption: t => t > 39.6,
+  hideCaption: t => t > 37.06,
 };

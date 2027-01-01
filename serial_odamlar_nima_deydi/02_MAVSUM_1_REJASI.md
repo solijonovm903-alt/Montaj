@@ -84,6 +84,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - 💔 "Bu bizning udumimiz" degan bahona. Aslida udumlarning ko'pi yaqinda paydo bo'lgan dabdaba ekan.
 - ✅ Udumni isrofdan ajratish ro'yxati: nimasi qoladi (nikoh, valima, duo, qarindoshlar) va nimasi qo'shimcha.
 - ✨ H4 (bir qo'y bilan bo'lsa ham valima).
+- 9-qismdagi "Kechqurun gaplashamiz" suhbati shu qismda: ota-bola bir-biridan uzr so'raydi, Bekzod 3 qadamni qo'llaydi. Shahzoda: "Qarzga botgan to'yni xohlamayman."
 - **Cliffhanger:** Rustam akani mahalla yig'iniga chaqirishadi. Kun tartibida: "Rustamovlar oilasining qarzlari haqida (Muqaddas opa arizasi asosida)".
 
 ### 11-qism. "Mahalla yig'ini" (blok cho'qqisi) · QARZ: 89 → 79 mln · ⛔

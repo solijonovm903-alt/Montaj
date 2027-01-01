@@ -137,6 +137,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - ✅ Bekzod Jahongir bilan erkakcha gaplashadi. Ma'lum bo'ladiki, Jahongir ham katta to'yni xohlamaydi, faqat onasidan uyaladi. Ikkalasi birgalikda onasiga taklif tayyorlaydi.
 - ✨ Q9 (har kim imkoniga yarasha).
 - **Cliffhanger:** Kuyovning onasi rozi bo'ladi, faqat bitta shart bilan: "Agar Shahzoda o'zi rozi bo'lsa." Shahzoda esa hali ham "Instagramdagidek to'y" istaydi.
+  - Aniqlik: 59 → 55 — 15-qism jadvali bo'yicha birinchi oylik to'lov (Ziyodga 2 mln, do'konga 2 mln). Q9 og'zaki. Jahongir: yangi ovoz. Reklama: homiy yo'q, shuning uchun yo'q.
 
 ---
 

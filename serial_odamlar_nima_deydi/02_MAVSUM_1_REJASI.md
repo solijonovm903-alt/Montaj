@@ -92,6 +92,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - 💔 Oshkora sharmandalik: butun umr qochgan qo'rquvi ro'parasida turibdi.
 - ✅ Rustam aka hammasini tan oladi. Kutilmagan voqea yuz beradi: birin-ketin boshqa otalar ham turib, o'z to'y qarzlarini aytadi. Mahalla "to'y xarajatlarini cheklash" kelishuvini taklif qiladi.
 - ✨ **H2, asosiy hadis:** "Kim Allohning roziligini izlasa..." Rustam aka uni yig'in oxirida, domladan eshitib, ovoz chiqarib takrorlaydi.
+- 89 → 79: Ziyoddan olingan 20 mlnning 10 mlni to'yxonaga zaklad qilingan edi. Kelishuvdan keyin to'yxona egasi zakladni qaytaradi, pul Ziyodga qaytadi. Yig'inni oqsoqol Hasan tog'a olib boradi, birinchi turgan ota Botir usta.
 - **Cliffhanger:** Rustam aka: "Men adashibman." Hamma jim. Muqaddas opa yig'lab chiqib ketadi.
 
 ---

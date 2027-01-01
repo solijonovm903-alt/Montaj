@@ -34,7 +34,7 @@
 | # | Mavzu | Manba | Ma'no tarjimasi | Qism |
 |---|---|---|---|---|
 | H1 | Qarzdan panoh so'rash duosi | Buxoriy | "Allohumma inni a'uzu bika minal hammi val hazan, val 'ajzi val kasal, val buxli val jubn, va zola'id-dayni va g'olabatir-rijal." Ma'nosi: Allohim, g'am-tashvishdan, ojizlik va dangasalikdan, baxillik va qo'rqoqlikdan, qarzning og'irligidan va odamlarning g'olib kelishidan Sendan panoh so'rayman. | 1 |
-| H2 | Allohning roziligi va odamlarning roziligi | Termiziy | Kim odamlarning noroziligiga qaramay Allohning roziligini izlasa, Alloh uni odamlardan kifoya qiladi. Kim Allohning noroziligiga qaramay odamlarning roziligini izlasa, Alloh uni odamlarga topshirib qo'yadi. | 11 (asosiy fikr) |
+| H2 | Allohning roziligi va odamlarning roziligi | Termiziy, 2414 (Oysha r.a.dan). Arabchasi: «مَنِ الْتَمَسَ رِضَاءَ اللَّهِ بِسَخَطِ النَّاسِ كَفَاهُ اللَّهُ مُؤْنَةَ النَّاسِ، وَمَنِ الْتَمَسَ رِضَاءَ النَّاسِ بِسَخَطِ اللَّهِ وَكَلَهُ اللَّهُ إِلَى النَّاسِ» | Kim odamlarning noroziligiga qaramay Allohning roziligini izlasa, Alloh uni odamlardan kifoya qiladi. Kim Allohning noroziligiga qaramay odamlarning roziligini izlasa, Alloh uni odamlarga topshirib qo'yadi. | 11 (asosiy fikr) |
 | H3 | Nikohning eng yaxshisi | Abu Dovud | Nikohning eng yaxshisi eng osonidir. | 4 |
 | H4 | Valima, hatto bir qo'y bilan | Buxoriy, Muslim (Anas ibn Molik r.a.dan). Arabchasi: «أَوْلِمْ وَلَوْ بِشَاةٍ» | Payg'ambarimiz ﷺ Abdurrahmon ibn Avfga (r.a.): "Bir qo'y bilan bo'lsa ham valima qil," dedilar. | 10 |
 | H5 | Ko'z-ko'z qilish (riyo) | Buxoriy, Muslim | Kim (amalini odamlarga) eshittirish uchun qilsa, Alloh uni (qiyomatda) eshittiradi. Kim ko'z-ko'z qilish uchun qilsa, Alloh uni ko'z-ko'z qiladi. | 5 |

@@ -110,7 +110,8 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - **Hook:** Hayit ertalabi. Gulnora opaning sovg'a daftarida 47 ta ism va har biriga "qaytarish kerak" belgisi bor.
 - 💔 Sovg'a qaytarish majburiyati: kim qancha berdi, shuncha qaytarish kerak.
 - ✅ Sovg'aning qiymati emas, e'tibori muhim. Qo'lda tayyorlangan hadyalar va tashriflar.
-- ✨ H15 (hadya mehr keltiradi) va H7 (haqiqiy boylik qalb boyligi).
+- ✨ H15 (hadya mehr keltiradi) va H7 (haqiqiy boylik qalb boyligi). H7 og'zaki.
+- 79 → 75: sovg'aga ajratilgan 2,5 mln + iftordan 1,5 mln = 4 mln Ziyodga "asl qarzga" tilxat bilan beriladi (12-qismdagi va'da: "Hayitgacha"). Xat Ziyodning o'z ogohlantirishi, sud hujjati emas.
 - **Cliffhanger:** Ziyod aka huquqiy ogohlantirish xati yuboradi: "Qarz to'lanmasa, uyga da'vo qilinadi."
 
 ### 14-qism. "Faqat asl pul" · QARZ: 75 → 59 mln · ⛔

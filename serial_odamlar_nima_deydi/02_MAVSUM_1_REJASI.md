@@ -129,6 +129,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - ✅ Qarzdorlarning har biri bilan alohida, yuzma-yuz gaplashib, to'lov jadvali tuzish.
 - ✨ H9 (qaytarish niyatida olsa, Alloh ado qiladi) va H10 (qarzning og'irligi).
 - **Cliffhanger:** Ota qaytadi. Uyda esa kuyov tomonining onasi kutib o'tiribdi: "To'yxonani buyurtma qildik. 500 kishilik."
+  - Aniqlik: chiptani Shahzoda ko'rgan, buvini Bekzod olib kelgan. H9 kartochkada, H10 og'zaki. Jadvalda Ziyod: 10 mln, oyiga 2 mln, 5 oy; boshqa summalar ko'rsatilmaydi. Jami 59 o'zgarmaydi. Qudag'ay: yangi ovoz.
 
 ### 16-qism. "Kuyov tomoni" · QARZ: 59 → 55 mln · TO'YGACHA: 40 kun · 💰 ochiq
 - **Hook:** Kuyovning onasi kalkulyatorni Gulnora opaga uzatadi: "Sizning ulushingiz: 140 million."

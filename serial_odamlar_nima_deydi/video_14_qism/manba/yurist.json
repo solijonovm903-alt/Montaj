@@ -1,0 +1,16 @@
+{
+ "name": "Nilufar opa",
+ "size": 1.0,
+ "skin": "#e2ad84",
+ "hair": {
+  "style": "bun",
+  "color": "#2a1a10"
+ },
+ "top": {
+  "type": "dress",
+  "color": "#2a3a5a"
+ },
+ "extras": {
+  "scarf": "#c8ccd8"
+ }
+}

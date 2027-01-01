@@ -119,6 +119,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - 💔 Sudxo'r tahdidi va qo'rquv.
 - ✅ Amaliy huquqiy qadamlar: tilxatlarni yig'ish, to'langan summalarni hujjatlashtirish, yuristga murojaat qilish. Foizli norasmiy qarz bo'yicha huquqiy holat haqida ekranda umumiy eslatma beriladi va aniq vaziyat uchun yurist bilan maslahatlashish tavsiya qilinadi.
 - Natijada Ziyod aka faqat asl pulni qabul qilishga majbur bo'ladi. 16 million foiz qarzdan chiqib ketadi.
+  - Aniq hisob: ilgari "foiz" deb to'langan 16 mln (2-qism: 10 mln; keyin 3 oy × 2 mln) asl qarzdan ayiriladi. Ziyodning asl qarzi 20 + 20 − 10 − 4 = 26 → 10 qoladi. Jami 75 → 59. Madina to'ydan beri to'lovlarni daftarga yozib kelgan. Yurist: Nilufar opa. Q3 og'zaki (skrinshot yo'q).
 - ✨ Q3 (asl mollaringiz o'zingizniki: na zulm qilasiz, na zulm ko'rasiz).
 - **Cliffhanger:** Tunda Rustam aka sumkasini yig'ib, Moskvaga bilet olayotgani ko'rinadi.
 

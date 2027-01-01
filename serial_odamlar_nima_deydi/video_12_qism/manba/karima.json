@@ -1,0 +1,16 @@
+{
+ "name": "Karima xola",
+ "size": 1.0,
+ "skin": "#efc09c",
+ "hair": {
+  "style": "bun",
+  "color": "#cfcfcf"
+ },
+ "top": {
+  "type": "dress",
+  "color": "#8a5a3a"
+ },
+ "extras": {
+  "scarf": "#7a8aa8"
+ }
+}

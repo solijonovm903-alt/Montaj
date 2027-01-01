@@ -44,7 +44,7 @@
 | H9 | Qarzni qaytarish niyati | Buxoriy | Kim odamlarning molini qaytarish niyatida olsa, Alloh uning nomidan ado qiladi. Kim uni yo'q qilish niyatida olsa, Alloh uni yo'q qiladi. | 15 |
 | H10 | Qarzning og'irligi | Muslim | Shahidning qarzdan boshqa hamma gunohi kechiriladi. | 15 |
 | H11 | Boyning cho'zishi | Buxoriy, Muslim | (Qarzni to'lashga) qodir kishining uni cho'zishi zulmdir. | 18 |
-| H12 | Sadaqa | Muslim | Sadaqa moldan hech narsani kamaytirmaydi. | 12 |
+| H12 | Sadaqa | Muslim, 2588 (Abu Hurayra r.a.dan). Arabchasi: «ما نقصت صدقة من مال» | Sadaqa moldan hech narsani kamaytirmaydi. | 12 |
 | H13 | G'azabni tiyish | Buxoriy, Muslim (Abu Hurayra r.a.dan). Arabchasi: «ليس الشديد بالصرعة، إنما الشديد الذي يملك نفسه عند الغضب» | Kuchli odam kurashda yiqituvchi emas. Kuchli odam g'azab paytida o'zini tuta oladigan kishidir. | 9 |
 | H14 | Birovning tashvishini yengillatish | Muslim | Kim mo'minning dunyo tashvishlaridan birini ketkazsa, Alloh undan qiyomat kunining tashvishlaridan birini ketkazadi. Kim qiyinchilikdagi kishiga yengillik qilsa, Alloh unga dunyo va oxiratda yengillik qiladi. | 17 |
 | H16 | Tunning oxirgi uchdan biri | Buxoriy, Muslim | Rabbimiz tabaroka va ta'olo har kecha, tunning oxirgi uchdan biri qolganda, dunyo osmoniga tushadi va aytadi: Kim Menga duo qilsa, ijobat qilay. Kim Mendan so'rasa, unga beray. Kim Mendan mag'firat so'rasa, uni mag'firat qilay. | 2 |

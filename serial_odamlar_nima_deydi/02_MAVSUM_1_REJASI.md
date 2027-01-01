@@ -103,7 +103,7 @@ Hisoblagichlar: **QARZ** (har qismda) va **SHAHZODANING TO'YIGACHA** (3-qismdan)
 - **Hook:** Gulnora opa 30 kishilik iftorlik dasturxoni ro'yxatini tuzyapti, ro'yxati 2 metrga cho'zilgan. Madina sekin qaychini oladi.
 - 💔 Iftorlik ham ko'z-ko'z qilishga aylangan.
 - ✅ Sodda iftorlik, tejalgan pulning bir qismi sadaqa, bir qismi qarzga.
-- ✨ Q6 (isrof qilmang) va H12 (sadaqa molni kamaytirmaydi).
+- ✨ Q6 (isrof qilmang) va H12 (sadaqa molni kamaytirmaydi). Q6 faqat og'zaki (skrinshot yo'q). Hisob: 4,5 mln → 1,5 mln; tejalgan 3 mlnning 1,5 mlni sadaqa, 1,5 mlni qarz uchun ajratiladi va 13-qismdagi to'lovga qo'shiladi.
 - **Cliffhanger:** Iftorlikka chaqirilmagan mehmon keladi: Ziyod aka. "Men ham ro'zadorman. Va'damiz esingizdami?"
 
 ### 13-qism. "Hayit hadyasi" · QARZ: 79 → 75 mln · ⛔

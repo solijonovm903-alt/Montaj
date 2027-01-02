@@ -1,6 +1,6 @@
 # ODAMLAR NIMA DEYDI — 20-qism. "To'y"
 
-- **Format:** 9:16, taxminan 1:35 (3 daqiqadan oshmaydi)
+- **Format:** 9:16, 1:19
 - **Hisoblagichlar:** QARZ: 34 000 000 so'm (o'zgarmaydi)
 - **Reklama:** ⛔ yo'q
 - **Og'riq:** hamma narsa barbod bo'layotgandek tuyuladi. Ota "Odamlar nima..." deb boshlaydi, lekin gapini tugatmaydi.

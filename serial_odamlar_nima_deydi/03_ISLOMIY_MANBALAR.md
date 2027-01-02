@@ -1,5 +1,17 @@
 # Serialda ishlatiladigan oyat va hadislar
 
+> ## ⛔ QAT'IY QOIDA (foydalanuvchi talabi, 2027-01-02)
+> Hech qachon biror gapni Qur'on yoki sunnatdan deb, aniq tekshirmasdan qo'shma.
+> - **Oyat:** faqat foydalanuvchi yuborgan Muhammad Sodiq Muhammad Yusuf tarjimasi skrinshotidagi matn aynan ishlatiladi.
+>   Skrinshot bo'lmasa, oyat senariyga kiritilmaydi, og'zaki "ma'nosi" sifatida ham.
+>   Oyatning qaysi mavzuda nozil bo'lgani (konteksti) ham hisobga olinadi: boshqa mavzuga tatbiq qilinmaydi.
+> - **Hadis:** faqat Buxoriy yoki Muslimdagi (yoki ulamo sahih deb tasdiqlagan) rivoyat ishlatiladi.
+>   Shartlar: roviy, to'plam va raqam aniq; arabchasi ma'lum; tarjima arabchasiga yaqin.
+>   Hasan yoki zaif darajadagi, manbasi shubhali rivoyat ishlatilmaydi.
+> - **Fiqhiy hukm** ("vojib", "harom", "halol", "shunday qilish kerak"): qahramon og'zidan faqat imom tasdiqlagandan keyin aytiladi.
+> - Shubha bo'lsa: qo'shilmaydi, foydalanuvchidan so'raladi.
+> - Har bir yangi qismda ishlatiladigan diniy matnlar ishlab chiqarishdan OLDIN foydalanuvchiga ro'yxat qilib ko'rsatiladi.
+
 > **Muhim.** Quyidagi o'zbekcha matnlar ma'no tarjimasi. Har bir qism chiqishidan oldin tarjima va manbani
 > imom yoki malakali ulamo tekshirishi shart. Ekranga chiqadigan arabcha matn tasdiqlangan mushafdan
 > (yoki rasmiy Qur'on ilovasidan) aynan ko'chiriladi, bu fayldan emas.
@@ -71,3 +83,19 @@ Hadislarda: `— Imom Buxoriy rivoyati`
 - **Muslim rivoyati:** Payg'ambarimiz ﷺ riboni yeguvchini, yediruvchini, uni yozuvchini va ikki guvohini la'natladilar.
   Bu juda og'ir rivoyat. Qarzdan qiynalayotgan tomoshabinga 1-qismdayoq aytish o'rinsiz, shuning uchun
   uni sudxo'rning o'ziga qarshi sahnada (13-qism) ishlatish rejalashtirilgan.
+
+
+## Tekshiruv kerak: 1–16-qismlarda shubhali yoki qoidaga to'liq mos kelmaydigan joylar (2027-01-02)
+
+| Qism | Gap | Muammo | Taklif |
+|---|---|---|---|
+| 1 | Duo tarjimasi: "g'am-tashvishdan" | Arabchada ikki so'z bor: الهمّ (g'am, tashvish) va الحزن (qayg'u). Tarjimada bittasi tushib qolgan. | "g'am va qayg'udan" deb qayta ovoz berish |
+| 3 | H3 "Nikohning eng yaxshisi eng osonidir" | Abu Dovud, 2117 (Uqba ibn Omir r.a.). Buxoriy yoki Muslimda yo'q. Darajasi haqida ulamolar fikri turlicha. | Imom tasdiqlamasa, kesib tashlash |
+| 5 | Domla: "Qarzdor odamga avval qarzini to'lash vojib" | Fiqhiy hukm, imom tasdig'i yo'q | Imomga ko'rsatish |
+| 11 | H2 Termiziy, 2414 | Buxoriy yoki Muslimda yo'q. Sahih deganlar bor, lekin ulamo tasdig'i kerak. | Imomga ko'rsatish |
+| 13 | H15 "Bir-biringizga hadya qilinglar..." | "Al-Adab al-mufrad", 594. Darajasi hasan, sahih emas. | Almashtirish yoki kesish |
+| 14 | Baqara, 279 (og'zaki) | Skrinshot yo'q, matn o'zimning ma'no tarjimam | Skrinshot kelmaguncha kesish yoki qayta ovoz berish |
+| 14 | "«Foiz» deb to'langanini asl qarzdan ayirish" | Fiqhiy xulosa, imom tasdig'i yo'q | Imomga ko'rsatish |
+| 16 | Taloq, 7 (og'zaki) | Skrinshot yo'q. Oyat taloqdan keyingi nafaqa haqida, to'y xarajatiga to'g'ridan-to'g'ri tatbiq qilingan. | Kesish, o'rniga tasdiqlangan Baqara 286 yoki hech narsa |
+| 12 | A'rof, 31 (og'zaki, qisqa) | Skrinshot yo'q | Skrinshot kelsa qoladi, aks holda kesish |
+| 9 | Isro, 23 ("uf" demaslik, og'zaki) | Skrinshot yo'q | Skrinshot kelsa qoladi |

@@ -26,7 +26,7 @@
 | Q1 | Qarzni yozish (Qur'ondagi eng uzun oyat) | Baqara, 282 | إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰ أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ | Ey iymon keltirganlar, muayyan muddatga qarz oldi-berdi qilsangiz, uni yozib qo'yinglar. | 1 |
 | Q2 | Ribo (foiz) | Baqara, 275 | وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا | Alloh savdoni halol, riboni (sudxo'rlikni) harom qildi. | 2 (og'zaki + kichik yozuv) |
 | Q3 | Faqat asl pul | Baqara, 279 | فَلَكُمْ رُءُوسُ أَمْوَالِكُمْ لَا تَظْلِمُونَ وَلَا تُظْلَمُونَ | ...asl mollaringiz o'zingizniki: na zulm qilasiz, na zulm ko'rasiz. | 14 |
-| Q4 | Qarzdorga muhlat | Baqara, 280 | وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا خَيْرٌ لَّكُمْ | Agar (qarzdor) qiyinchilikda bo'lsa, unga yengillik bo'lguncha muhlat berish (lozim). Sadaqa qilib yuborishingiz esa siz uchun yaxshiroqdir. | 2, 17 |
+| Q4 | Qarzdorga muhlat | Baqara, 280 ✅ skrinshot: skrinshotlar/Baqara_280_Muhammad_Sodiq.png | وَإِن كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍ ۚ وَأَن تَصَدَّقُوا خَيْرٌ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ | **Muhammad Sodiq Muhammad Yusuf (aynan):** Agar nochor bo'lsa, boyiguncha intizor bo'ling. Sadaqa qilmog'ingiz, gar bilsangiz, o'zingiz uchun yaxshidir. (Kirill → lotin, so'zlar o'zgartirilmagan.) Kontekst: qarz beruvchiga, qarzdor nochor bo'lsa. | 2 (og'zaki, eski tarjima — almashtirish kerak) |
 | Q5 | Toqatdan ortiq yuk yo'q | Baqara, 286 | لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا | Alloh hech bir jonni toqatidan tashqari narsaga taklif qilmas. (Muhammad Sodiq Muhammad Yusuf tarjimasi, tasdiqlandi) | 7 |
 | Q6 | Isrof qilmang | A'rof, 31 | وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ | Yenglar, ichinglar va isrof qilmanglar. Albatta, U isrof qiluvchilarni sevmaydi. | 12 |
 | Q7 | Behuda sochish | Isro, 26–27 | وَلَا تُبَذِّرْ تَبْذِيرًا ۝ إِنَّ الْمُبَذِّرِينَ كَانُوا إِخْوَانَ الشَّيَاطِينِ | Behuda sochib-sovurmagin. Albatta, behuda sochuvchilar shaytonlarning birodarlaridir. | 5 |
@@ -98,4 +98,5 @@ Hadislarda: `— Imom Buxoriy rivoyati`
 | 14 | "«Foiz» deb to'langanini asl qarzdan ayirish" | Fiqhiy xulosa, imom tasdig'i yo'q | Imomga ko'rsatish |
 | 16 | Taloq, 7 (og'zaki) | Skrinshot yo'q. Oyat taloqdan keyingi nafaqa haqida, to'y xarajatiga to'g'ridan-to'g'ri tatbiq qilingan. | Kesish, o'rniga tasdiqlangan Baqara 286 yoki hech narsa |
 | 12 | A'rof, 31 (og'zaki, qisqa) | Skrinshot yo'q | Skrinshot kelsa qoladi, aks holda kesish |
+| 2 | Baqara, 280 (domla, og'zaki) | Aytilgan matn Muhammad Sodiq tarjimasi emas: "Agar qarzdor qiyinchilikda bo'lsa, unga yengillik bo'lguncha muhlat berish lozim..." | Skrinshot endi bor: l38 ni aynan matn bilan qayta ovozlash (~150 kredit) |
 | 9 | Isro, 23 ("uf" demaslik, og'zaki) | Skrinshot yo'q | Skrinshot kelsa qoladi |

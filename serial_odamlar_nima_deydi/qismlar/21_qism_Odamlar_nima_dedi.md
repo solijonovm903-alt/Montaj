@@ -1,6 +1,6 @@
 # ODAMLAR NIMA DEYDI — 21-qism. "Odamlar nima dedi" (1-mavsum finali)
 
-- **Format:** 9:16, taxminan 1:50 (uzaytirilgan final, 3 daqiqadan oshmaydi)
+- **Format:** 9:16, 1:17
 - **Hisoblagichlar:**
   - QARZ: 34 000 000 → 18 000 000 so'm
   - Oxirida yangisi chiqadi: BESHIK TO'YIGACHA: 270 kun
@@ -29,7 +29,7 @@
 
 **K2.** Ertasi kun. Darvoza oldida qo'shnilar navbatda.
 
-> **NILUFAR:** Rustam aka, bizning qizimizning ham to'yi bor. Qanday qildinglar?
+> **SARDOR** (Nilufar bilan birga): Rustam aka, bizning qizimizning ham to'yi bor. Qanday qildinglar?
 
 > **RUSTAM AKA** (daftarini ochib): Mana, hammasi shu daftarda. Birinchi qoida: qarz olib to'y qilmaymiz.
 
@@ -45,6 +45,8 @@
 1. To'yonadan: qarzga
 2. Qo'shimcha ishdan: har oy
 3. Yangi qarz: 0 so'm
+
+> **BEKZOD** (V.O.): To'yona pullari va qo'shimcha ishim bilan o'n olti million qaytardik.
 
 > **BEKZOD** (V.O.): Qarzimiz hali tugamadi. Lekin qo'rquvimiz tugadi.
 

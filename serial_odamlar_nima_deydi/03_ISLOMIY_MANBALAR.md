@@ -66,6 +66,7 @@
 | H20 | Aldash | Muslim (Abu Hurayra r.a.dan). Arabchasi: «من غشنا فليس منا» | Kim bizni aldasa, u bizdan emas. | 8 |
 | H18 | G'iybatning ta'rifi | Muslim (Abu Hurayra r.a.dan). Arabchasi: «ذكرك أخاك بما يكره» | G'iybat — birodaringni u yoqtirmaydigan narsa bilan eslashingdir. | 6 |
 | H21 | Mo'minlar bir bino kabi | Buxoriy, 481; Muslim, 2585 (Abu Muso al-Ash'ariy r.a.dan). Arabchasi: «الْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا» | Mo'min mo'min uchun xuddi bir bino kabidir, uning bir qismi boshqa qismini mahkam tutib turadi. | 19 |
+| H22 | Alloh qalb va amalga qaraydi | Muslim, 2564 (Abu Hurayra r.a.dan). Arabchasi: «إِنَّ اللَّهَ لَا يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ وَأَعْمَالِكُمْ» | Albatta, Alloh sizlarning suratlaringizga va mol-mulklaringizga qaramaydi. Lekin qalblaringizga va amallaringizga qaraydi. | 21 |
 
 ## Ekranda ko'rsatish shabloni
 
